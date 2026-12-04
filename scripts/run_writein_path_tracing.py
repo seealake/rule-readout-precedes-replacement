@@ -8,8 +8,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 import time
 from pathlib import Path
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import matplotlib
 matplotlib.use("Agg")
@@ -305,7 +310,7 @@ def _plot_candidate_summary(results: dict[str, object], output_path: Path) -> No
 
 
 def _save_json(path: Path, payload: dict[str, object]) -> None:
-    with open(path, "w") as handle:
+    with open(path, "w", encoding="utf-8") as handle:
         json.dump(payload, handle, indent=2, default=_json_default)
 
 

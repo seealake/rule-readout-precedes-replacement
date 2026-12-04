@@ -5,8 +5,6 @@ from __future__ import annotations
 import argparse
 import copy
 import importlib
-import json
-import subprocess
 import sys
 import time
 from collections import Counter
@@ -17,29 +15,28 @@ import numpy as np
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent
-sys.path.insert(0, str(SCRIPT_DIR))
-sys.path.insert(0, str(REPO_ROOT))
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
-from run_mechanism_deep_dive import (  # noqa: E402
-    _aggregate_rank_metrics,
-    _aggregate_scalar_with_bootstrap,
-    _build_eval_context,
-    _clip_unit,
-    _run_head_concentration,
-    _run_intrinsic_dimension,
-    _run_rank_sweep,
-    _taxonomy_label,
-)
-from run_task_generality_suite import (  # noqa: E402
-    _collect_probe_activations_multi_layer,
-    _fit_binary_probe,
-)
-from experiment_runner_utils import (  # noqa: E402
+from scripts.experiment_runner_utils import (  # noqa: E402
     aggregate_seed_metrics,
     get_git_commit,
     load_json,
     parse_int_list,
     save_json,
+)
+from scripts.run_mechanism_deep_dive import (  # noqa: E402
+    _aggregate_rank_metrics,
+    _aggregate_scalar_with_bootstrap,
+    _build_eval_context,
+    _run_head_concentration,
+    _run_intrinsic_dimension,
+    _run_rank_sweep,
+    _taxonomy_label,
+)
+from scripts.run_task_generality_suite import (  # noqa: E402
+    _collect_probe_activations_multi_layer,
+    _fit_binary_probe,
 )
 from src.interventions.experiment_utils import (  # noqa: E402
     cache_sequence_activations,
@@ -462,12 +459,6 @@ def _stagec_taxonomy(
     return "unresolved"
 
 
-def _basis_type_for_transfer(taxonomy: str) -> str:
-    if taxonomy == "concentrated+low-rank":
-        return "mean-vector"
-    return "rank-2"
-
-
 def _apply_basis_transfer(
     model,
     tokenizer,
@@ -880,7 +871,7 @@ def _run_task_full_sweep(
             bootstrap_samples=min(bootstrap_samples, INTRINSIC_BOOTSTRAP_CAP),
             seed=seed,
         )
-        mechanism_whole, mechanism_ranks, saturation_rank, rank_rows = _run_rank_sweep(
+        mechanism_whole, mechanism_rank_results, saturation_rank, rank_rows = _run_rank_sweep(
             model,
             tokenizer,
             train_base_boundary,
@@ -891,7 +882,7 @@ def _run_task_full_sweep(
             layer_idx=boundary_layer,
             batch_size=batch_size,
             rank_grid=mechanism_ranks,
-            eval_context=_build_eval_context(model, tokenizer, test_data, batch_size=batch_size),
+            eval_context=eval_context,
         )
         concentration, concentration_df = _run_head_concentration(
             model,
@@ -899,10 +890,10 @@ def _run_task_full_sweep(
             test_data,
             layer_idx=boundary_layer,
             batch_size=batch_size,
-            eval_context=_build_eval_context(model, tokenizer, test_data, batch_size=batch_size),
+            eval_context=eval_context,
             whole_residual_rate=float(mechanism_whole["flip_to_cf_rate"]),
         )
-        mechanism_rank_seed_metrics[seed] = mechanism_ranks
+        mechanism_rank_seed_metrics[seed] = mechanism_rank_results
         mechanism_whole_seed_metrics[seed] = mechanism_whole
         concentration_rows.append(
             {

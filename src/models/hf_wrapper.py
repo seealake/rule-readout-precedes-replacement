@@ -1,22 +1,20 @@
-"""Model wrapper for HuggingFace Gemma 3 models.
+"""Model wrapper for HuggingFace causal language models.
 
 Provides loading, tokenization, generation, and activation hook utilities.
-Gemma 3 4B-IT uses a chat template for instruction-tuned models.
+Supports chat-template prompt formatting with graceful fallback for non-chat models.
 """
 
 from __future__ import annotations
 
+import json
 import os
 import time
-import json
 from pathlib import Path
-
-from src.runtime import configure_hf_environment, resolve_cached_model_snapshot
-
-configure_hf_environment()
+from typing import TYPE_CHECKING, Any
 
 import torch
-from typing import TYPE_CHECKING, Any
+
+from src.runtime import configure_hf_environment, resolve_cached_model_snapshot
 
 if TYPE_CHECKING:
     from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -87,9 +85,14 @@ def load_model(
     revision: str | None = None,
 ) -> tuple[AutoModelForCausalLM, AutoTokenizer]:
     """Load a HuggingFace causal LM and its tokenizer."""
+    configure_hf_environment()
     dtype_map = {"bfloat16": torch.bfloat16, "float16": torch.float16, "float32": torch.float32}
     resolved_dtype = dtype_map.get(dtype, torch.bfloat16)
-    model_source = resolve_cached_model_snapshot(model_id, revision=revision) or model_id
+    model_source = resolve_cached_model_snapshot(
+        model_id,
+        revision=revision,
+        is_complete_fn=_is_complete_model_dir,
+    ) or model_id
     if os.path.isdir(model_source) and not _is_complete_model_dir(model_source):
         model_source = model_id
 
@@ -105,7 +108,6 @@ def load_model(
                     repo_id=model_id,
                     revision=revision,
                     max_workers=1,
-                    resume_download=True,
                 )
                 if not _is_complete_model_dir(candidate):
                     raise FileNotFoundError(f"Incomplete local snapshot after download: {candidate}")
@@ -120,8 +122,13 @@ def load_model(
             raise last_error
     local_files_only = os.path.isdir(model_source)
 
+    import inspect
+    from transformers import AutoModelForCausalLM, AutoTokenizer
+
+    from_pretrained_params = inspect.signature(AutoModelForCausalLM.from_pretrained).parameters
+    dtype_kwarg = "dtype" if "dtype" in from_pretrained_params else "torch_dtype"
     kwargs: dict[str, Any] = {
-        "dtype": resolved_dtype,  # transformers v5+ uses 'dtype' not 'torch_dtype'
+        dtype_kwarg: resolved_dtype,
         "device_map": device_map,
     }
     if attn_implementation:
@@ -133,9 +140,7 @@ def load_model(
     if load_in_8bit:
         from transformers import BitsAndBytesConfig
         kwargs["quantization_config"] = BitsAndBytesConfig(load_in_8bit=True)
-        kwargs.pop("dtype", None)
-
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+        kwargs.pop(dtype_kwarg, None)
 
     model = AutoModelForCausalLM.from_pretrained(model_source, **kwargs)
     model.eval()

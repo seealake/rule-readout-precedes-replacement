@@ -15,9 +15,14 @@ import argparse
 import gc
 import json
 import subprocess
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import numpy as np
 import pandas as pd
@@ -219,6 +224,7 @@ def main() -> None:
             seed_dir = output_dir / f"seed_{seed}"
             seed_dir.mkdir(parents=True, exist_ok=True)
             layer_results: dict[str, Any] = {}
+            deltas_by_layer: dict[int, Any] = {}
 
             for layer_idx in TARGET_LAYERS:
                 print(f"\n  Layer {layer_idx}: collecting per-head deltas...")
@@ -229,6 +235,7 @@ def main() -> None:
                     layer_idx=layer_idx,
                     desc=f"seed {seed} L{layer_idx} per-head deltas",
                 )
+                deltas_by_layer[layer_idx] = deltas
                 n_heads = layout["num_heads"]
                 all_heads = set(range(n_heads))
 
@@ -307,11 +314,7 @@ def main() -> None:
             # --- Step 4: Position selectivity for L23 top head ---
             top_head_l23 = layer_results["layer_23"]["top_head"]["head"]
             print(f"\n  Position selectivity for L23 h{top_head_l23}...")
-            deltas_l23, _ = collect_per_head_output_deltas(
-                model, tokenizer, test_data,
-                layer_idx=23,
-                desc=f"seed {seed} L23 position-selectivity deltas",
-            )
+            deltas_l23 = deltas_by_layer[23]
             position_modes = [
                 ("through_end", "through_end", None),
                 ("answer_start_only", "offsets", [0]),
@@ -371,6 +374,7 @@ def main() -> None:
                     std_sufficiency=("interchange_flip_to_cf_rate", "std"),
                     mean_full_delta_flip=("full_delta_flip_to_cf_rate", "mean"),
                 )
+                .fillna({"std_sufficiency": 0.0})
                 .sort_values("mean_sufficiency", ascending=False)
             )
             top_head = int(grouped.iloc[0]["head"])

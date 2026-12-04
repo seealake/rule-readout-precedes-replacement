@@ -29,10 +29,10 @@ from sklearn.preprocessing import StandardScaler, LabelEncoder
 from sklearn.pipeline import Pipeline
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(REPO_ROOT))
-sys.path.insert(0, str(REPO_ROOT / "scripts"))
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
-from run_task_generality_suite import _collect_probe_activations_multi_layer
+from scripts.run_task_generality_suite import _collect_probe_activations_multi_layer
 from src.datasets.ruleswitch.generator import (
     compute_token_positions as rs_token_positions,
     generate_disjoint_random_train_test,
@@ -47,7 +47,7 @@ from src.interventions.experiment_utils import (
     run_answer_onset_delta_intervention,
     compute_gold_token_ids,
 )
-from src.models.hf_wrapper import generate_text, format_chat_prompt
+from src.models.hf_wrapper import generate_text
 from src.models.model_configs import load_model_from_config
 
 RESULTS_DIR = REPO_ROOT / "runs" / "probe_steering_bridge"
@@ -56,41 +56,9 @@ RESULTS_DIR = REPO_ROOT / "runs" / "probe_steering_bridge"
 def _save_incremental(out_path: Path, data: dict):
     """Save intermediate results atomically to avoid corruption on network failure."""
     tmp = out_path.with_suffix(".tmp.json")
-    with open(tmp, "w") as f:
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
     tmp.replace(out_path)
-
-
-def _extract_probe_direction(
-    X_train: np.ndarray, y_train: np.ndarray, cf_class_idx: int, gold_class_idx: int
-) -> tuple[np.ndarray, float]:
-    """Train logistic probe, return (cf - gold) coef direction + test-style accuracy estimate.
-
-    Direction is UNNORMALIZED (raw coef in original feature space). Natural scale is preserved
-    so steering alphas are comparable to the raw mean_vector/paired-delta magnitudes used
-    elsewhere in the paper.
-    """
-    pipe = Pipeline([
-        ("scale", StandardScaler()),
-        ("clf", LogisticRegression(C=0.1, penalty="l1", solver="saga",
-                                    max_iter=3000, random_state=0)),
-    ])
-    pipe.fit(X_train, y_train)
-
-    clf: LogisticRegression = pipe.named_steps["clf"]
-    scaler: StandardScaler = pipe.named_steps["scale"]
-
-    if clf.coef_.shape[0] == 1:
-        raw_direction = clf.coef_[0]
-    else:
-        raw_direction = clf.coef_[cf_class_idx] - clf.coef_[gold_class_idx]
-
-    # Un-scale to original feature space
-    direction = raw_direction / (scaler.scale_ + 1e-9)
-    # Do NOT unit-normalize: we want to preserve natural scale for steering
-
-    train_acc = float(pipe.score(X_train, y_train))
-    return direction.astype(np.float32), train_acc
 
 
 def _compute_late_family_direction(
@@ -186,22 +154,6 @@ def run_ruleswitch(model, tokenizer, out_dir: Path, layers: list[int], alphas: l
         Xtr_base = train_acts_base[layer_idx].astype(np.float32)
         Xtr_cf = train_acts_cf[layer_idx].astype(np.float32)
 
-        # Use base activations for probe training (canonical setup)
-        direction_probe_pair = _extract_probe_direction(
-            Xtr_base, y_train_enc,
-            cf_class_idx=0, gold_class_idx=0,  # dummy, will fail in multi-class path
-        )
-        # For ruleswitch we need per-sample direction (cf - gold class coefs)
-        # Simplification: use PCA-1 of (cf - base) deltas matched to gold/cf answer.
-        # Actually, for steering we want ONE direction per layer. Use:
-        #   direction = mean(coef_[c] for c in cf_classes) - mean(coef_[c] for c in gold_classes)
-        # Since train samples have mixed rules, use the dominant class direction.
-        # Cleanest: train binary probe on cf_rule vs gold_rule pairs.
-        # Alternative: use the first PC of paired cf_coef - gold_coef differences.
-        # For simplicity, use direction from Xtr_cf - Xtr_base deltas projected
-        # by the probe.
-        # Here, use probe-weighted direction = mean of coefs weighted by cf_prob - gold_prob
-        # -> equivalent to supervised contrastive direction.
         pipe = Pipeline([
             ("scale", StandardScaler()),
             ("clf", LogisticRegression(C=0.1, penalty="l1", solver="saga",
@@ -284,11 +236,6 @@ def run_agree_disagree(model, tokenizer, out_dir: Path, layers: list[int], alpha
     )
 
     # For agree/disagree, the labels are "gold" (agree) vs "cf" (disagree).
-    # We train a binary probe distinguishing base activations (agree context)
-    # from cf activations (disagree context).
-    X_combined_train = np.vstack([train_acts_base[all_layers[0]], train_acts_cf[all_layers[0]]])
-    y_combined = np.array([0] * len(train_acts_base[all_layers[0]]) + [1] * len(train_acts_cf[all_layers[0]]))
-
     baseline_outputs = _baseline_outputs(model, tokenizer, test_data)
     eval_ctx = {
         "baseline_outputs": baseline_outputs,
@@ -364,10 +311,20 @@ def main():
     parser.add_argument("--rs-layers", type=str, default="9,14,17,20,22,23,26")
     parser.add_argument("--ad-layers", type=str, default="5,9,14,17,20,23,26,29")
     parser.add_argument("--alphas", type=str, default="1.0,2.0,4.0,8.0,16.0")
+    parser.add_argument("--output-dir", type=str, default=None)
     args = parser.parse_args()
 
     timestamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
-    out_dir = RESULTS_DIR / timestamp
+    if args.output_dir:
+        req_dir = Path(args.output_dir)
+        if req_dir.is_absolute():
+            out_dir = req_dir
+        elif "/" in args.output_dir or "\\" in args.output_dir:
+            out_dir = REPO_ROOT / req_dir
+        else:
+            out_dir = RESULTS_DIR / req_dir
+    else:
+        out_dir = RESULTS_DIR / timestamp
     out_dir.mkdir(parents=True, exist_ok=True)
 
     alphas = [float(x) for x in args.alphas.split(",")]
@@ -376,24 +333,29 @@ def main():
     model, tokenizer, _ = load_model_from_config("gemma3_4b_it")
     print(f"Model device: {model.device}", flush=True)
 
-    tasks = [t.strip() for t in args.tasks.split(",")]
-    all_results = {"timestamp": timestamp, "alphas": alphas}
+    try:
+        tasks = [t.strip() for t in args.tasks.split(",")]
+        all_results = {"timestamp": timestamp, "alphas": alphas}
 
-    if "ruleswitch" in tasks:
-        rs_layers = [int(x) for x in args.rs_layers.split(",")]
-        all_results["ruleswitch"] = run_ruleswitch(
-            model, tokenizer, out_dir, rs_layers, alphas,
-        )
-        _save_incremental(out_dir / "summary.json", all_results)
+        if "ruleswitch" in tasks:
+            rs_layers = [int(x) for x in args.rs_layers.split(",")]
+            all_results["ruleswitch"] = run_ruleswitch(
+                model, tokenizer, out_dir, rs_layers, alphas,
+            )
+            _save_incremental(out_dir / "summary.json", all_results)
 
-    if "agree_disagree" in tasks:
-        ad_layers = [int(x) for x in args.ad_layers.split(",")]
-        all_results["agree_disagree"] = run_agree_disagree(
-            model, tokenizer, out_dir, ad_layers, alphas,
-        )
-        _save_incremental(out_dir / "summary.json", all_results)
+        if "agree_disagree" in tasks:
+            ad_layers = [int(x) for x in args.ad_layers.split(",")]
+            all_results["agree_disagree"] = run_agree_disagree(
+                model, tokenizer, out_dir, ad_layers, alphas,
+            )
+            _save_incremental(out_dir / "summary.json", all_results)
 
-    print(f"\nAll results saved to {out_dir}", flush=True)
+        print(f"\nAll results saved to {out_dir}", flush=True)
+    finally:
+        del model, tokenizer
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
 
 
 if __name__ == "__main__":

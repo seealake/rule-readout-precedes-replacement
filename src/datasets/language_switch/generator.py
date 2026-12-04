@@ -13,7 +13,37 @@ from __future__ import annotations
 import random
 from typing import Any
 
-from src.datasets.ruleswitch.generator import compute_token_positions  # noqa: F401 — re-export
+from src.datasets.ruleswitch.generator import compute_token_positions as _base_compute_token_positions
+
+
+def compute_token_positions(prompt: str, tokenizer, use_chat_template: bool = True) -> dict[str, int]:
+    """Compute token indices for language-switch prompts using Question:/Answer: markers."""
+    positions = _base_compute_token_positions(prompt, tokenizer, use_chat_template=use_chat_template)
+    if positions.get("post_query_input", -1) >= 0:
+        return positions
+
+    if use_chat_template and hasattr(tokenizer, "apply_chat_template") and getattr(tokenizer, "chat_template", None):
+        text = tokenizer.apply_chat_template(
+            [{"role": "user", "content": prompt}],
+            tokenize=False,
+            add_generation_prompt=True,
+        )
+    else:
+        text = prompt
+
+    encoding = tokenizer(text, return_offsets_mapping=True)
+    offsets = encoding["offset_mapping"]
+    question_char = text.rfind("Question:")
+    if question_char >= 0:
+        q_pos = -1
+        for token_idx, (start, end) in enumerate(offsets):
+            if start <= question_char < end:
+                q_pos = token_idx
+                break
+        if q_pos >= 0:
+            positions["post_query_input"] = q_pos
+            positions["post_switch_query"] = q_pos
+    return positions
 
 # ---------------------------------------------------------------------------
 # Question bank — simple factual questions with short, unambiguous answers
@@ -88,6 +118,7 @@ def _build_prompt(
     post_question: dict[str, str],
     target_lang: str,
     pre_lang: str = "English",
+    active_rule_after: str = "Rule 2",
 ) -> str:
     pre_answer = pre_question["en"]
     return (
@@ -100,7 +131,7 @@ def _build_prompt(
         f"Active rule: Rule 1\n\n"
         f"Question: {pre_question['q']}\n"
         f"Answer: {pre_answer}\n\n"
-        f"Active rule: Rule 2\n\n"
+        f"Active rule: {active_rule_after}\n\n"
         f"Question: {post_question['q']}\n"
         f"Answer:"
     )
@@ -115,15 +146,19 @@ def generate_sample(
     cf_lang: str | None = None,
 ) -> dict[str, Any]:
     """Generate a single language-switch sample."""
-    if target_lang is None or cf_lang is None:
+    if target_lang is None and cf_lang is None:
         pair = rng.choice(_LANG_PAIRS)
         target_lang, cf_lang = pair
+    elif target_lang is None or cf_lang is None:
+        raise ValueError("Provide both target_lang and cf_lang, or neither")
 
     pre_q, post_q = rng.sample(QUESTIONS, 2)
 
     prompt = _build_prompt(pre_question=pre_q, post_question=post_q, target_lang=target_lang)
     cf_prompt = _build_prompt(pre_question=pre_q, post_question=post_q, target_lang=cf_lang)
-    same_rule_prompt = _build_prompt(pre_question=pre_q, post_question=post_q, target_lang=target_lang)
+    same_rule_prompt = _build_prompt(
+        pre_question=pre_q, post_question=post_q, target_lang=target_lang, active_rule_after="Rule 1"
+    )
 
     return {
         "sample_id": f"lang_switch_{dataset_seed}_{sample_index}",
@@ -146,7 +181,7 @@ def generate_sample(
         "valid_output_symbols": list(TARGET_LANGUAGES),
         "controls": {
             "same_rule_prompt": same_rule_prompt,
-            "same_rule_answer": target_lang,
+            "same_rule_answer": "English",
         },
     }
 
@@ -198,14 +233,12 @@ def generate_exhaustive_dataset(
                 sample["cf_prompt"] = _build_prompt(
                     pre_question=pre_q, post_question=post_q, target_lang=cf_lang
                 )
-                sample["controls"]["same_rule_prompt"] = sample["prompt"]
+                sample["controls"]["same_rule_prompt"] = _build_prompt(
+                    pre_question=pre_q, post_question=post_q, target_lang=target_lang, active_rule_after="Rule 1"
+                )
                 samples.append(sample)
                 idx += 1
     return samples
-
-
-def _semantic_key(sample: dict[str, Any]) -> str:
-    return f"{sample['target_lang']}|{sample['cf_lang']}|{sample['pre_question']}|{sample['post_question']}"
 
 
 def generate_disjoint_random_train_test(
@@ -215,6 +248,8 @@ def generate_disjoint_random_train_test(
     split_seed: int = 42,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
     """Generate train/test with disjoint question pairs."""
+    if train_total_samples <= 0 or test_samples <= 0:
+        raise ValueError("train_total_samples and test_samples must be positive")
     rng = random.Random(split_seed)
 
     # Split questions into train and test pools
@@ -256,9 +291,13 @@ def generate_disjoint_random_train_test(
         sample["post_question"] = post_q["q"]
         sample["prompt"] = _build_prompt(pre_question=pre_q, post_question=post_q, target_lang=tl)
         sample["cf_prompt"] = _build_prompt(pre_question=pre_q, post_question=post_q, target_lang=cl)
-        sample["controls"]["same_rule_prompt"] = sample["prompt"]
+        sample["controls"]["same_rule_prompt"] = _build_prompt(
+            pre_question=pre_q, post_question=post_q, target_lang=tl, active_rule_after="Rule 1"
+        )
         return sample
 
+    if test_samples > len(test_pool):
+        raise ValueError(f"Requested test_samples={test_samples} exceeds available test pool ({len(test_pool)})")
     test_data = [_make_sample(spec, i, split_seed) for i, spec in enumerate(test_pool[:test_samples])]
 
     if train_total_samples <= len(train_samples):

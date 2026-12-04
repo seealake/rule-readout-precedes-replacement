@@ -153,9 +153,9 @@ def test_joint_report_uses_matching_identities_and_all_methods(tmp_path):
     text = render_text({"models": {"tiny": result}})
     assert "New grouped-split" in text
     assert "6/6" in text
-    assert "theoretical" not in text or "chance" in text
+    assert "chance" in text
     path = root / "patches/L0_answer_window.json"
-    payload = json.loads(path.read_text())
+    payload = json.loads(path.read_text(encoding="utf-8"))
     payload["identity"] = "different-cache"
     _write(path, payload)
     with pytest.raises(ValueError, match="identity mismatch"):

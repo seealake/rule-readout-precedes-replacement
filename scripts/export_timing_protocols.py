@@ -134,7 +134,7 @@ def new_rows() -> list[dict]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=ROOT / "results/rebuttal_v1/report/protocol_alignment.csv")
+    parser.add_argument("--output", type=Path, default=ROOT / "runs" / "timing_protocols" / "protocol_alignment.csv")
     args = parser.parse_args()
     rows = original_rows() + new_rows()
     rows.sort(key=lambda row: (row["protocol"], row["model"],

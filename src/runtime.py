@@ -23,14 +23,20 @@ def resolve_cached_model_snapshot(
     model_id: str,
     *,
     hf_home: str | None = None,
+    hub_dir: str | Path | None = None,
     revision: str | None = None,
+    is_complete_fn: Callable[[str], bool] | None = None,
 ) -> str | None:
     """Return a complete local Hugging Face snapshot directory if already cached."""
-    resolved_hf_home = hf_home or resolve_default_hf_home()
-    if not resolved_hf_home:
-        return None
+    if hub_dir is not None:
+        resolved_hub = Path(hub_dir)
+    else:
+        resolved_hf_home = hf_home or resolve_default_hf_home()
+        if not resolved_hf_home:
+            return None
+        resolved_hub = Path(resolved_hf_home) / "hub"
 
-    repo_dir = Path(resolved_hf_home) / "hub" / f"models--{model_id.replace('/', '--')}"
+    repo_dir = resolved_hub / f"models--{model_id.replace('/', '--')}"
     snapshots_dir = repo_dir / "snapshots"
     if not snapshots_dir.exists():
         return None
@@ -59,7 +65,8 @@ def resolve_cached_model_snapshot(
         has_tokenizer = (candidate / "tokenizer.json").exists() or (candidate / "tokenizer_config.json").exists()
         has_weights = any((candidate / name).exists() for name in required_weights)
         if has_config and has_tokenizer and has_weights:
-            return str(candidate)
+            if is_complete_fn is None or is_complete_fn(str(candidate)):
+                return str(candidate)
     return None
 
 
@@ -82,14 +89,14 @@ def resolve_model_source(
         hub_candidates.append(Path(env_home) / "hub")
 
     for hub_dir in hub_candidates:
-        if revision:
-            snap = hub_dir / f"models--{repo.replace('/', '--')}" / "snapshots" / str(revision)
-            if snap.is_dir() and (is_complete_fn is None or is_complete_fn(str(snap))):
-                return str(snap)
-
-    cached = resolve_cached_model_snapshot(repo, revision=str(revision) if revision else None)
-    if cached and (is_complete_fn is None or is_complete_fn(cached)):
-        return cached
+        cached = resolve_cached_model_snapshot(
+            repo,
+            hub_dir=hub_dir,
+            revision=str(revision) if revision else None,
+            is_complete_fn=is_complete_fn,
+        )
+        if cached:
+            return cached
     return repo
 
 
@@ -114,15 +121,21 @@ def configure_hf_environment(
 ) -> None:
     """Configure Hugging Face environment defaults without forcing mirror or offline modes."""
     if endpoint:
-        os.environ.setdefault("HF_ENDPOINT", endpoint)
+        os.environ["HF_ENDPOINT"] = endpoint
 
-    resolved_hf_home = hf_home or resolve_default_hf_home()
-    if resolved_hf_home:
-        hub_cache = str(Path(resolved_hf_home) / "hub")
-        os.environ.setdefault("HF_HOME", resolved_hf_home)
-        os.environ.setdefault("HF_HUB_CACHE", hub_cache)
-        os.environ.setdefault("HUGGINGFACE_HUB_CACHE", hub_cache)
+    if hf_home:
+        hub_cache = str(Path(hf_home) / "hub")
+        os.environ["HF_HOME"] = hf_home
+        os.environ["HF_HUB_CACHE"] = hub_cache
+        os.environ["HUGGINGFACE_HUB_CACHE"] = hub_cache
+    else:
+        resolved_hf_home = resolve_default_hf_home()
+        if resolved_hf_home:
+            hub_cache = str(Path(resolved_hf_home) / "hub")
+            os.environ.setdefault("HF_HOME", resolved_hf_home)
+            os.environ.setdefault("HF_HUB_CACHE", hub_cache)
+            os.environ.setdefault("HUGGINGFACE_HUB_CACHE", hub_cache)
 
     if offline:
-        os.environ.setdefault("HF_HUB_OFFLINE", "1")
-        os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
+        os.environ["HF_HUB_OFFLINE"] = "1"
+        os.environ["TRANSFORMERS_OFFLINE"] = "1"

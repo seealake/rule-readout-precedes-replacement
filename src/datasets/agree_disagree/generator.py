@@ -149,7 +149,7 @@ def compute_token_positions(
     tokenizer,
     use_chat_template: bool = True,
 ) -> dict[str, int]:
-    if use_chat_template and hasattr(tokenizer, "apply_chat_template"):
+    if use_chat_template and hasattr(tokenizer, "apply_chat_template") and getattr(tokenizer, "chat_template", None):
         messages = [{"role": "user", "content": prompt}]
         text = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     else:

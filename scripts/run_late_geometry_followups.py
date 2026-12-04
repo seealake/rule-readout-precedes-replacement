@@ -13,9 +13,14 @@ from __future__ import annotations
 import argparse
 import gc
 import json
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import matplotlib
 
@@ -46,7 +51,6 @@ from src.interventions.experiment_utils import (
     compute_gold_token_ids,
     compute_pca_basis,
     generate_baseline_outputs,
-    get_prompt,
     get_valid_output_symbols,
     greedy_decode_until_answer,
     run_answer_onset_delta_intervention,
@@ -484,6 +488,8 @@ def _collect_layerwise_token_activations(
     desc: str,
     batch_size: int,
 ) -> dict[int, np.ndarray]:
+    if getattr(tokenizer, "padding_side", "right") != "right":
+        raise ValueError(f"Expected right padding_side for token_position alignment, got {tokenizer.padding_side!r}")
     layers = _get_layers(model)
     collected: dict[int, list[np.ndarray]] = {layer_idx: [] for layer_idx in target_layers}
 
@@ -815,7 +821,7 @@ def run_step185_fv_direction_analysis(
         fv_plane_dir=fv_plane["direction"] if fv_plane["direction"] is not None else np.zeros_like(pc1),
     )
 
-    best_row = df.iloc[int(df["flip_to_cf_rate"].idxmax())]
+    best_row = df.loc[df["flip_to_cf_rate"].idxmax()]
     result = {
         "model_name": model_name,
         "target_layer": target_layer,
@@ -1281,7 +1287,7 @@ def _evaluate_zero_ablation_prompt_set(
     window_start_key: str,
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     target_module = _get_hook_module(model, layer_idx, hook_point)
-    records = []
+    missing_records = []
     outputs = []
 
     for sample in tqdm(dataset, desc=f"A_control {prompt_key} L{layer_idx}_{hook_point}", leave=False):
@@ -1290,7 +1296,7 @@ def _evaluate_zero_ablation_prompt_set(
         start_pos = token_positions.get(window_start_key, -1)
         if start_pos < 0:
             outputs.append("")
-            records.append({
+            missing_records.append({
                 "pair_id": sample["pair_id"],
                 "prompt_key": prompt_key,
                 "expected": _get_field(sample, answer_key),
@@ -1328,7 +1334,7 @@ def _evaluate_zero_ablation_prompt_set(
         outputs.append(text)
 
     scored_records, summary = _score_outputs(dataset, outputs, prompt_key=prompt_key, answer_key=answer_key)
-    return scored_records + records[len(scored_records):], summary
+    return scored_records + missing_records, summary
 
 
 def _plot_acontrol(step_dir: Path, df: pd.DataFrame) -> None:

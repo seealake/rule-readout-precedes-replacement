@@ -315,21 +315,7 @@ TEMPLATE_VARIANT_ALIASES = {
     "minimal": "t3_minimal",
 }
 TEMPLATE_VARIANTS = {"t1_current", "t2_verbose", "t3_minimal"}
-SUPPORTED_TASK_VERSIONS = {
-    "v2.1",
-    "v2.2_2x2",
-    "v2.2",
-    "v2.2_4x4",
-    "v2.2_5x5",
-    "v2.2_6x6",
-    "v2.2_7x7",
-    "v2.2_8x8",
-    "v2.2_9x9",
-    "v2.2_10x10",
-    "v2.3",
-    "v2.4",
-    "v2.5",
-}
+SUPPORTED_TASK_VERSIONS = set(TASK_FAMILY_BY_VERSION)
 
 
 def _get_symbolic_task_spec(task_version: str) -> dict[str, Any]:
@@ -367,8 +353,6 @@ ALL_SEMANTIC_RULES = [
     _expand_semantic_rule(dict(zip(SEMANTIC_CATEGORIES, perm)))
     for perm in itertools.permutations(OUTPUT_SYMBOLS)
 ]
-
-SUPPORTED_TASK_VERSIONS = set(TASK_FAMILY_BY_VERSION)
 
 
 def _identity_map(symbols: list[str]) -> dict[str, str]:
@@ -452,9 +436,11 @@ def _get_valid_output_symbols(task_version: str, ood_variant: str | None = None)
                 raise ValueError(f"OOD variant {ood_variant} is not supported for {task_version}")
             return list(spec["ood_outputs"])
         return list(spec["outputs"])
-    if ood_variant == "symbol":
-        return OOD_SYMBOL_OUTPUTS
-    return OUTPUT_SYMBOLS
+    if task_version in {"v2.1", "v2.3"}:
+        if ood_variant == "symbol":
+            return OOD_SYMBOL_OUTPUTS
+        return OUTPUT_SYMBOLS
+    raise ValueError(f"Unsupported task_version: {task_version}")
 
 
 def get_task_valid_output_symbols(task_version: str, ood_variant: str | None = None) -> list[str]:
@@ -502,8 +488,6 @@ def _get_alias_maps(task_version: str, ood_variant: str | None) -> tuple[dict[st
             return dict(zip(spec["inputs"], spec["ood_inputs"])), dict(zip(spec["outputs"], spec["ood_outputs"]))
         return _identity_map(spec["inputs"]), _identity_map(spec["outputs"])
 
-    if task_version not in SUPPORTED_TASK_VERSIONS:
-        raise ValueError(f"Unsupported task_version: {task_version}")
     raise ValueError(f"Unsupported task_version: {task_version}")
 
 
@@ -977,6 +961,8 @@ def _format_prompt_v22_variant(
     active_rule_after = "Rule 1" if no_switch else "Rule 2"
     answer_boundary = _format_answer_boundary(post_query_display, prompt_variant)
 
+    if ood_variant not in {None, "base", "symbol", "paraphrase", "prompt_format"}:
+        raise ValueError(f"Unsupported ood_variant for v2.2: {ood_variant}")
     if ood_variant == "paraphrase":
         return (
             "Two mapping schemes are listed below. "
@@ -1052,6 +1038,8 @@ def _format_prompt_v23_variant(
     active_rule_after = "Rule 1" if no_switch else "Rule 2"
     answer_boundary = _format_answer_boundary(post_query_display, prompt_variant)
 
+    if ood_variant not in {None, "base", "symbol", "paraphrase", "prompt_format"}:
+        raise ValueError(f"Unsupported ood_variant for v2.3: {ood_variant}")
     if ood_variant == "paraphrase":
         return (
             "Two labeling schemes are listed below. "
@@ -1838,6 +1826,8 @@ def generate_sample(
         )
 
     if task_version == "v2.5":
+        if ood_variant and ood_variant != "base":
+            raise ValueError(f"OOD variant {ood_variant} is not supported for {task_version}")
         input_space = _get_task_inputs(task_version)
         return _build_v25_sample(
             rng.choice(input_space),
@@ -1981,6 +1971,10 @@ def generate_sample(
                 template_variant=template_variant,
             )
     elif task_version == "v2.1":
+        if ood_variant and ood_variant != "base":
+            raise ValueError(f"OOD variant {ood_variant} is not supported for v2.1")
+        if prompt_variant != "output" or canonicalize_template_variant(template_variant) != "t1_current":
+            raise ValueError("v2.1 only supports canonical prompt_variant='output' and template_variant='t1_current'")
         prompt = format_prompt_v21(r1, pre_query_input, r2, post_query_input)
         cf_prompt = format_prompt_v21(r1, pre_query_input, r2_cf, post_query_input)
         same_rule_prompt = format_prompt_v21_no_switch(r1, pre_query_input, post_query_input)
@@ -2252,6 +2246,12 @@ def generate_exhaustive_dataset(
                                 template_variant=template_variant,
                             )
                     elif task_version == "v2.1":
+                        if ood_variant and ood_variant != "base":
+                            raise ValueError(f"OOD variant {ood_variant} is not supported for v2.1")
+                        if prompt_variant != "output" or canonicalize_template_variant(template_variant) != "t1_current":
+                            raise ValueError(
+                                "v2.1 only supports canonical prompt_variant='output' and template_variant='t1_current'"
+                            )
                         prompt = format_prompt_v21(r1, pre_q, r2, post_q)
                         cf_prompt = format_prompt_v21(r1, pre_q, r2_cf, post_q)
                         same_rule_prompt = format_prompt_v21_no_switch(r1, pre_q, post_q)

@@ -10,12 +10,12 @@ from src.datasets.ioi.generator import NAMES
 def parse_answer(text: str, valid_symbols: set[str] | None = None) -> str:
     """Extract the first valid name from generated text."""
 
-    names = set(valid_symbols or NAMES)
+    names = set(NAMES if valid_symbols is None else valid_symbols)
     if not names:
         return ""
 
-    canonical = {name.lower(): name for name in names}
-    ordered = sorted(canonical, key=len, reverse=True)
+    canonical = {name.lower(): name for name in sorted(names)}
+    ordered = sorted(canonical, key=lambda name: (-len(name), name))
     stripped = text.strip()
     if not stripped:
         return ""
@@ -45,6 +45,8 @@ def evaluate_batch(
     targets: list[str],
     valid_symbols: set[str] | None = None,
 ) -> dict[str, float | int | list[str]]:
+    if len(predictions) != len(targets):
+        raise ValueError(f"predictions ({len(predictions)}) and targets ({len(targets)}) must have the same length")
     n = len(targets)
     if n == 0:
         return {"exact_match": 0.0, "n_samples": 0, "parsed_outputs": []}

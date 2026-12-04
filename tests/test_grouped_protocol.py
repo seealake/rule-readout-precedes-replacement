@@ -3,6 +3,7 @@ import itertools
 import subprocess
 import sys
 from collections import Counter
+from pathlib import Path
 
 import pytest
 
@@ -32,7 +33,13 @@ assert len(ALL_RULES) == 6
 assert seen and set(seen) == {3}, seen
 assert _get_task_rules('v2.2') is ALL_RULES
 """
-    subprocess.run([sys.executable, "-B", "-c", script], check=True, capture_output=True, text=True)
+    subprocess.run(
+        [sys.executable, "-B", "-c", script],
+        cwd=Path(__file__).resolve().parents[1],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
 
 
 def test_inventory_covers_rules_and_queries_with_exact_donors(inventory):

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import re
+from typing import Any
 
 OUTPUT_SYMBOLS = {"X", "Y", "Z"}
 
@@ -20,7 +21,10 @@ def parse_answer(text: str, valid_symbols: set[str] | None = None) -> str:
     if not stripped:
         return ""
 
-    ordered_symbols = sorted((symbol for symbol in valid_symbols if symbol), key=len, reverse=True)
+    ordered_symbols = sorted(
+        (symbol for symbol in valid_symbols if symbol),
+        key=lambda symbol: (-len(symbol), symbol),
+    )
     if not ordered_symbols:
         return ""
 
@@ -51,13 +55,15 @@ def evaluate_batch(
     predictions: list[str],
     targets: list[str],
     valid_symbols: set[str] | None = None,
-) -> dict[str, float]:
+) -> dict[str, Any]:
     """Evaluate a batch of predictions.
 
     Args:
         predictions: Raw model output strings
         targets: Expected single-symbol answers (e.g. "X", "Y", "Z")
     """
+    if len(predictions) != len(targets):
+        raise ValueError(f"predictions ({len(predictions)}) and targets ({len(targets)}) must have the same length")
     n = len(targets)
     if n == 0:
         return {"exact_match": 0.0, "n_samples": 0, "parsed_outputs": []}

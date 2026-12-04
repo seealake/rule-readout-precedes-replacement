@@ -14,9 +14,7 @@ from __future__ import annotations
 import argparse
 import gc
 import json
-import subprocess
 import sys
-import time
 from pathlib import Path
 from typing import Any
 
@@ -32,11 +30,10 @@ from sklearn.model_selection import KFold
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent
-sys.path.insert(0, str(SCRIPT_DIR))
-sys.path.insert(0, str(REPO_ROOT))
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
-from run_interface_invariance import apply_structural_variant
-from experiment_runner_utils import (  # noqa: E402
+from scripts.experiment_runner_utils import (  # noqa: E402
     DEFAULT_SEEDS,
     add_wilson,
     aggregate_seed_metrics,
@@ -47,6 +44,7 @@ from experiment_runner_utils import (  # noqa: E402
     prepare_output_dir,
     save_json,
 )
+from scripts.run_interface_invariance import apply_structural_variant  # noqa: E402
 from src.datasets.ruleswitch.generator import compute_token_positions  # noqa: E402
 from src.interventions.experiment_utils import (  # noqa: E402
     _infer_attention_head_layout,

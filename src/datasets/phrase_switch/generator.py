@@ -127,14 +127,14 @@ def generate_sample(
         "rule1": rule1,
         "rule2": rule2,
         "cf_rule2": cf_rule2,
-        "valid_output_symbols": ALL_PHRASES,
+        "valid_output_symbols": list(ALL_PHRASES),
         "controls": {
             "same_rule_prompt": _build_prompt(
                 rule1=rule1, rule2=rule2,
                 pre_input=pre_input, post_input=post_input,
-                active_rule_after="Rule 2",
+                active_rule_after="Rule 1",
             ),
-            "same_rule_answer": gold_answer,
+            "same_rule_answer": pre_answer,
         },
     }
 
@@ -189,10 +189,16 @@ def generate_disjoint_random_train_test(
             "rule1": rule1,
             "rule2": rule2,
             "cf_rule2": cf_rule2,
-            "valid_output_symbols": ALL_PHRASES,
+            "valid_output_symbols": list(ALL_PHRASES),
             "controls": {
-                "same_rule_prompt": prompt,
-                "same_rule_answer": gold,
+                "same_rule_prompt": _build_prompt(
+                    rule1=rule1,
+                    rule2=rule2,
+                    pre_input=pre_in,
+                    post_input=post_in,
+                    active_rule_after="Rule 1",
+                ),
+                "same_rule_answer": rule1[pre_in],
             },
         }
 

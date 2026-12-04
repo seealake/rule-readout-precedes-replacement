@@ -33,9 +33,9 @@ def load_probe_curve(model_data: dict, position: str) -> tuple[list[int], list[f
         if row["method"] == "scaled_l1_tuned" and row["position"] == position:
             by_layer[int(row["layer"])].append(float(row["accuracy"]["test"]))
     layers = sorted(by_layer)
-    means = [float(np.mean(by_layer[l])) for l in layers]
-    lows = [float(np.min(by_layer[l])) for l in layers]
-    highs = [float(np.max(by_layer[l])) for l in layers]
+    means = [float(np.mean(by_layer[layer])) for layer in layers]
+    lows = [float(np.min(by_layer[layer])) for layer in layers]
+    highs = [float(np.max(by_layer[layer])) for layer in layers]
     return layers, means, lows, highs
 
 
@@ -50,9 +50,9 @@ def load_patch_curve(model_data: dict, position: str) -> tuple[list[int], list[f
                 float(fr["bootstrap95"][1]),
             )
     layers = sorted(rows)
-    vals = [rows[l][0] for l in layers]
-    lows = [rows[l][1] for l in layers]
-    highs = [rows[l][2] for l in layers]
+    vals = [rows[layer][0] for layer in layers]
+    lows = [rows[layer][1] for layer in layers]
+    highs = [rows[layer][2] for layer in layers]
     return layers, vals, lows, highs
 
 
@@ -151,41 +151,43 @@ def draw_panel(ax: plt.Axes, report: dict, spec: dict, index: int) -> None:
         ax.set_ylabel("Rate", fontsize=9.2, color=INK)
 
 
+def _resolve_joint_onsets(model_node: dict, model_key: str) -> tuple[int, int]:
+    pairs = {
+        (int(entry["primary"]["0.5"]["readout"]), int(entry["primary"]["0.5"]["replacement"]))
+        for entry in model_node["joint_onsets"]
+        if entry["comparison"] == "marker_readout_answer_window_replacement"
+        and entry["method"] == "scaled_l1_tuned"
+    }
+    if len(pairs) != 1:
+        raise ValueError(f"{model_key}: expected unanimous joint onsets across seeds, got {sorted(pairs)}")
+    return next(iter(pairs))
+
+
 def main(out_path: Path | None = None) -> None:
     target = Path(out_path) if out_path else OUT
     report = json.loads(REPORT.read_text(encoding="utf-8"))
-    specs = [
-        {
-            "key": "gemma3_4b_it",
-            "title": "Gemma 3 4B-IT (34L)",
-            "num_layers": 34,
-            "xticks": [0, 10, 20, 33],
-            "read_onset": 5,
-            "repl_onset": 23,
-            "show_final_overlay": True,
-        },
-        {
-            "key": "gemma3_12b_it",
-            "title": "Gemma 3 12B-IT (48L)",
-            "num_layers": 48,
-            "xticks": [0, 15, 30, 47],
-            "read_onset": 5,
-            "repl_onset": 29,
-            "show_final_overlay": False,
-        },
-        {
-            "key": "qwen25_3b_instruct",
-            "title": "Qwen2.5-3B-Instruct (36L)",
-            "num_layers": 36,
-            "xticks": [0, 12, 24, 35],
-            "read_onset": 0,
-            "repl_onset": 31,
-            "show_final_overlay": False,
-        },
-    ]
+    specs = []
+    for key, title, num_layers, xticks, show_final in (
+        ("gemma3_4b_it", "Gemma 3 4B-IT (34L)", 34, [0, 10, 20, 33], True),
+        ("gemma3_12b_it", "Gemma 3 12B-IT (48L)", 48, [0, 15, 30, 47], False),
+        ("qwen25_3b_instruct", "Qwen2.5-3B-Instruct (36L)", 36, [0, 12, 24, 35], False),
+    ):
+        read_onset, repl_onset = _resolve_joint_onsets(report["models"][key], key)
+        specs.append(
+            {
+                "key": key,
+                "title": title,
+                "num_layers": num_layers,
+                "xticks": xticks,
+                "read_onset": read_onset,
+                "repl_onset": repl_onset,
+                "show_final_overlay": show_final,
+            }
+        )
 
     plt.rcParams.update({
-        "font.family": "Times New Roman",
+        "font.family": "serif",
+        "font.serif": ["Times New Roman", "Liberation Serif", "Nimbus Roman", "DejaVu Serif"],
         "mathtext.fontset": "stix",
         "pdf.fonttype": 42,
         "ps.fonttype": 42,

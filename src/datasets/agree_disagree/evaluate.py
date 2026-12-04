@@ -8,7 +8,7 @@ VALID_LABELS = {"Agree", "Disagree"}
 
 
 def _canonical_label(label: str, valid_symbols: set[str]) -> str:
-    for candidate in valid_symbols:
+    for candidate in sorted(valid_symbols):
         if candidate.casefold() == label.casefold():
             return candidate
     return ""
@@ -45,6 +45,8 @@ def evaluate_batch(
     targets: list[str],
     valid_symbols: set[str] | None = None,
 ) -> dict[str, float | int | list[str]]:
+    if len(predictions) != len(targets):
+        raise ValueError(f"predictions ({len(predictions)}) and targets ({len(targets)}) must have the same length")
     n = len(targets)
     if n == 0:
         return {"exact_match": 0.0, "n_samples": 0, "parsed_outputs": []}

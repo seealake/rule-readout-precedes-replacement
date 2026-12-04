@@ -18,9 +18,14 @@ from __future__ import annotations
 import argparse
 import json
 import subprocess
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import matplotlib
 matplotlib.use("Agg")
@@ -70,14 +75,16 @@ def parse_args() -> argparse.Namespace:
 
 def _save_json(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w") as f:
+    with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, default=str)
 
 
 def _git_commit_hash() -> str:
     try:
         return subprocess.check_output(
-            ["git", "rev-parse", "HEAD"], stderr=subprocess.DEVNULL
+            ["git", "rev-parse", "HEAD"],
+            stderr=subprocess.DEVNULL,
+            cwd=Path(__file__).resolve().parents[1],
         ).decode().strip()
     except Exception:
         return "unknown"
@@ -307,7 +314,7 @@ def _load_causal_ref(path: str | None) -> dict[int, float]:
     if not p.exists():
         print(f"  Warning: causal ref path {p} does not exist, skipping")
         return {}
-    with open(p) as f:
+    with open(p, encoding="utf-8") as f:
         data = json.load(f)
     ref = {}
     for key, val in data.get("per_layer", {}).items():

@@ -12,9 +12,14 @@ import argparse
 import gc
 import json
 import math
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import matplotlib
 
@@ -28,7 +33,7 @@ from tqdm import tqdm
 
 from src.datasets.structswitch.evaluate import evaluate_batch
 from src.datasets.structswitch.generator import compute_token_positions, generate_structswitch_split
-from src.models.hf_wrapper import _get_hook_module, _get_layers, format_chat_prompt, generate_text
+from src.models.hf_wrapper import _get_layers, format_chat_prompt, generate_text
 from src.models.model_configs import load_model_from_config
 from src.runtime import configure_hf_environment
 
@@ -324,6 +329,8 @@ def _collect_layerwise_token_activations(
     batch_size: int,
     desc: str,
 ) -> dict[int, np.ndarray]:
+    if getattr(tokenizer, "padding_side", "right") != "right":
+        raise ValueError(f"Expected right padding_side for answer_start alignment, got {tokenizer.padding_side!r}")
     layers = _get_layers(model)
     collected: dict[int, list[np.ndarray]] = {layer_idx: [] for layer_idx in target_layers}
 
@@ -401,7 +408,8 @@ def _run_one_step_window_patch(
 
     handle = layer_module.register_forward_hook(_hook)
     try:
-        outputs = model(input_ids)
+        with torch.no_grad():
+            outputs = model(input_ids)
         log_probs = torch.nn.functional.log_softmax(outputs.logits[0, -1].detach().cpu().float(), dim=-1)
     finally:
         handle.remove()
@@ -448,7 +456,8 @@ def _run_one_step_delta_intervention(
 
     handle = layer_module.register_forward_hook(_hook)
     try:
-        outputs = model(input_ids)
+        with torch.no_grad():
+            outputs = model(input_ids)
         log_probs = torch.nn.functional.log_softmax(outputs.logits[0, -1].detach().cpu().float(), dim=-1)
     finally:
         handle.remove()
@@ -924,9 +933,10 @@ def run_step4_forward_transplant(
     if result_path.exists():
         return _load_json(result_path)
 
+    num_layers = len(_get_layers(model))
     step_dir.mkdir(parents=True, exist_ok=True)
     target_layers = _ordered_unique(
-        [layer_idx for layer_idx in range(boundary_layer - args.forward_span, boundary_layer + args.forward_span + 1) if 0 <= layer_idx < 34]
+        [layer_idx for layer_idx in range(boundary_layer - args.forward_span, boundary_layer + args.forward_span + 1) if 0 <= layer_idx < num_layers]
     )
 
     train_base = _collect_layerwise_token_activations(

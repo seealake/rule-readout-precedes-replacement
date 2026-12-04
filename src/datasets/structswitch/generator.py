@@ -93,7 +93,7 @@ def _find_last_non_whitespace_token(offsets: list[tuple[int, int]], text: str) -
             continue
         if text[start:end].strip():
             return token_index
-    return max(len(offsets) - 1, 0)
+    return -1
 
 
 def _person_support(per_schema: int, rng: random.Random) -> list[dict[str, Any]]:
@@ -272,6 +272,8 @@ def generate_structswitch_split(
     seed: int = 42,
     field_mode: str = "full",
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
+    if train_samples < 0 or test_samples < 0:
+        raise ValueError("train_samples and test_samples must be non-negative")
     if support_per_schema <= 0:
         raise ValueError("support_per_schema must be positive")
 
@@ -297,6 +299,11 @@ def generate_structswitch_split(
     for schema_name, train_count, test_count in zip(SCHEMA_NAMES, train_counts, test_counts):
         schema_rng = random.Random(rng.randint(0, 10_000_000))
         support = support_builders[schema_name](support_per_schema, schema_rng)
+        if train_count + test_count > len(support):
+            raise ValueError(
+                f"Requested {train_count + test_count} samples for schema={schema_name}, "
+                f"exceeding unique support size ({len(support)})"
+            )
         schema_rng.shuffle(support)
         train_records = support[:train_count]
         test_records = support[train_count : train_count + test_count]
@@ -334,7 +341,7 @@ def generate_structswitch_split(
 
 
 def compute_token_positions(prompt: str, tokenizer, use_chat_template: bool = True) -> dict[str, int]:
-    if use_chat_template and hasattr(tokenizer, "apply_chat_template"):
+    if use_chat_template and hasattr(tokenizer, "apply_chat_template") and getattr(tokenizer, "chat_template", None):
         text = tokenizer.apply_chat_template(
             [{"role": "user", "content": prompt}],
             tokenize=False,

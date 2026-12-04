@@ -6,6 +6,11 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import sys
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import numpy as np
 import torch
@@ -34,7 +39,7 @@ METHODS = ("output_rows", "output_rows_normmatched")
 
 
 def read_output_rows(snapshot: Path, token_ids: list[int], *, tied_embeddings: bool) -> tuple[np.ndarray, dict]:
-    index = json.loads((snapshot / "model.safetensors.index.json").read_text())
+    index = json.loads((snapshot / "model.safetensors.index.json").read_text(encoding="utf-8"))
     weights = index["weight_map"]
     keys = [key for key in weights if key == "lm_head.weight" or key.endswith(".lm_head.weight")]
     source = "lm_head"

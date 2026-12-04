@@ -17,9 +17,14 @@ import argparse
 import gc
 import json
 import subprocess
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import matplotlib
 
@@ -344,6 +349,8 @@ def _collect_layerwise_token_activations(
     desc: str,
     batch_size: int,
 ) -> dict[int, np.ndarray]:
+    if getattr(tokenizer, "padding_side", "right") != "right":
+        raise ValueError(f"Expected right padding_side for answer_start alignment, got {tokenizer.padding_side!r}")
     layers = _get_layers(model)
     collected: dict[int, list[np.ndarray]] = {layer_idx: [] for layer_idx in target_layers}
 

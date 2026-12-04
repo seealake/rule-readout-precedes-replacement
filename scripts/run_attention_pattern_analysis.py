@@ -7,9 +7,14 @@ import contextlib
 import gc
 import json
 import subprocess
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import matplotlib
 
@@ -19,7 +24,6 @@ import numpy as np
 import pandas as pd
 import torch
 from tqdm.auto import tqdm
-from transformers.models.gemma3.modeling_gemma3 import apply_rotary_pos_emb, repeat_kv
 
 from src.datasets.ruleswitch.evaluate import evaluate_batch, parse_answer
 from src.datasets.ruleswitch.generator import compute_token_positions
@@ -208,6 +212,12 @@ def _extract_attention_masses(
 
 @contextlib.contextmanager
 def _patched_attention_mask(module, *, head_idx: int, answer_pos: int, masked_positions: list[int]):
+    try:
+        from transformers.models.gemma3.modeling_gemma3 import apply_rotary_pos_emb, repeat_kv
+    except ImportError as exc:
+        raise RuntimeError(
+            "run_attention_pattern_analysis masking requires Gemma 3 in transformers>=4.50"
+        ) from exc
     original_forward = module.forward
 
     def _wrapped_forward(

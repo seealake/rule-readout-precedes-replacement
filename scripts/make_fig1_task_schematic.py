@@ -213,7 +213,8 @@ def depth_panel(ax):
 def main(out_path: Path | None = None) -> None:
     target = Path(out_path) if out_path else OUT
     plt.rcParams.update({
-        "font.family": "Times New Roman",
+        "font.family": "serif",
+        "font.serif": ["Times New Roman", "Liberation Serif", "Nimbus Roman", "DejaVu Serif"],
         "mathtext.fontset": "stix",
         "pdf.fonttype": 42,
         "ps.fonttype": 42,

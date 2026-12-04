@@ -17,9 +17,14 @@ import gc
 import json
 import math
 import subprocess
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import matplotlib
 matplotlib.use("Agg")
@@ -176,7 +181,13 @@ def _load_json(path: Path) -> dict[str, Any]:
 
 def _get_git_commit() -> str:
     try:
-        result = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True, check=True)
+        result = subprocess.run(
+            ["git", "rev-parse", "HEAD"],
+            capture_output=True,
+            text=True,
+            check=True,
+            cwd=Path(__file__).resolve().parents[1],
+        )
     except (subprocess.CalledProcessError, FileNotFoundError):
         return "unknown"
     return result.stdout.strip()

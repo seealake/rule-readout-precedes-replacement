@@ -17,7 +17,6 @@ import gc
 import json
 import subprocess
 import sys
-import time
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -28,17 +27,18 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+import torch
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent
-sys.path.insert(0, str(SCRIPT_DIR))
-sys.path.insert(0, str(REPO_ROOT))
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
 from src.reporting.intrinsic_dim import (  # noqa: E402
     _bootstrap_twonn_intrinsic_dim,
     _estimate_twonn_intrinsic_dim,
 )
-from experiment_runner_utils import (  # noqa: E402
+from scripts.experiment_runner_utils import (  # noqa: E402
     add_wilson,
     aggregate_seed_metrics,
     compute_saturation_rank,
@@ -483,7 +483,7 @@ def _run_autoencoder_suite(
             epochs=100,
             batch_size=256,
             l1_weight=float(LOCAL_AE_SPECS[ae_name]["l1_weight"]),
-            device="cuda" if __import__("torch").cuda.is_available() else "cpu",
+            device="cuda" if torch.cuda.is_available() else "cpu",
         )
         recon_deltas = reconstruct_differences(autoencoder, test_base, test_cf, batch_size=256)
         metric = run_answer_onset_delta_intervention(
@@ -538,9 +538,10 @@ def _aggregate_rank_metrics(rank_seed_metrics: dict[int, dict[int, dict[str, Any
 
 
 def _taxonomy_label(row: dict[str, Any]) -> str:
-    if row["top1_share_wr"] >= 0.7 and row["sat_rank"] <= 2 and row["two_nn_mean"] <= 4.0:
+    sat_rank = row.get("sat_rank")
+    if row["top1_share_wr"] >= 0.7 and sat_rank is not None and sat_rank <= 2 and row["two_nn_mean"] <= 4.0:
         return "mean-vector-like"
-    if row["top1_share_wr"] <= 0.25 and row["sat_rank"] >= 16 and row["two_nn_mean"] >= 8.0:
+    if row["top1_share_wr"] <= 0.25 and sat_rank is not None and sat_rank >= 16 and row["two_nn_mean"] >= 8.0:
         return "distributed"
     return "weak-distributed"
 
@@ -827,13 +828,14 @@ def _run_qwen_mini_sweep(args: argparse.Namespace, output_dir: Path) -> dict[str
 
 
 def _plot_comparison(comparison_df: pd.DataFrame, output_dir: Path) -> None:
+    colors = ["#1f4e79", "#d95f02", "#7570b3"][: len(comparison_df)]
     fig, axes = plt.subplots(1, 3, figsize=(12, 4.2))
-    axes[0].bar(comparison_df["model"], comparison_df["whole_residual_flip"], color=["#1f4e79", "#d95f02", "#7570b3"])
+    axes[0].bar(comparison_df["model"], comparison_df["whole_residual_flip"], color=colors)
     axes[0].set_title("Whole residual")
     axes[0].set_ylim(0.0, 1.0)
-    axes[1].bar(comparison_df["model"], comparison_df["two_nn_mean"], color=["#1f4e79", "#d95f02", "#7570b3"])
+    axes[1].bar(comparison_df["model"], comparison_df["two_nn_mean"], color=colors)
     axes[1].set_title("TwoNN intrinsic dim")
-    axes[2].bar(comparison_df["model"], comparison_df["top1_share_wr"], color=["#1f4e79", "#d95f02", "#7570b3"])
+    axes[2].bar(comparison_df["model"], comparison_df["top1_share_wr"], color=colors)
     axes[2].set_title("Top-1 writer share")
     axes[2].set_ylim(0.0, 1.0)
     fig.tight_layout()

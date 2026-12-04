@@ -33,15 +33,17 @@ def fit_standardized_ridge(
     *,
     alpha: float = 100.0,
 ) -> tuple[Any, dict[str, float]]:
-    """Fit a standardized ridge regressor predicting subspace coordinates from base states."""
+    """Fit a ridge regressor predicting pre-standardized subspace coordinates from base states."""
     from sklearn.linear_model import Ridge
 
     ridge = Ridge(alpha=alpha).fit(train_features, train_z_targets)
     z_pred_val = ridge.predict(val_features)
     val_mse = float(np.mean((z_pred_val - val_z_targets) ** 2))
 
-    numer = np.sum(z_pred_val * val_z_targets, axis=1)
-    denom = np.linalg.norm(z_pred_val, axis=1) * np.linalg.norm(val_z_targets, axis=1) + 1e-10
+    pred_2d = z_pred_val[:, None] if z_pred_val.ndim == 1 else z_pred_val
+    targ_2d = val_z_targets[:, None] if val_z_targets.ndim == 1 else val_z_targets
+    numer = np.sum(pred_2d * targ_2d, axis=1)
+    denom = np.linalg.norm(pred_2d, axis=1) * np.linalg.norm(targ_2d, axis=1) + 1e-10
     val_cosine = float(np.mean(numer / denom))
 
     return ridge, {"val_mse": val_mse, "val_cosine": val_cosine}

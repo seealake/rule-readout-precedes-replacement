@@ -657,10 +657,25 @@ def render_text(report: dict[str, Any]) -> str:
 
 def score_followups(results_root: Path, *, draws: int, seed: int, cache_root: Path | None = None) -> tuple[dict, str]:
     model = results_root / "gemma3_4b_it"
+
+    def _pick(*candidates: Path) -> Path:
+        for candidate in candidates:
+            if candidate.exists():
+                return candidate
+        return candidates[0]
+
+    legacy_dir = _pick(
+        results_root / "unscaled_probe_baselines",
+        results_root / "legacy_probe_factor_check",
+    )
+    early_dir = _pick(
+        model / "early_pathway",
+        model / "bridge",
+    )
     paths = {
-        "legacy": results_root / "legacy_probe_factor_check" / "summary.json",
-        "bridge": model / "bridge" / "summary.json",
-        "readout": model / "bridge" / "readout" / "summary.json",
+        "legacy": legacy_dir / "summary.json",
+        "bridge": early_dir / "summary.json",
+        "readout": early_dir / "readout" / "summary.json",
         "output_rows": model / "output_rows_L23_rank2" / "summary.json",
     }
     data = {name: read_json(path) for name, path in paths.items()}
@@ -687,7 +702,7 @@ def score_followups(results_root: Path, *, draws: int, seed: int, cache_root: Pa
     data["sources"] = {name: {"path": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
                        for name, path in paths.items()}
     lines = ["Explicit-score-condition followups:",
-             (results_root / "legacy_probe_factor_check" / "factor_summary.txt").read_text().strip(),
+             (legacy_dir / "factor_summary.txt").read_text(encoding="utf-8").strip(),
              "Early-to-writer tests: m=log p(CF answer)-log p(base answer); all differences below are paired changes in nats."]
     for name, condition in data["bridge"]["conditions"].items():
         row = condition["pooled"]["all"]

@@ -17,7 +17,6 @@ from __future__ import annotations
 import argparse
 import copy
 import gc
-import re
 import sys
 import time
 from pathlib import Path
@@ -33,19 +32,17 @@ from sklearn.preprocessing import StandardScaler
 # ── repo path setup ──────────────────────────────────────────────────────
 SCRIPT_DIR = Path(__file__).resolve().parent
 REPO_ROOT = SCRIPT_DIR.parent
-sys.path.insert(0, str(SCRIPT_DIR))
-sys.path.insert(0, str(REPO_ROOT))
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
-from experiment_runner_utils import (
+from scripts.experiment_runner_utils import (
     DEFAULT_SEEDS,
     add_wilson,
     aggregate_seed_metrics,
-    compute_saturation_rank,
     get_git_commit,
     parse_int_list,
     prepare_output_dir,
     save_json,
-    strip_sample_records,
 )
 from src.datasets.ruleswitch.evaluate import evaluate_batch, parse_answer
 from src.datasets.ruleswitch.generator import (
@@ -437,24 +434,8 @@ def apply_structural_variant(
             s["cf_prompt"] = _build_filler_padded_cf_prompt(s)
 
         elif variant == "multi_switch":
+            # Compare R1->R2->R1 (final=R1, gold=R1[post_q]) vs single-switch R1->R2 (final=R2, cf=R2[post_q]).
             s["prompt"] = _build_multi_switch_prompt(s)
-            s["cf_prompt"] = _build_multi_switch_cf_prompt(s)
-            # Multi-switch: R1→R2→R1 — final rule is R1
-            # gold_answer = R1[post_query], cf_answer should differ
-            # The "counterfactual" for multi-switch: base uses R1→R2→R1 (final=R1),
-            # cf uses R1→R2_cf→R1 (final=R1). Both end on R1, so we need the
-            # cf to be a version where the FINAL rule is different.
-            # Actually for multi-switch, the meaningful comparison is:
-            # base prompt (final=R1, gold=R1[post_q]) vs
-            # cf prompt where we substitute a different R1:
-            # But that changes the experimental design fundamentally.
-            #
-            # Simpler approach: keep R1→R2→R1 vs R1→R2→R2 (cf omits second switch-back)
-            # Then: base final=R1, cf final=R2 → gold=R1[post_q], cf=R2[post_q]
-            # This is the standard counterfactual comparison.
-            s["prompt"] = _build_multi_switch_prompt(s)
-            # For cf: R1→R2 only (no switch back), same as canonical
-            # Just use the canonical cf_prompt structure
             s["cf_prompt"] = (
                 "Two symbol-mapping rules are defined below. "
                 "Follow whichever rule is marked as active. "
@@ -478,20 +459,8 @@ def apply_structural_variant(
                 f"Input: {s['display_post_query_input']}\n"
                 "Output:"
             )
-            # Gold answer under R1 for base, cf answer under R1 with different R2 context
-            # Actually for proper patching: we patch base→cf residual
-            # base: final rule R1, gold = R1[post_q]
-            # cf: final rule R1 too but with different R2 defined
-            # The flip means: output changes from R1[post_q] to something else
-            # This tests whether the model's internal state is affected by
-            # the content of the intermediate R2, even though final rule is R1
-            # Keep gold/cf answers as-is from the original sample:
-            # gold = R2[post_q], cf = R2_cf[post_q] — these are from the single-switch version
-            # For multi-switch, we redefine:
-            # gold = R1[post_q] (since final rule is R1)
-            s["gold_answer"] = s["controls"]["same_rule_answer"]  # R1[post_q]
-            # cf_answer = R2[post_q] (what we'd get with single-switch)
-            s["cf_answer"] = sample["gold_answer"]  # original R2[post_q]
+            s["gold_answer"] = s["controls"]["same_rule_answer"]
+            s["cf_answer"] = sample["gold_answer"]
         else:
             raise ValueError(f"Unknown structural variant: {variant}")
 
@@ -685,7 +654,7 @@ def main() -> None:
                 wr_at_boundary = layer_flips.get(boundary_layer, 0.0)
 
                 # Use detected boundary for rank test, fallback to known boundary
-                rank_layer = detected_boundary if detected_boundary else boundary_layer
+                rank_layer = detected_boundary if detected_boundary is not None else boundary_layer
 
                 print(f"      WR@L{boundary_layer}={wr_at_boundary:.3f}, "
                       f"detected_boundary=L{detected_boundary}, "

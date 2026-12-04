@@ -6,6 +6,10 @@ loading:
   device_map: auto
   load_in_8bit: true
 
+architecture:
+  num_layers: 48
+  d_model: 3840
+
 generation:
   temperature: 0.0
   max_new_tokens: 8

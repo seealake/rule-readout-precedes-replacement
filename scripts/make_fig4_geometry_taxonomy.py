@@ -23,7 +23,6 @@ STEP9_12B = ROOT / "results" / "phase2_diagnostics" / "20260411_step9_ood_fix_l2
 STEP7_12B = ROOT / "results" / "phase2_diagnostics" / "20260411_034717" / "step7_12b_onset_sweep" / "summary.json"
 PHI3 = ROOT / "results" / "olmo2_replication" / "formal_gate_first_local_retry" / "phi3_mini_4k_instruct" / "full_replication" / "summary.json"
 FV_FAIL = ROOT / "results" / "fv_failure_analysis" / "formal_run" / "summary.json"
-PROBE_STEER = ROOT / "results" / "probe_steering_bridge" / "20260417_185110" / "summary.json"
 SCALE_MAIN = ROOT / "results" / "complexity_rank_relation_formal" / "20260412_041508" / "summary.json"
 SCALE_10 = ROOT / "results" / "complexity_rank_relation_oos" / "20260414_004805" / "summary.json"
 OUT = ROOT / "outputs" / "figures" / "fig4_taxonomy.pdf"
@@ -60,7 +59,6 @@ def main(out_path: Path | None = None) -> None:
     c12b = json.loads(STEP7_12B.read_text(encoding="utf-8"))
     phi3 = json.loads(PHI3.read_text(encoding="utf-8"))
     fv = json.loads(FV_FAIL.read_text(encoding="utf-8"))
-    ps = json.loads(PROBE_STEER.read_text(encoding="utf-8"))
     scale_main = json.loads(SCALE_MAIN.read_text(encoding="utf-8"))
     scale_10 = json.loads(SCALE_10.read_text(encoding="utf-8"))
 
@@ -97,7 +95,7 @@ def main(out_path: Path | None = None) -> None:
         "Phi-3 mini": float(phi3["whole_residual"]["pooled_flip_rate"]),
     }
     pca90 = {
-        "Gemma 4B": 3,
+        "Gemma 4B": int(round(float(deep["reference_4b"]["intrinsic_dimension"]["pca_rank_90"]))),
         "Mistral 7B": int(round(float(deep["mistral_suite"]["intrinsic_dimension"]["pca_rank_90"]["mean"]))),
         "Qwen 3B": int(round(float(deep["qwen_suite"]["intrinsic_dimension"]["pca_rank_90"]["mean"]))),
     }
@@ -105,6 +103,11 @@ def main(out_path: Path | None = None) -> None:
     l23_l24_r2 = float(multisite["aggregate_layer_conditions"]["joint_window_l23_l24"]["pooled_flip_rate"])
 
     # Panel (b) data: Multi-model operators & OOD transfer (G4B, G12B, Q3B)
+    e4_xfer = float(e4["variants"]["symbol"]["layers"]["23"]["id_direct_rank2"]["flip_to_cf_rate"])
+    s9_xfer = float(s9_12b["variants"]["symbol"]["id_direct"]["flip_to_cf_rate"])
+    if abs(e4_xfer - s9_xfer) >= 1e-9:
+        raise ValueError(f"Expected matching 4B/12B direct symbol transfer rates, got {e4_xfer} vs {s9_xfer}")
+
     bar_rows = [
         {"label": "G4B SVD r2", "val": float(fv["progression"]["rank2_oracle"]["pooled_flip_rate"]), "color": BLUE},
         {"label": "G4B Sym. refit", "val": float(e4["variants"]["symbol"]["layers"]["23"]["refit_components"]["pc1_pc2"]["flip_to_cf_rate"]), "color": TEAL},
@@ -113,7 +116,7 @@ def main(out_path: Path | None = None) -> None:
         {"label": "G4B Norm mean", "val": float(fv["progression"]["fv_dir_full_norm"]["pooled_flip_rate"]), "color": AMBER},
         {"label": "G4B Ridge", "val": float(dir3["c3_2"]["aggregate_methods"]["linear_ridge"]["pooled_flip_rate"]), "color": AMBER},
         {"label": "Q3B Local AE", "val": float(deep["qwen_suite"]["autoencoder_best_flip"]["mean"]), "color": CRIMSON},
-        {"label": "4B/12B Sym. xfer", "val": float(s9_12b["variants"]["symbol"]["id_direct"]["flip_to_cf_rate"]), "color": GRAY},
+        {"label": "4B/12B Sym. xfer", "val": s9_xfer, "color": GRAY},
     ]
 
     # Panel (c) data: 3x3..10x10 alphabet scaling (Gemma 4B)
@@ -139,7 +142,8 @@ def main(out_path: Path | None = None) -> None:
     ))
 
     plt.rcParams.update({
-        "font.family": "Times New Roman",
+        "font.family": "serif",
+        "font.serif": ["Times New Roman", "Liberation Serif", "Nimbus Roman", "DejaVu Serif"],
         "mathtext.fontset": "stix",
         "pdf.fonttype": 42,
         "ps.fonttype": 42,

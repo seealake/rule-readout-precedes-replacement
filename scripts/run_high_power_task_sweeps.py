@@ -5,14 +5,19 @@ from __future__ import annotations
 import argparse
 import gc
 import importlib
+import sys
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import numpy as np
 import pandas as pd
 import torch
 
-from experiment_runner_utils import (
+from scripts.experiment_runner_utils import (
     DEFAULT_PHASE_A_LAYERS,
     DEFAULT_SEEDS,
     add_wilson,

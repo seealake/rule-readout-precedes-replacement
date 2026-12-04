@@ -48,9 +48,13 @@ def evaluate_batch(
 
     Returns dict with language_match_rate and per-sample details.
     """
+    if len(predictions) != len(target_lang_codes):
+        raise ValueError(
+            f"predictions ({len(predictions)}) and target_lang_codes ({len(target_lang_codes)}) must have the same length"
+        )
     n = len(predictions)
     if n == 0:
-        return {"language_match_rate": 0.0, "n_samples": 0, "detected_languages": []}
+        return {"language_match_rate": 0.0, "n_samples": 0, "detected_languages": [], "matches": []}
 
     detected = [detect_language(pred) for pred in predictions]
     matches = [det == target for det, target in zip(detected, target_lang_codes)]

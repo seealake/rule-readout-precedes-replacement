@@ -17,9 +17,14 @@ import argparse
 import gc
 import json
 import subprocess
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import numpy as np
 import torch
@@ -28,7 +33,6 @@ from tqdm.auto import tqdm
 
 from src.datasets.language_switch.evaluate import detect_language, evaluate_batch
 from src.datasets.language_switch.generator import (
-    LANGUAGES,
     TARGET_LANGUAGES,
     compute_token_positions,
     generate_disjoint_random_train_test,
@@ -37,12 +41,10 @@ from src.interventions.experiment_utils import (
     _get_hook_module,
     collect_token_activations,
     format_chat_prompt,
-    generate_baseline_outputs,
-    greedy_decode_until_answer,
 )
 from src.models.hf_wrapper import generate_text, load_model
 from src.models.model_configs import load_model_config
-from src.reporting.statistics import bootstrap_confidence_interval, wilson_score_interval
+from src.reporting.statistics import wilson_score_interval
 from src.runtime import configure_hf_environment
 
 

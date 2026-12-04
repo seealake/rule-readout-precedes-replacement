@@ -37,10 +37,7 @@ def _mean(values: list[float]) -> float:
     return float(np.mean(np.asarray(values, dtype=float)))
 
 
-def _interchange_seeds(layer: int, head: int) -> list[float]:
-    path = INTERCHANGE / "per_head_interchange_rows.csv"
-    with path.open(newline="", encoding="utf-8") as handle:
-        rows = list(csv.DictReader(handle))
+def _interchange_seeds(rows: list[dict[str, str]], layer: int, head: int) -> list[float]:
     return [
         float(row["interchange_flip_to_cf_rate"])
         for row in rows
@@ -48,10 +45,7 @@ def _interchange_seeds(layer: int, head: int) -> list[float]:
     ]
 
 
-def _best_interchange_by_seed(layer: int) -> list[float]:
-    path = INTERCHANGE / "per_head_interchange_rows.csv"
-    with path.open(newline="", encoding="utf-8") as handle:
-        rows = list(csv.DictReader(handle))
+def _best_interchange_by_seed(rows: list[dict[str, str]], layer: int) -> list[float]:
     grouped: dict[int, list[float]] = {}
     for row in rows:
         if int(row["layer"]) != layer:
@@ -163,10 +157,23 @@ def _draw_bridge_panel(ax: plt.Axes, report: dict) -> None:
         else:
             ax.text(xi, m - lo - 0.09, f"{m:.2f}", ha="center", va="top", fontsize=9.0, color=INK)
 
+    blk_nats = float(
+        report["score_condition_followups"]["bridge"]["bridges"]["L17_answer_window"]["blocked_by_h3"]["pooled"]["all"][
+            "margin"
+        ]["mean"]
+    )
+    trajs = report["score_condition_followups"]["readout"]["pooled_trajectories"]
+    traj_l17 = {
+        int(row["layer"]): float(row["summary"]["all"]["metrics"]["edited_predicts_cf"]["mean"])
+        for row in trajs
+        if row["condition"] == "L17_answer_window_early" and row["position"] == "final_prompt"
+    }
+    p17 = f"{traj_l17[17]:.2f}".lstrip("0")
+    p23 = f"{traj_l17[23]:.2f}".lstrip("0")
     ax.text(
         2.0,
         3.02,
-        "blk: \u22121.20 nats\n" + r"probe: .92$\to$.39",
+        f"blk: \u2212{blk_nats:.2f} nats\n" + rf"probe: {p17}$\to${p23}",
         ha="center",
         va="bottom",
         fontsize=9.0,
@@ -202,17 +209,19 @@ def main(out_path: Path | None = None) -> None:
     direct = _summary_series(circuit["mediation"]["direct_h3"])
     l24_window = _summary_series(circuit["mediation"]["l24_window"])
 
-    h3_interchange = _interchange_seeds(23, 3)
-    l24_interchange = _best_interchange_by_seed(24)
+    with (INTERCHANGE / "per_head_interchange_rows.csv").open(newline="", encoding="utf-8") as handle:
+        interchange_rows = list(csv.DictReader(handle))
+    h3_interchange = _interchange_seeds(interchange_rows, 23, 3)
+    l24_interchange = _best_interchange_by_seed(interchange_rows, 24)
     l24_ablate_top = ablation["aggregate"]["layers"]["layer_24"]["top_head_rate_summary"]
 
     left_rows = [
-        {"label": "Whole L23", "value": whole[0], "low": whole[1], "high": whole[2], "seeds": whole[3], "color": BLUE},
-        {"label": "Drop: H3 abl.", "value": canonical[0], "low": canonical[1], "high": canonical[2], "seeds": canonical[3], "color": BLUE},
-        {"label": "H3 window", "value": _mean(h3_interchange), "low": min(h3_interchange), "high": max(h3_interchange), "seeds": h3_interchange, "color": BLUE},
-        {"label": "H3 marker", "value": 0.0, "low": 0.0, "high": 0.0, "seeds": [0.0, 0.0, 0.0], "color": GRAY},
-        {"label": "Drop: L24 abl.", "value": float(l24_ablate_top["seed_mean"]), "low": float(l24_ablate_top["seed_bootstrap95"]["low"]), "high": float(l24_ablate_top["seed_bootstrap95"]["high"]), "seeds": [0.0, 0.0, 0.0], "color": GRAY},
-        {"label": "L24 interch.", "value": max(l24_interchange), "low": min(l24_interchange), "high": max(l24_interchange), "seeds": l24_interchange, "color": GRAY},
+        {"label": "Whole L23", "value": whole[0], "low": whole[1], "high": whole[2], "color": BLUE},
+        {"label": "Drop: H3 abl.", "value": canonical[0], "low": canonical[1], "high": canonical[2], "color": BLUE},
+        {"label": "H3 window", "value": _mean(h3_interchange), "low": min(h3_interchange), "high": max(h3_interchange), "color": BLUE},
+        {"label": "H3 marker", "value": 0.0, "low": 0.0, "high": 0.0, "color": GRAY},
+        {"label": "Drop: L24 abl.", "value": float(l24_ablate_top["seed_mean"]), "low": float(l24_ablate_top["seed_bootstrap95"]["low"]), "high": float(l24_ablate_top["seed_bootstrap95"]["high"]), "color": GRAY},
+        {"label": "L24 interch.", "value": _mean(l24_interchange), "low": min(l24_interchange), "high": max(l24_interchange), "color": GRAY},
     ]
 
     right_rows = [
@@ -225,7 +234,8 @@ def main(out_path: Path | None = None) -> None:
     ]
 
     plt.rcParams.update({
-        "font.family": "Times New Roman",
+        "font.family": "serif",
+        "font.serif": ["Times New Roman", "Liberation Serif", "Nimbus Roman", "DejaVu Serif"],
         "mathtext.fontset": "stix",
         "pdf.fonttype": 42,
         "ps.fonttype": 42,

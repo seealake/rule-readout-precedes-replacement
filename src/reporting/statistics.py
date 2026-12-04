@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from typing import Any, Callable
+from collections.abc import Callable
+from typing import Any
 
 import numpy as np
 from scipy.stats import binomtest, norm
@@ -27,12 +28,22 @@ def wilson_score_interval(successes: int, total: int, alpha: float = WILSON_ALPH
     return float(lower), float(upper)
 
 
-def mcnemar_exact(binary_a: np.ndarray, binary_b: np.ndarray) -> dict[str, Any]:
-    if binary_a.shape != binary_b.shape:
-        raise ValueError("McNemar inputs must have the same shape")
-
+def mcnemar_exact(binary_a: np.ndarray | list[bool], binary_b: np.ndarray | list[bool]) -> dict[str, Any]:
     a = np.asarray(binary_a, dtype=bool)
     b = np.asarray(binary_b, dtype=bool)
+    if a.shape != b.shape:
+        raise ValueError("McNemar inputs must have the same shape")
+    if a.size == 0:
+        return {
+            "n": 0,
+            "concordant_zero": 0,
+            "concordant_one": 0,
+            "b_only": 0,
+            "a_only": 0,
+            "discordant": 0,
+            "delta_rate": 0.0,
+            "p_value": 1.0,
+        }
     b_only = int(np.sum((~a) & b))
     a_only = int(np.sum(a & (~b)))
     concordant_zero = int(np.sum((~a) & (~b)))
@@ -59,6 +70,8 @@ def bootstrap_confidence_interval(
     alpha: float = 0.05,
     seed: int = 0,
 ) -> dict[str, Any]:
+    if n_boot <= 0:
+        raise ValueError("n_boot must be positive")
     array = np.asarray(values, dtype=np.float64)
     if array.size == 0:
         return {
@@ -96,6 +109,8 @@ def paired_bootstrap_mean_difference(
     alpha: float = 0.05,
     seed: int = 0,
 ) -> dict[str, Any]:
+    if n_boot <= 0:
+        raise ValueError("n_boot must be positive")
     array_a = np.asarray(values_a, dtype=np.float64)
     array_b = np.asarray(values_b, dtype=np.float64)
     if array_a.shape != array_b.shape:
@@ -279,6 +294,8 @@ def bootstrap_power_analysis(
     fraction of bootstrap replicates that would reject the null.
     """
 
+    if n_boot <= 0:
+        raise ValueError("n_boot must be positive")
     array_a = np.asarray(values_a, dtype=np.float64)
     array_b = np.asarray(values_b, dtype=np.float64)
     if array_a.ndim != 1 or array_b.ndim != 1:

@@ -64,7 +64,14 @@ def detect_format(text: str) -> str | None:
 
 def parse_structured_output(text: str) -> dict[str, Any]:
     stripped = strip_markdown_fences(text)
-    detected_format = detect_format(stripped)
+    candidate = stripped.lstrip()
+    if candidate.startswith("{"):
+        detected_format = JSON_FORMAT
+    elif candidate:
+        first_line = candidate.splitlines()[0].strip()
+        detected_format = YAML_FORMAT if (":" in first_line and not first_line.startswith("{")) else None
+    else:
+        detected_format = None
     if detected_format == JSON_FORMAT:
         candidate = _extract_json_candidate(stripped)
         try:

@@ -9,8 +9,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 import time
 from pathlib import Path
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import matplotlib
 matplotlib.use("Agg")
@@ -73,7 +78,7 @@ def main() -> None:
     print("=" * 70)
 
     if results_path.exists():
-        with open(results_path) as handle:
+        with open(results_path, encoding="utf-8") as handle:
             results = json.load(handle)
     else:
         results = {
@@ -91,164 +96,168 @@ def main() -> None:
 
     print("\nLoading model...")
     model, tokenizer = load_model(model_id="google/gemma-3-4b-it")
-
-    print("Collecting ID reference subspaces...")
-    id_train = generate_dataset(n_samples=TRAIN_SAMPLES, seed=42, task_version="v2.2")
-    id_state: dict[int, dict[str, np.ndarray | float]] = {}
-    for layer_idx in LATE_LAYERS:
-        train_base, train_cf = collect_paired_token_activations(
-            model,
-            tokenizer,
-            id_train,
-            layer_idx=layer_idx,
-            hook_point="resid_post",
-            desc_prefix=f"ID L{layer_idx}",
-        )
-        pca_info = compute_pca_basis(train_base, train_cf, rank=16)
-        id_state[layer_idx] = {
-            "train_base": train_base,
-            "train_cf": train_cf,
-            "v2": pca_info["Vt"][:2],
-        }
-        results["id_reference"][str(layer_idx)] = {
-            "pca_rank2_explained_var": float(_safe_second_explained_var(pca_info["explained_variance"])),
-        }
-        _save_json(results_path, results)
-
-    for variant in OOD_VARIANTS:
-        print(f"\n===== OOD variant: {variant} =====")
-        variant_results = results["variants"].setdefault(variant, {"layers": {}})
-        train_data = generate_ood_dataset(
-            variant=variant,
-            n_samples=TRAIN_SAMPLES,
-            seed=42,
-            task_version="v2.2",
-            exhaustive=False,
-        )
-        test_data = generate_ood_dataset(
-            variant=variant,
-            n_samples=TEST_SAMPLES,
-            seed=99,
-            task_version="v2.2",
-            exhaustive=False,
-        )
-        baseline_outputs = generate_baseline_outputs(model, tokenizer, test_data, batch_size=8)
-        gold_base_ids = compute_gold_token_ids(tokenizer, test_data, "gold_answer")
-        gold_cf_ids = compute_gold_token_ids(tokenizer, test_data, "cf_answer")
-
+    try:
+        print("Collecting ID reference subspaces...")
+        id_train = generate_dataset(n_samples=TRAIN_SAMPLES, seed=42, task_version="v2.2")
+        id_state: dict[int, dict[str, np.ndarray | float]] = {}
         for layer_idx in LATE_LAYERS:
-            if str(layer_idx) in variant_results["layers"]:
-                print(f"  Layer {layer_idx}: reuse saved results")
-                continue
-
-            print(f"  Layer {layer_idx}: collect OOD activations")
             train_base, train_cf = collect_paired_token_activations(
                 model,
                 tokenizer,
-                train_data,
+                id_train,
                 layer_idx=layer_idx,
                 hook_point="resid_post",
-                desc_prefix=f"{variant} train L{layer_idx}",
+                desc_prefix=f"ID L{layer_idx}",
             )
-            test_base, test_cf = collect_paired_token_activations(
-                model,
-                tokenizer,
-                test_data,
-                layer_idx=layer_idx,
-                hook_point="resid_post",
-                desc_prefix=f"{variant} test L{layer_idx}",
-            )
-
-            true_diff = test_cf - test_base
-            train_diff = train_cf - train_base
             pca_info = compute_pca_basis(train_base, train_cf, rank=16)
-            ood_v2 = pca_info["Vt"][:2]
-            id_v2 = id_state[layer_idx]["v2"]
-
-            refit_components = _evaluate_refit_components(
-                model,
-                tokenizer,
-                test_data,
-                baseline_outputs,
-                gold_base_ids,
-                gold_cf_ids,
-                layer_idx,
-                true_diff,
-                ood_v2,
-            )
-
-            id_direct_delta = (true_diff @ id_v2.T) @ id_v2
-            id_direct_metrics = run_answer_onset_delta_intervention(
-                model,
-                tokenizer,
-                test_data,
-                layer_idx=layer_idx,
-                hook_point="resid_post",
-                deltas=id_direct_delta,
-                baseline_outputs=baseline_outputs,
-                gold_base_ids=gold_base_ids,
-                gold_cf_ids=gold_cf_ids,
-            )
-
-            alignment = _compute_alignment_metrics(id_v2, ood_v2, train_diff, true_diff)
-            aligned_metrics = run_answer_onset_delta_intervention(
-                model,
-                tokenizer,
-                test_data,
-                layer_idx=layer_idx,
-                hook_point="resid_post",
-                deltas=alignment["aligned_delta_test"],
-                baseline_outputs=baseline_outputs,
-                gold_base_ids=gold_base_ids,
-                gold_cf_ids=gold_cf_ids,
-            )
-
-            print(f"    Refit rank-2 flip={refit_components['pc1_pc2']['flip_to_cf_rate']:.3f}")
-            print(
-                f"    ID-direct flip={id_direct_metrics['flip_to_cf_rate']:.3f} | "
-                f"aligned flip={aligned_metrics['flip_to_cf_rate']:.3f}"
-            )
-
-            local_result = _run_refit_local_ae(
-                model,
-                tokenizer,
-                train_base,
-                train_cf,
-                test_base,
-                test_cf,
-                test_data,
-                baseline_outputs,
-                gold_base_ids,
-                gold_cf_ids,
-                layer_idx,
-                variant,
-                ood_v2,
-                model_dir,
-            )
-            print(
-                f"    Local recon flip={local_result['recon_chain']['flip_to_cf_rate']:.3f} | "
-                f"latent flip={local_result['latent_full_set']['flip_to_cf_rate']:.3f}"
-            )
-
-            variant_results["layers"][str(layer_idx)] = {
+            id_state[layer_idx] = {
+                "train_base": train_base,
+                "train_cf": train_cf,
+                "v2": pca_info["Vt"][:2],
+            }
+            results["id_reference"][str(layer_idx)] = {
                 "pca_rank2_explained_var": float(_safe_second_explained_var(pca_info["explained_variance"])),
-                "id_direct_rank2": id_direct_metrics,
-                "refit_components": refit_components,
-                "alignment": {
-                    "principal_angles_deg": alignment["principal_angles_deg"],
-                    "subspace_overlap": alignment["subspace_overlap"],
-                    "procrustes_disparity": alignment["procrustes_disparity"],
-                    "aligned_to_id": aligned_metrics,
-                },
-                "local_ae": local_result,
             }
             _save_json(results_path, results)
 
-    _plot_refit_summary(results, output_dir / "phase_e4_refit_summary.png")
-    _plot_alignment_summary(results, output_dir / "phase_e4_alignment_summary.png")
-    print(f"\nSaved: {results_path}")
-    print(f"Saved: {output_dir / 'phase_e4_refit_summary.png'}")
-    print(f"Saved: {output_dir / 'phase_e4_alignment_summary.png'}")
+        for variant in OOD_VARIANTS:
+            print(f"\n===== OOD variant: {variant} =====")
+            variant_results = results["variants"].setdefault(variant, {"layers": {}})
+            train_data = generate_ood_dataset(
+                variant=variant,
+                n_samples=TRAIN_SAMPLES,
+                seed=42,
+                task_version="v2.2",
+                exhaustive=False,
+            )
+            test_data = generate_ood_dataset(
+                variant=variant,
+                n_samples=TEST_SAMPLES,
+                seed=99,
+                task_version="v2.2",
+                exhaustive=False,
+            )
+            baseline_outputs = generate_baseline_outputs(model, tokenizer, test_data, batch_size=8)
+            gold_base_ids = compute_gold_token_ids(tokenizer, test_data, "gold_answer")
+            gold_cf_ids = compute_gold_token_ids(tokenizer, test_data, "cf_answer")
+
+            for layer_idx in LATE_LAYERS:
+                if str(layer_idx) in variant_results["layers"]:
+                    print(f"  Layer {layer_idx}: reuse saved results")
+                    continue
+
+                print(f"  Layer {layer_idx}: collect OOD activations")
+                train_base, train_cf = collect_paired_token_activations(
+                    model,
+                    tokenizer,
+                    train_data,
+                    layer_idx=layer_idx,
+                    hook_point="resid_post",
+                    desc_prefix=f"{variant} train L{layer_idx}",
+                )
+                test_base, test_cf = collect_paired_token_activations(
+                    model,
+                    tokenizer,
+                    test_data,
+                    layer_idx=layer_idx,
+                    hook_point="resid_post",
+                    desc_prefix=f"{variant} test L{layer_idx}",
+                )
+
+                true_diff = test_cf - test_base
+                train_diff = train_cf - train_base
+                pca_info = compute_pca_basis(train_base, train_cf, rank=16)
+                ood_v2 = pca_info["Vt"][:2]
+                id_v2 = id_state[layer_idx]["v2"]
+
+                refit_components = _evaluate_refit_components(
+                    model,
+                    tokenizer,
+                    test_data,
+                    baseline_outputs,
+                    gold_base_ids,
+                    gold_cf_ids,
+                    layer_idx,
+                    true_diff,
+                    ood_v2,
+                )
+
+                id_direct_delta = (true_diff @ id_v2.T) @ id_v2
+                id_direct_metrics = run_answer_onset_delta_intervention(
+                    model,
+                    tokenizer,
+                    test_data,
+                    layer_idx=layer_idx,
+                    hook_point="resid_post",
+                    deltas=id_direct_delta,
+                    baseline_outputs=baseline_outputs,
+                    gold_base_ids=gold_base_ids,
+                    gold_cf_ids=gold_cf_ids,
+                )
+
+                alignment = _compute_alignment_metrics(id_v2, ood_v2, train_diff, true_diff)
+                aligned_metrics = run_answer_onset_delta_intervention(
+                    model,
+                    tokenizer,
+                    test_data,
+                    layer_idx=layer_idx,
+                    hook_point="resid_post",
+                    deltas=alignment["aligned_delta_test"],
+                    baseline_outputs=baseline_outputs,
+                    gold_base_ids=gold_base_ids,
+                    gold_cf_ids=gold_cf_ids,
+                )
+
+                print(f"    Refit rank-2 flip={refit_components['pc1_pc2']['flip_to_cf_rate']:.3f}")
+                print(
+                    f"    ID-direct flip={id_direct_metrics['flip_to_cf_rate']:.3f} | "
+                    f"aligned flip={aligned_metrics['flip_to_cf_rate']:.3f}"
+                )
+
+                local_result = _run_refit_local_ae(
+                    model,
+                    tokenizer,
+                    train_base,
+                    train_cf,
+                    test_base,
+                    test_cf,
+                    test_data,
+                    baseline_outputs,
+                    gold_base_ids,
+                    gold_cf_ids,
+                    layer_idx,
+                    variant,
+                    ood_v2,
+                    model_dir,
+                )
+                print(
+                    f"    Local recon flip={local_result['recon_chain']['flip_to_cf_rate']:.3f} | "
+                    f"latent flip={local_result['latent_full_set']['flip_to_cf_rate']:.3f}"
+                )
+
+                variant_results["layers"][str(layer_idx)] = {
+                    "pca_rank2_explained_var": float(_safe_second_explained_var(pca_info["explained_variance"])),
+                    "id_direct_rank2": id_direct_metrics,
+                    "refit_components": refit_components,
+                    "alignment": {
+                        "principal_angles_deg": alignment["principal_angles_deg"],
+                        "subspace_overlap": alignment["subspace_overlap"],
+                        "procrustes_disparity": alignment["procrustes_disparity"],
+                        "aligned_to_id": aligned_metrics,
+                    },
+                    "local_ae": local_result,
+                }
+                _save_json(results_path, results)
+
+        _plot_refit_summary(results, output_dir / "phase_e4_refit_summary.png")
+        _plot_alignment_summary(results, output_dir / "phase_e4_alignment_summary.png")
+        print(f"\nSaved: {results_path}")
+        print(f"Saved: {output_dir / 'phase_e4_refit_summary.png'}")
+        print(f"Saved: {output_dir / 'phase_e4_alignment_summary.png'}")
+    finally:
+        del model, tokenizer
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
 
 
 def _safe_second_explained_var(explained_variance: list[float]) -> float:
@@ -381,11 +390,12 @@ def _run_refit_local_ae(
 
     checkpoint_path = model_dir / f"ood_{variant}_layer{layer_idx}_{LOCAL_MODEL_NAME}.pt"
     d_model = train_base.shape[1]
+    device = "cuda" if torch.cuda.is_available() else "cpu"
     if checkpoint_path.exists():
         checkpoint = torch.load(checkpoint_path, map_location="cpu")
         autoencoder = build_local_autoencoder(LOCAL_MODEL_NAME, d_model)
         autoencoder.load_state_dict(checkpoint["state_dict"])
-        autoencoder.to("cuda")
+        autoencoder.to(device)
         autoencoder.eval()
         val_recon_loss = float(checkpoint["val_recon_loss"])
     else:
@@ -399,7 +409,7 @@ def _run_refit_local_ae(
             ae_val,
             l1_weight=spec["l1_weight"],
             epochs=200,
-            device="cuda",
+            device=device,
         )
         torch.save(
             {
@@ -542,7 +552,7 @@ def _plot_alignment_summary(results: dict[str, object], output_path: Path) -> No
 
 
 def _save_json(path: Path, payload: dict[str, object]) -> None:
-    with open(path, "w") as handle:
+    with open(path, "w", encoding="utf-8") as handle:
         json.dump(payload, handle, indent=2, default=_json_default)
 
 

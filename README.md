@@ -23,6 +23,7 @@ python scripts/reproduce_figures.py
 
 | Paper item | Saved outputs | Primary scripts |
 |---|---|---|
+| Fig. 1 (task schematic) | — | `scripts/make_fig1_task_schematic.py` |
 | Fig. 2, Table 1 (BF16 scans & probes) | `results/rebuttal_v1/report/report.json` | `scripts/run_matched_layer_scan.py`, `scripts/analyze_matched_probes.py`, `scripts/analyze_unscaled_probe_baselines.py`, `scripts/make_fig2_timing_dissociation.py` |
 | Fig. 3 (4B L23 circuit & L17 bridge) | `results/circuit_path_4b/`, `results/per_head_interchange/`, `results/rebuttal_v1/gemma3_4b_it/bridge/` | `scripts/run_circuit_path_4b.py`, `scripts/run_per_head_ablation.py`, `scripts/run_per_head_interchange.py`, `scripts/run_early_pathway_mediation.py`, `scripts/analyze_early_pathway_readout.py`, `scripts/make_fig3_writer_circuit.py` |
 | Sec. 4 (4B geometry, coupling, manifold) | `results/rebuttal_v1/gemma3_4b_it/geometry_L23_rank2/`, `results/direction3_linear_ceiling/`, `results/multi_site_ceiling_test/`, `results/fv_failure_analysis/`, `results/on_manifold_check/` | `scripts/run_subspace_semantics.py`, `scripts/run_unembedding_row_baseline.py`, `scripts/run_linear_subspace_ceiling.py`, `scripts/run_multi_site_ceiling_test.py`, `scripts/run_mean_vector_failure_analysis.py`, `scripts/run_on_manifold_check.py` |
@@ -35,7 +36,7 @@ See `results/README.md` for the full archive index.
 ## Running experiments (GPU)
 
 Requirements:
-- CUDA GPU: `>= 12 GB` VRAM for Gemma 3 4B-IT / Qwen2.5-3B / Phi-3 mini (BF16); `~15–16 GB` for Mistral 7B (BF16) or 8-bit Gemma 3 12B-IT (via `bitsandbytes`); `>= 28 GB` for unquantized Gemma 3 12B-IT (BF16) primary scans.
+- CUDA GPU: `>= 12 GB` VRAM for Gemma 3 4B-IT / Qwen2.5-3B / Phi-3 mini (BF16); `~15–16 GB` for Mistral 7B (BF16) or 8-bit Gemma 3 12B-IT (`pip install -e ".[dev,quant]"` for `bitsandbytes`); `>= 28 GB` for unquantized Gemma 3 12B-IT (BF16) primary scans.
 - `HF_TOKEN` (or `hf auth login`) for gated models (`google/gemma-3-4b-it`, `google/gemma-3-12b-it`, `mistralai/Mistral-7B-Instruct-v0.3`).
 - Optional cache override via `HF_HOME` or `SAE_HF_HOME`. Model revisions in `configs/experiment/matched_layer_scan.yaml` are strictly pinned and will not silently fall back to another cached revision.
 

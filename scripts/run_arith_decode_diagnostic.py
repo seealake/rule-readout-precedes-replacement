@@ -22,11 +22,11 @@ import numpy as np
 import torch
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(REPO_ROOT))
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
 
 from src.datasets.arith_op_switch import evaluate as arith_eval
 from src.datasets.arith_op_switch import generator as arith_gen
-from src.datasets.ruleswitch.generator import compute_token_positions
 from src.models.hf_wrapper import format_chat_prompt, generate_text
 from src.models.model_configs import load_model_from_config
 
@@ -193,50 +193,55 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
 
     print("Loading model...")
-    model, tokenizer, config = load_model_from_config("gemma3_4b_it")
+    model, tokenizer, _ = load_model_from_config("gemma3_4b_it")
     print(f"Model loaded on {model.device}")
 
     all_results = {"timestamp": timestamp, "seeds": {}}
 
-    for seed in SEEDS:
-        print(f"\n{'='*60}")
-        print(f"Seed {seed}")
-        print(f"{'='*60}")
+    try:
+        for seed in SEEDS:
+            print(f"\n{'='*60}")
+            print(f"Seed {seed}")
+            print(f"{'='*60}")
 
-        _, test_data = _generate_split(seed)
+            _, test_data = _generate_split(seed)
 
-        # Audit (first seed only)
-        if seed == SEEDS[0]:
-            print(f"Running audit on {AUDIT_N} samples...")
-            audit = run_audit(model, tokenizer, test_data, seed)
-            audit_path = out_dir / "audit_report.json"
-            with open(audit_path, "w") as f:
-                json.dump(audit, f, indent=2, ensure_ascii=False)
+            # Audit (first seed only)
+            if seed == SEEDS[0]:
+                print(f"Running audit on {AUDIT_N} samples...")
+                audit = run_audit(model, tokenizer, test_data, seed)
+                audit_path = out_dir / "audit_report.json"
+                with open(audit_path, "w", encoding="utf-8") as f:
+                    json.dump(audit, f, indent=2, ensure_ascii=False)
 
-            base_match_rate = sum(r["base_match"] for r in audit) / len(audit)
-            rule1_bias_rate = sum(r["rule1_bias"] for r in audit) / len(audit)
-            print(f"  Audit base_exact_match: {base_match_rate:.3f}")
-            print(f"  Audit rule1_bias_rate: {rule1_bias_rate:.3f}")
+                base_match_rate = sum(r["base_match"] for r in audit) / len(audit)
+                rule1_bias_rate = sum(r["rule1_bias"] for r in audit) / len(audit)
+                print(f"  Audit base_exact_match: {base_match_rate:.3f}")
+                print(f"  Audit rule1_bias_rate: {rule1_bias_rate:.3f}")
 
-            mismatches = [r for r in audit if not r["base_match"]]
-            print(f"  Mismatches: {len(mismatches)}/{AUDIT_N}")
-            for r in mismatches[:5]:
-                print(f"    query={r['post_query']} gold={r['gold_answer']} "
-                      f"parsed={r['base_parsed']} raw='{r['base_raw'][:30]}' "
-                      f"rule1_bias={r['rule1_bias']}")
+                mismatches = [r for r in audit if not r["base_match"]]
+                print(f"  Mismatches: {len(mismatches)}/{AUDIT_N}")
+                for r in mismatches[:5]:
+                    print(f"    query={r['post_query']} gold={r['gold_answer']} "
+                          f"parsed={r['base_parsed']} raw='{r['base_raw'][:30]}' "
+                          f"rule1_bias={r['rule1_bias']}")
 
-        # 4-step localization
-        print(f"Running 4-step localization...")
-        loc = run_4step_localization(model, tokenizer, test_data)
-        all_results["seeds"][str(seed)] = {
-            k: v for k, v in loc.items() if k != "per_sample_step1"
-        }
+            # 4-step localization
+            print("Running 4-step localization...")
+            loc = run_4step_localization(model, tokenizer, test_data)
+            all_results["seeds"][str(seed)] = {
+                k: v for k, v in loc.items() if k != "per_sample_step1"
+            }
 
-        print(f"  Step 1 cf_preferred_rate: {loc['step1_cf_preferred_rate']:.3f}")
-        print(f"  Step 2 restricted_cf_rate: {loc['step2_restricted_cf_rate']:.3f}")
-        print(f"  Step 3 greedy_first_cf_rate: {loc['step3_greedy_first_token_cf_rate']:.3f}")
-        print(f"  Step 4 base_exact_match: {loc['step4_base_exact_match']:.3f}")
-        print(f"  Step 4 cf_exact_match: {loc['step4_cf_exact_match']:.3f}")
+            print(f"  Step 1 cf_preferred_rate: {loc['step1_cf_preferred_rate']:.3f}")
+            print(f"  Step 2 restricted_cf_rate: {loc['step2_restricted_cf_rate']:.3f}")
+            print(f"  Step 3 greedy_first_cf_rate: {loc['step3_greedy_first_token_cf_rate']:.3f}")
+            print(f"  Step 4 base_exact_match: {loc['step4_base_exact_match']:.3f}")
+            print(f"  Step 4 cf_exact_match: {loc['step4_cf_exact_match']:.3f}")
+    finally:
+        del model, tokenizer
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
 
     # Aggregate across seeds
     agg = {}
@@ -249,7 +254,7 @@ def main():
     all_results["aggregate"] = agg
 
     summary_path = out_dir / "summary.json"
-    with open(summary_path, "w") as f:
+    with open(summary_path, "w", encoding="utf-8") as f:
         json.dump(all_results, f, indent=2, ensure_ascii=False)
 
     print(f"\n{'='*60}")

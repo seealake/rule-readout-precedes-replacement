@@ -15,9 +15,14 @@ from __future__ import annotations
 import argparse
 import gc
 import json
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import matplotlib
 
@@ -217,6 +222,8 @@ def _collect_position_activations(
     desc: str,
     batch_size: int,
 ) -> dict[int, dict[str, Any]]:
+    if getattr(tokenizer, "padding_side", "right") != "right":
+        raise ValueError(f"Expected right padding_side for token_position alignment, got {tokenizer.padding_side!r}")
     layers = _get_layers(model)
     collected: dict[int, dict[str, Any]] = {layer_idx: {"X": [], "y": []} for layer_idx in target_layers}
 

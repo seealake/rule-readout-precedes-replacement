@@ -18,7 +18,7 @@ def parse_phrase(text: str, valid_symbols: list[str] | None = None) -> str:
     # Exact match against valid symbols (case-insensitive)
     text_lower = text.lower()
     if valid_symbols:
-        for phrase in valid_symbols:
+        for phrase in sorted((p for p in valid_symbols if p), key=lambda p: (-len(p), p)):
             if text_lower.startswith(phrase.lower()):
                 return phrase
 
@@ -33,9 +33,13 @@ def evaluate_batch(
     valid_symbols: list[str] | None = None,
 ) -> dict[str, Any]:
     """Evaluate a batch of predictions against gold multi-token answers."""
+    if len(predictions) != len(gold_answers):
+        raise ValueError(
+            f"predictions ({len(predictions)}) and gold_answers ({len(gold_answers)}) must have the same length"
+        )
     n = len(predictions)
     if n == 0:
-        return {"exact_match": 0.0, "n_samples": 0}
+        return {"exact_match": 0.0, "n_samples": 0, "parsed": [], "matches": []}
 
     parsed = [parse_phrase(pred, valid_symbols) for pred in predictions]
     matches = [p.lower() == g.lower() for p, g in zip(parsed, gold_answers)]

@@ -199,6 +199,104 @@ def _summarize_intervention_records(
     return result
 
 
+def _evaluate_hooked_sample(
+    model,
+    tokenizer,
+    input_ids: torch.Tensor,
+    sample: dict[str, Any],
+    sample_index: int,
+    handles: list[Any],
+    *,
+    baseline_outputs: list[str],
+    gold_base_ids: list[int],
+    gold_cf_ids: list[int],
+    baseline_log_probs: list[torch.Tensor | np.ndarray] | None,
+    parse_fn,
+) -> dict[str, Any]:
+    """Decode a sample with active hooks, always removing hooks, and score metrics."""
+    valid_symbols = get_valid_output_symbols(sample)
+    base_id = gold_base_ids[sample_index]
+    cf_id = gold_cf_ids[sample_index]
+    try:
+        text, log_probs = greedy_decode_until_answer(
+            model,
+            tokenizer,
+            input_ids,
+            valid_symbols=valid_symbols,
+            max_new_tokens=8,
+            parse_fn=parse_fn,
+        )
+        base_logp = log_probs[base_id].item() if base_id >= 0 else float("-inf")
+        cf_logp = log_probs[cf_id].item() if cf_id >= 0 else float("-inf")
+    finally:
+        for handle in handles:
+            handle.remove()
+
+    parsed = parse_fn(text, valid_symbols=valid_symbols)
+    parsed_base = parse_fn(baseline_outputs[sample_index], valid_symbols=valid_symbols)
+    flip_to_cf = parsed == sample["cf_answer"] and parsed != parsed_base
+    cf_preferred = cf_logp > base_logp
+    delta_logp = float(cf_logp - base_logp) if (base_id >= 0 and cf_id >= 0) else 0.0
+    baseline_probs = (
+        np.exp(np.asarray(baseline_log_probs[sample_index], dtype=np.float64))
+        if baseline_log_probs is not None
+        else None
+    )
+    patched_probs = np.exp(log_probs.numpy())
+    return {
+        "sample_index": sample_index,
+        "is_valid": True,
+        "parsed": parsed,
+        "parsed_base": parsed_base,
+        "gold_base": sample["gold_answer"],
+        "gold_cf": sample["cf_answer"],
+        "flip_to_cf": flip_to_cf,
+        "cf_preferred": cf_preferred,
+        "delta_logp": delta_logp,
+        "base_logp": float(base_logp),
+        "cf_logp": float(cf_logp),
+        "kl_divergence": (
+            float(kl_divergence_categorical(patched_probs, baseline_probs))
+            if baseline_probs is not None else None
+        ),
+        "js_divergence": (
+            float(jensen_shannon_divergence(patched_probs, baseline_probs))
+            if baseline_probs is not None else None
+        ),
+    }
+
+
+def _d_hidden(autoencoder: nn.Module) -> int | None:
+    if _has_w_dec(autoencoder):
+        return int(autoencoder.W_dec.shape[0])
+    decoder = getattr(autoencoder, "decoder", None)
+    if decoder is not None and hasattr(decoder, "in_features"):
+        return int(decoder.in_features)
+    return None
+
+
+def _resolve_target_latent_slice(
+    target_latents: np.ndarray,
+    sample_index: int,
+    feature_indices: list[int],
+    autoencoder: nn.Module,
+) -> np.ndarray:
+    d_hidden = _d_hidden(autoencoder)
+    n_cols = target_latents.shape[1]
+    if d_hidden is not None:
+        if n_cols == d_hidden:
+            return target_latents[sample_index, feature_indices]
+        if n_cols == len(feature_indices):
+            return target_latents[sample_index]
+        raise ValueError(
+            f"target_latents width {n_cols} matches neither autoencoder d_hidden={d_hidden} "
+            f"nor len(feature_indices)={len(feature_indices)}"
+        )
+    if n_cols == len(feature_indices):
+        return target_latents[sample_index]
+    return target_latents[sample_index, feature_indices]
+
+
 def compute_gold_token_ids(tokenizer, dataset: list[dict[str, Any]], answer_key: str) -> list[int]:
     token_ids = []
     for sample in dataset:
@@ -225,6 +323,9 @@ def greedy_decode_until_answer(
     once the answer token has already appeared.
     """
 
+    if max_new_tokens <= 0:
+        raise ValueError("max_new_tokens must be positive")
+
     generated_token_ids: list[int] = []
     first_log_probs: torch.Tensor | None = None
     current_ids = input_ids
@@ -235,7 +336,7 @@ def greedy_decode_until_answer(
         if not torch.isfinite(next_token_logits).all():
             raise ValueError(
                 "Non-finite next-token logits detected during greedy decoding. "
-                "On this machine Gemma 3 12B requires bfloat16 for stable full forwards."
+                "Ensure the model runs in bfloat16 (or float32) rather than float16."
             )
         if first_log_probs is None:
             first_log_probs = torch.nn.functional.log_softmax(next_token_logits, dim=-1).detach().cpu()
@@ -341,7 +442,7 @@ def collect_token_activations(
         if not torch.isfinite(hidden).all():
             raise ValueError(
                 f"Non-finite activations at layer={layer_idx}, hook_point={hook_point}. "
-                "Check model dtype; Gemma 3 12B is unstable in float16 on this machine."
+                "Check model dtype (bfloat16 or float32 recommended rather than float16)."
             )
         if target_pos >= hidden.shape[0]:
             raise IndexError(
@@ -349,6 +450,8 @@ def collect_token_activations(
             )
         activations.append(hidden[target_pos].numpy())
 
+    if not activations:
+        raise ValueError("collect_token_activations requires a non-empty dataset")
     return np.stack(activations, axis=0)
 
 
@@ -423,7 +526,7 @@ def cache_sequence_activations(
         if not torch.isfinite(hidden).all():
             raise ValueError(
                 f"Non-finite sequence activations at layer={layer_idx}, hook_point={hook_point}. "
-                "Check model dtype; Gemma 3 12B is unstable in float16 on this machine."
+                "Check model dtype (bfloat16 or float32 recommended rather than float16)."
             )
 
         sequences.append(hidden)
@@ -564,6 +667,8 @@ def encode_latents(
     feature_indices: list[int] | None = None,
     batch_size: int = 256,
 ) -> np.ndarray:
+    if len(activations) == 0:
+        raise ValueError("encode_latents requires non-empty activations")
     device = get_autoencoder_device(autoencoder)
     dtype = get_autoencoder_dtype(autoencoder)
     latent_batches = []
@@ -585,6 +690,8 @@ def reconstruct_activations(
     *,
     batch_size: int = 256,
 ) -> np.ndarray:
+    if len(activations) == 0:
+        raise ValueError("reconstruct_activations requires non-empty activations")
     device = get_autoencoder_device(autoencoder)
     dtype = get_autoencoder_dtype(autoencoder)
     recon_batches = []
@@ -736,52 +843,22 @@ def run_answer_onset_delta_intervention(
                 return (hidden_new,) + output[1:]
             return hidden_new
 
-        valid_symbols = get_valid_output_symbols(sample)
         handle = target_module.register_forward_hook(_hook)
-        try:
-            text, log_probs = greedy_decode_until_answer(
+        records.append(
+            _evaluate_hooked_sample(
                 model,
                 tokenizer,
                 input_ids,
-                valid_symbols=valid_symbols,
-                max_new_tokens=8,
+                sample,
+                sample_index,
+                [handle],
+                baseline_outputs=baseline_outputs,
+                gold_base_ids=gold_base_ids,
+                gold_cf_ids=gold_cf_ids,
+                baseline_log_probs=baseline_log_probs,
                 parse_fn=parse_fn,
             )
-            base_logp = log_probs[gold_base_ids[sample_index]].item() if gold_base_ids[sample_index] >= 0 else float("-inf")
-            cf_logp = log_probs[gold_cf_ids[sample_index]].item() if gold_cf_ids[sample_index] >= 0 else float("-inf")
-        finally:
-            handle.remove()
-
-        parsed = parse_fn(text, valid_symbols=valid_symbols)
-        parsed_base = parse_fn(baseline_outputs[sample_index], valid_symbols=valid_symbols)
-        flip_to_cf = parsed == sample["cf_answer"] and parsed != parsed_base
-        cf_preferred = cf_logp > base_logp
-        baseline_log_probs_sample = None
-        if baseline_log_probs is not None:
-            baseline_log_probs_sample = np.asarray(baseline_log_probs[sample_index], dtype=np.float64)
-        patched_probs = np.exp(log_probs.numpy())
-        baseline_probs = np.exp(baseline_log_probs_sample) if baseline_log_probs_sample is not None else None
-        records.append({
-            "sample_index": sample_index,
-            "is_valid": True,
-            "parsed": parsed,
-            "parsed_base": parsed_base,
-            "gold_base": sample["gold_answer"],
-            "gold_cf": sample["cf_answer"],
-            "flip_to_cf": flip_to_cf,
-            "cf_preferred": cf_preferred,
-            "delta_logp": float(cf_logp - base_logp),
-            "base_logp": float(base_logp),
-            "cf_logp": float(cf_logp),
-            "kl_divergence": (
-                float(kl_divergence_categorical(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-            "js_divergence": (
-                float(jensen_shannon_divergence(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-        })
+        )
 
     result = _summarize_intervention_records(
         records,
@@ -851,7 +928,9 @@ def run_per_head_zero_ablation(
                 f"Per-head delta sequence too short for sample {sample_index}: "
                 f"{sample_deltas.shape[0]} < {seq_len}"
             )
-        if ablated_heads_set and max(ablated_heads_set) >= sample_deltas.shape[1]:
+        if ablated_heads_set and (
+            min(ablated_heads_set) < 0 or max(ablated_heads_set) >= sample_deltas.shape[1]
+        ):
             raise IndexError(
                 f"Ablated head index out of range for sample {sample_index}: "
                 f"n_heads={sample_deltas.shape[1]}, requested={sorted(ablated_heads_set)}"
@@ -878,52 +957,22 @@ def run_per_head_zero_ablation(
                 return (hidden_new,) + output[1:]
             return hidden_new
 
-        valid_symbols = get_valid_output_symbols(sample)
         handle = target_module.register_forward_hook(_hook)
-        try:
-            text, log_probs = greedy_decode_until_answer(
+        records.append(
+            _evaluate_hooked_sample(
                 model,
                 tokenizer,
                 input_ids,
-                valid_symbols=valid_symbols,
-                max_new_tokens=8,
+                sample,
+                sample_index,
+                [handle],
+                baseline_outputs=baseline_outputs,
+                gold_base_ids=gold_base_ids,
+                gold_cf_ids=gold_cf_ids,
+                baseline_log_probs=baseline_log_probs,
                 parse_fn=parse_fn,
             )
-            base_logp = log_probs[gold_base_ids[sample_index]].item() if gold_base_ids[sample_index] >= 0 else float("-inf")
-            cf_logp = log_probs[gold_cf_ids[sample_index]].item() if gold_cf_ids[sample_index] >= 0 else float("-inf")
-        finally:
-            handle.remove()
-
-        parsed = parse_fn(text, valid_symbols=valid_symbols)
-        parsed_base = parse_fn(baseline_outputs[sample_index], valid_symbols=valid_symbols)
-        flip_to_cf = parsed == sample["cf_answer"] and parsed != parsed_base
-        cf_preferred = cf_logp > base_logp
-        baseline_log_probs_sample = None
-        if baseline_log_probs is not None:
-            baseline_log_probs_sample = np.asarray(baseline_log_probs[sample_index], dtype=np.float64)
-        patched_probs = np.exp(log_probs.numpy())
-        baseline_probs = np.exp(baseline_log_probs_sample) if baseline_log_probs_sample is not None else None
-        records.append({
-            "sample_index": sample_index,
-            "is_valid": True,
-            "parsed": parsed,
-            "parsed_base": parsed_base,
-            "gold_base": sample["gold_answer"],
-            "gold_cf": sample["cf_answer"],
-            "flip_to_cf": flip_to_cf,
-            "cf_preferred": cf_preferred,
-            "delta_logp": float(cf_logp - base_logp),
-            "base_logp": float(base_logp),
-            "cf_logp": float(cf_logp),
-            "kl_divergence": (
-                float(kl_divergence_categorical(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-            "js_divergence": (
-                float(jensen_shannon_divergence(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-        })
+        )
 
     result = _summarize_intervention_records(
         records,
@@ -991,6 +1040,10 @@ def run_multi_site_delta_intervention(
         key: _get_hook_module(model, key[0], key[1])
         for key in grouped_sites
     }
+    site_delta_arrays = {
+        id(site_spec): np.asarray(site_spec["deltas"], dtype=np.float32)
+        for site_spec in site_specs
+    }
     records: list[dict[str, Any]] = []
 
     for sample_index, sample in enumerate(dataset):
@@ -1016,7 +1069,7 @@ def run_multi_site_delta_intervention(
                     invalid_reason = f"missing_target_positions:{site_spec.get('position_key', 'answer_start')}"
                     break
 
-                delta_array = np.asarray(site_spec["deltas"], dtype=np.float32)
+                delta_array = site_delta_arrays[id(site_spec)]
                 delta_vec = torch.tensor(delta_array[sample_index], dtype=torch.float32, device=model.device)
                 prepared_sites.append((positions, delta_vec))
 
@@ -1032,74 +1085,48 @@ def run_multi_site_delta_intervention(
             })
             continue
 
-        handles = []
-        for key, target_module in target_modules.items():
-            prepared_sites = prepared_groups[key]
-
-            def _make_hook(prepared_payload: list[tuple[list[int], torch.Tensor]]):
-                def _hook(_module, _inputs, output):
-                    hidden = output[0] if isinstance(output, tuple) else output
-                    if hidden.shape[1] != seq_len:
-                        return output
-                    hidden_new = hidden.clone()
-                    for positions, delta_vec in prepared_payload:
-                        typed_delta = delta_vec.to(hidden.dtype)
-                        for position in positions:
-                            hidden_new[0, position] = hidden_new[0, position] + typed_delta
-                    if isinstance(output, tuple):
-                        return (hidden_new,) + output[1:]
-                    return hidden_new
-
-                return _hook
-
-            handles.append(target_module.register_forward_hook(_make_hook(prepared_sites)))
-
-        valid_symbols = get_valid_output_symbols(sample)
+        handles: list[Any] = []
         try:
-            text, log_probs = greedy_decode_until_answer(
+            for key, target_module in target_modules.items():
+                prepared_sites = prepared_groups[key]
+
+                def _make_hook(prepared_payload: list[tuple[list[int], torch.Tensor]]):
+                    def _hook(_module, _inputs, output):
+                        hidden = output[0] if isinstance(output, tuple) else output
+                        if hidden.shape[1] != seq_len:
+                            return output
+                        hidden_new = hidden.clone()
+                        for positions, delta_vec in prepared_payload:
+                            typed_delta = delta_vec.to(hidden.dtype)
+                            for position in positions:
+                                hidden_new[0, position] = hidden_new[0, position] + typed_delta
+                        if isinstance(output, tuple):
+                            return (hidden_new,) + output[1:]
+                        return hidden_new
+
+                    return _hook
+
+                handles.append(target_module.register_forward_hook(_make_hook(prepared_sites)))
+        except Exception:
+            for handle in handles:
+                handle.remove()
+            raise
+
+        records.append(
+            _evaluate_hooked_sample(
                 model,
                 tokenizer,
                 input_ids,
-                valid_symbols=valid_symbols,
-                max_new_tokens=8,
+                sample,
+                sample_index,
+                handles,
+                baseline_outputs=baseline_outputs,
+                gold_base_ids=gold_base_ids,
+                gold_cf_ids=gold_cf_ids,
+                baseline_log_probs=baseline_log_probs,
                 parse_fn=parse_fn,
             )
-            base_logp = log_probs[gold_base_ids[sample_index]].item() if gold_base_ids[sample_index] >= 0 else float("-inf")
-            cf_logp = log_probs[gold_cf_ids[sample_index]].item() if gold_cf_ids[sample_index] >= 0 else float("-inf")
-        finally:
-            for handle in handles:
-                handle.remove()
-
-        parsed = parse_fn(text, valid_symbols=valid_symbols)
-        parsed_base = parse_fn(baseline_outputs[sample_index], valid_symbols=valid_symbols)
-        flip_to_cf = parsed == sample["cf_answer"] and parsed != parsed_base
-        cf_preferred = cf_logp > base_logp
-        baseline_log_probs_sample = None
-        if baseline_log_probs is not None:
-            baseline_log_probs_sample = np.asarray(baseline_log_probs[sample_index], dtype=np.float64)
-        patched_probs = np.exp(log_probs.numpy())
-        baseline_probs = np.exp(baseline_log_probs_sample) if baseline_log_probs_sample is not None else None
-        records.append({
-            "sample_index": sample_index,
-            "is_valid": True,
-            "parsed": parsed,
-            "parsed_base": parsed_base,
-            "gold_base": sample["gold_answer"],
-            "gold_cf": sample["cf_answer"],
-            "flip_to_cf": flip_to_cf,
-            "cf_preferred": cf_preferred,
-            "delta_logp": float(cf_logp - base_logp),
-            "base_logp": float(base_logp),
-            "cf_logp": float(cf_logp),
-            "kl_divergence": (
-                float(kl_divergence_categorical(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-            "js_divergence": (
-                float(jensen_shannon_divergence(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-        })
+        )
 
     site_summaries = []
     for site_spec in site_specs:
@@ -1109,7 +1136,7 @@ def run_multi_site_delta_intervention(
                 "hook_point": str(site_spec.get("hook_point", "resid_post")),
                 "position_key": str(site_spec.get("position_key", "answer_start")),
                 "position_mode": str(site_spec.get("position_mode", "through_end")),
-                "token_offsets": list(site_spec.get("token_offsets", [])),
+                "token_offsets": list(site_spec.get("token_offsets") or []),
             }
         )
 
@@ -1147,6 +1174,9 @@ def run_window_patching_intervention(
     token_position_fn=default_compute_token_positions,
     baseline_log_probs: list[torch.Tensor | np.ndarray] | None = None,
 ) -> dict[str, Any]:
+    if window_type not in {"switch_block", "post_switch_query", "answer_onset", "query_to_end"}:
+        raise ValueError(f"Unknown window_type: {window_type}")
+
     target_module = _get_hook_module(model, layer_idx, hook_point)
     records: list[dict[str, Any]] = []
 
@@ -1162,21 +1192,13 @@ def run_window_patching_intervention(
         source_hidden = source_sequences[sample_index]
         source_len = source_hidden.shape[0]
 
-        try:
-            (base_start, base_end), (source_start, source_end) = _resolve_window_range(
-                tok_base,
-                tok_source,
-                window_type,
-                seq_len,
-                source_len,
-            )
-        except ValueError:
-            records.append({
-                "sample_index": sample_index,
-                "is_valid": False,
-                "invalid_reason": f"unknown_window_type:{window_type}",
-            })
-            continue
+        (base_start, base_end), (source_start, source_end) = _resolve_window_range(
+            tok_base,
+            tok_source,
+            window_type,
+            seq_len,
+            source_len,
+        )
 
         if min(base_start, source_start) < 0 or base_end <= base_start or source_end <= source_start:
             records.append({
@@ -1206,52 +1228,22 @@ def run_window_patching_intervention(
                 return (hidden_new,) + output[1:]
             return hidden_new
 
-        valid_symbols = get_valid_output_symbols(sample)
         handle = target_module.register_forward_hook(_hook)
-        try:
-            text, log_probs = greedy_decode_until_answer(
+        records.append(
+            _evaluate_hooked_sample(
                 model,
                 tokenizer,
                 input_ids,
-                valid_symbols=valid_symbols,
-                max_new_tokens=8,
+                sample,
+                sample_index,
+                [handle],
+                baseline_outputs=baseline_outputs,
+                gold_base_ids=gold_base_ids,
+                gold_cf_ids=gold_cf_ids,
+                baseline_log_probs=baseline_log_probs,
                 parse_fn=parse_fn,
             )
-            base_logp = log_probs[gold_base_ids[sample_index]].item() if gold_base_ids[sample_index] >= 0 else float("-inf")
-            cf_logp = log_probs[gold_cf_ids[sample_index]].item() if gold_cf_ids[sample_index] >= 0 else float("-inf")
-        finally:
-            handle.remove()
-
-        parsed = parse_fn(text, valid_symbols=valid_symbols)
-        parsed_base = parse_fn(baseline_outputs[sample_index], valid_symbols=valid_symbols)
-        flip_to_cf = parsed == sample["cf_answer"] and parsed != parsed_base
-        cf_preferred = cf_logp > base_logp
-        baseline_log_probs_sample = None
-        if baseline_log_probs is not None:
-            baseline_log_probs_sample = np.asarray(baseline_log_probs[sample_index], dtype=np.float64)
-        patched_probs = np.exp(log_probs.numpy())
-        baseline_probs = np.exp(baseline_log_probs_sample) if baseline_log_probs_sample is not None else None
-        records.append({
-            "sample_index": sample_index,
-            "is_valid": True,
-            "parsed": parsed,
-            "parsed_base": parsed_base,
-            "gold_base": sample["gold_answer"],
-            "gold_cf": sample["cf_answer"],
-            "flip_to_cf": flip_to_cf,
-            "cf_preferred": cf_preferred,
-            "delta_logp": float(cf_logp - base_logp),
-            "base_logp": float(base_logp),
-            "cf_logp": float(cf_logp),
-            "kl_divergence": (
-                float(kl_divergence_categorical(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-            "js_divergence": (
-                float(jensen_shannon_divergence(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-        })
+        )
 
     result = _summarize_intervention_records(
         records,
@@ -1345,10 +1337,12 @@ def run_latent_intervention(
         if mode == "interchange":
             if target_latents is None:
                 raise ValueError("interchange mode requires target_latents")
-            if target_latents.shape[1] == len(feature_indices):
-                target_slice = target_latents[sample_index]
-            else:
-                target_slice = target_latents[sample_index, feature_indices]
+            target_slice = _resolve_target_latent_slice(
+                target_latents,
+                sample_index,
+                feature_indices,
+                autoencoder,
+            )
             target_values = torch.tensor(target_slice, dtype=torch.float32)
         else:
             target_values = None
@@ -1372,50 +1366,22 @@ def run_latent_intervention(
                 return (hidden_new,) + output[1:]
             return hidden_new
 
-        valid_symbols = get_valid_output_symbols(sample)
         handle = target_module.register_forward_hook(_hook)
-        try:
-            text, log_probs = greedy_decode_until_answer(
+        records.append(
+            _evaluate_hooked_sample(
                 model,
                 tokenizer,
                 input_ids,
-                valid_symbols=valid_symbols,
-                max_new_tokens=8,
+                sample,
+                sample_index,
+                [handle],
+                baseline_outputs=baseline_outputs,
+                gold_base_ids=gold_base_ids,
+                gold_cf_ids=gold_cf_ids,
+                baseline_log_probs=baseline_log_probs,
+                parse_fn=parse_fn,
             )
-            base_logp = log_probs[gold_base_ids[sample_index]].item() if gold_base_ids[sample_index] >= 0 else float("-inf")
-            cf_logp = log_probs[gold_cf_ids[sample_index]].item() if gold_cf_ids[sample_index] >= 0 else float("-inf")
-        finally:
-            handle.remove()
-
-        parsed = parse_fn(text, valid_symbols=valid_symbols)
-        parsed_base = parse_fn(baseline_outputs[sample_index], valid_symbols=valid_symbols)
-        baseline_log_probs_sample = None
-        if baseline_log_probs is not None:
-            baseline_log_probs_sample = np.asarray(baseline_log_probs[sample_index], dtype=np.float64)
-        patched_probs = np.exp(log_probs.numpy())
-        baseline_probs = np.exp(baseline_log_probs_sample) if baseline_log_probs_sample is not None else None
-
-        records.append({
-            "sample_index": sample_index,
-            "is_valid": True,
-            "parsed": parsed,
-            "parsed_base": parsed_base,
-            "gold_base": sample["gold_answer"],
-            "gold_cf": sample["cf_answer"],
-            "flip_to_cf": parsed == sample["cf_answer"] and parsed != parsed_base,
-            "cf_preferred": cf_logp > base_logp,
-            "delta_logp": float(cf_logp - base_logp),
-            "base_logp": float(base_logp),
-            "cf_logp": float(cf_logp),
-            "kl_divergence": (
-                float(kl_divergence_categorical(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-            "js_divergence": (
-                float(jensen_shannon_divergence(patched_probs, baseline_probs))
-                if baseline_probs is not None else None
-            ),
-        })
+        )
 
     return _summarize_intervention_records(
         records,

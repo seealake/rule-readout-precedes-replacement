@@ -5,9 +5,14 @@ from __future__ import annotations
 import argparse
 import gc
 import json
+import sys
 import time
 from pathlib import Path
 from typing import Any
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[1])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
 
 import numpy as np
 import pandas as pd
@@ -97,13 +102,12 @@ def _prepare_output_dir(args: argparse.Namespace) -> Path:
     return output_dir
 
 
-def _load_seed_split(direction3_subdir: Path, seed: int) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any], dict[str, Any]]:
+def _load_seed_split(direction3_subdir: Path, seed: int) -> tuple[list[dict[str, Any]], dict[str, Any], dict[str, Any]]:
     seed_dir = direction3_subdir / f"seed_{seed}"
-    train_data = _load_json(seed_dir / "datasets" / "train_pool.json")
     test_data = _load_json(seed_dir / "datasets" / "test.json")
     split_meta = _load_json(seed_dir / "split_meta.json")
     seed_summary = _load_json(seed_dir / "summary.json")
-    return train_data, test_data, split_meta, seed_summary
+    return test_data, split_meta, seed_summary
 
 
 def _metric_summary(metrics: dict[str, Any]) -> dict[str, Any]:
@@ -302,7 +306,7 @@ def main() -> None:
         per_seed = {}
 
         for seed in seeds:
-            train_data, test_data, split_meta, seed_reference = _load_seed_split(direction3_subdir, seed)
+            test_data, split_meta, seed_reference = _load_seed_split(direction3_subdir, seed)
             if args.smoke:
                 test_data = test_data[:24]
             base_outputs = generate_baseline_outputs(model, tokenizer, test_data, batch_size=args.batch_size)
@@ -475,7 +479,7 @@ def main() -> None:
                 std_necessity_score=("necessity_score", "std"),
                 mean_ablated_flip=("ablated_flip_to_cf_rate", "mean"),
                 mean_baseline_flip=("baseline_flip_to_cf_rate", "mean"),
-            )
+            ).fillna({"std_necessity_score": 0.0})
             grouped = grouped.sort_values("mean_necessity_score", ascending=False)
             top_head = int(grouped.iloc[0]["head"])
             top_head_seed_values = layer_df[layer_df["head"] == top_head].to_dict(orient="records")

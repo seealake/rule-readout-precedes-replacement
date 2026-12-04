@@ -10,7 +10,7 @@ from __future__ import annotations
 import random
 from typing import Any
 
-from src.datasets.ruleswitch.generator import compute_token_positions
+from src.datasets.ruleswitch.generator import compute_token_positions  # noqa: F401
 
 
 TASK_VERSION = "sentiment_switch_v1"
