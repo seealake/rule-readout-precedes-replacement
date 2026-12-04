@@ -36,7 +36,7 @@ sys.path.insert(0, str(SCRIPT_DIR))
 sys.path.insert(0, str(REPO_ROOT))
 
 from run_interface_invariance import apply_structural_variant
-from supplement_experiment_utils import (  # noqa: E402
+from experiment_runner_utils import (  # noqa: E402
     DEFAULT_SEEDS,
     add_wilson,
     aggregate_seed_metrics,

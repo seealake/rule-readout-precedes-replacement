@@ -38,7 +38,7 @@ from src.reporting.intrinsic_dim import (  # noqa: E402
     _bootstrap_twonn_intrinsic_dim,
     _estimate_twonn_intrinsic_dim,
 )
-from supplement_experiment_utils import (  # noqa: E402
+from experiment_runner_utils import (  # noqa: E402
     add_wilson,
     aggregate_seed_metrics,
     compute_saturation_rank,

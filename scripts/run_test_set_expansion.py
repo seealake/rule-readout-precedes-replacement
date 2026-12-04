@@ -1,6 +1,6 @@
 """Run the v2.2_4x4 n=500 confirmation bundle with power analysis.
 
-This script covers EMNLP supplement Group D / D1-D2:
+This script runs two follow-up checks:
 
 - D1: rerun the core 4B ruleswitch experiment on v2.2_4x4 with 500 test
   samples, including Phase A/B/C diagnostics.

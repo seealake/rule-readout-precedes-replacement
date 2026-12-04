@@ -1,4 +1,4 @@
-"""Task-generality dissociation suite for EMNLP supplement.
+"""Task-generality dissociation suite runner.
 
 This runner combines:
 1. Existing formal bundles that already establish boundary/readout/family facts
@@ -111,7 +111,7 @@ GENERIC_TASK_SPECS = {
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Run the EMNLP task-generality dissociation suite")
+    parser = argparse.ArgumentParser(description="Run the task-generality dissociation suite")
     parser.add_argument("--model-config", default="gemma3_4b_it")
     parser.add_argument("--tasks", default=",".join(DEFAULT_TASKS))
     parser.add_argument("--seed-list", default=",".join(str(seed) for seed in DEFAULT_SEEDS))

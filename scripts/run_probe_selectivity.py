@@ -30,7 +30,7 @@ from src.datasets.ruleswitch.generator import (
     generate_disjoint_random_train_test,
 )
 from src.models.model_configs import load_model_from_config
-from supplement_experiment_utils import fit_probe_classifier as _fit_probe, load_canonical_seed_split
+from experiment_runner_utils import fit_probe_classifier as _fit_probe, load_canonical_seed_split
 
 DIRECTION3_4B = "results/direction3_linear_ceiling/20260412_093331/c3_1_rank_sweep"
 READABLE_MARGIN = 0.15

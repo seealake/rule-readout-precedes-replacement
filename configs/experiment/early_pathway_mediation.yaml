@@ -1,0 +1,17 @@
+base_config: configs/experiment/matched_layer_scan.yaml
+model: gemma3_4b_it
+output_dir: runs/matched_layer_scan/gemma3_4b_it/early_pathway
+cache_dir: cache/matched_layer_scan/gemma3_4b_it/early_pathway
+early_layers: [17, 22]
+source_positions: [marker, answer_window]
+writer_layer: 23
+target_head: 3
+control_head: 0
+trajectory_layers: [17, 20, 22, 23, 29, 33]
+batch_size: 8
+bootstrap_samples: 5000
+bootstrap_seed: 2026
+baseline_logprob_atol: 0.125
+identity_logprob_atol: 0.00001
+projection_relative_tolerance: 0.01
+validation_indices: [0, 135, 269]

@@ -14,7 +14,7 @@ import numpy as np
 import pandas as pd
 import torch
 
-from supplement_experiment_utils import (
+from experiment_runner_utils import (
     DEFAULT_DIRECTION3_SUBDIR,
     DEFAULT_SEEDS,
     add_wilson,

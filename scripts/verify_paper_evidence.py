@@ -1,4 +1,4 @@
-"""Verify selected headline numerical claims in the AAAI-27 paper directly against saved results/."""
+"""Verify selected headline numerical claims in the paper directly against saved results/."""
 
 from __future__ import annotations
 

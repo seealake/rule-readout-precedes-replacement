@@ -39,7 +39,7 @@ from src.interventions.experiment_utils import (
     collect_per_head_output_deltas,
 )
 from src.models.model_configs import load_model_from_config
-from supplement_experiment_utils import load_canonical_seed_split
+from experiment_runner_utils import load_canonical_seed_split
 
 DIRECTION3_4B = "results/direction3_linear_ceiling/20260412_093331/c3_1_rank_sweep"
 RESULTS_DIR = REPO_ROOT / "runs" / "on_manifold_check"

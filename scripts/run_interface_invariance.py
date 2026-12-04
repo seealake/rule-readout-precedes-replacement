@@ -36,7 +36,7 @@ REPO_ROOT = SCRIPT_DIR.parent
 sys.path.insert(0, str(SCRIPT_DIR))
 sys.path.insert(0, str(REPO_ROOT))
 
-from supplement_experiment_utils import (
+from experiment_runner_utils import (
     DEFAULT_SEEDS,
     add_wilson,
     aggregate_seed_metrics,

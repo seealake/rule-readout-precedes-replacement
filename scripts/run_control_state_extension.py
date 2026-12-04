@@ -34,7 +34,7 @@ from run_task_generality_suite import (  # noqa: E402
     _collect_probe_activations_multi_layer,
     _fit_binary_probe,
 )
-from supplement_experiment_utils import (  # noqa: E402
+from experiment_runner_utils import (  # noqa: E402
     aggregate_seed_metrics,
     get_git_commit,
     load_json,
