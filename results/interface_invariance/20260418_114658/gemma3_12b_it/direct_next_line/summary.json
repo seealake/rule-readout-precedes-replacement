@@ -1,0 +1,124 @@
+{
+  "variant": "direct_next_line",
+  "model": "gemma3_12b_it",
+  "boundary_layer_mode": 29,
+  "wr_at_known_boundary": {
+    "pooled_flip_rate": 0.737037037037037,
+    "pooled_flip_count": 199,
+    "pooled_n": 270,
+    "pooled_wilson95_low": 0.6814636245635634,
+    "pooled_wilson95_high": 0.785960119639508,
+    "seed_mean_flip_rate": 0.737037037037037,
+    "seed_bootstrap95": {
+      "mean": 0.737037037037037,
+      "low": 0.7111111111111111,
+      "high": 0.7666666666666667,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.7666666666666667,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 69
+      },
+      {
+        "seed": 123,
+        "flip_to_cf_rate": 0.7333333333333333,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 66
+      },
+      {
+        "seed": 777,
+        "flip_to_cf_rate": 0.7111111111111111,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 64
+      }
+    ],
+    "n_seeds": 3
+  },
+  "rank_aggregate": {
+    "pooled_flip_rate": 0.0,
+    "pooled_flip_count": 0,
+    "pooled_n": 270,
+    "pooled_wilson95_low": 0.0,
+    "pooled_wilson95_high": 0.014028039571646583,
+    "seed_mean_flip_rate": 0.0,
+    "seed_bootstrap95": {
+      "mean": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.0,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 0
+      },
+      {
+        "seed": 123,
+        "flip_to_cf_rate": 0.0,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 0
+      },
+      {
+        "seed": 777,
+        "flip_to_cf_rate": 0.0,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 0
+      }
+    ],
+    "n_seeds": 3
+  },
+  "mean_probe_acc": 0.44629629629629636,
+  "per_seed": [
+    {
+      "model": "gemma3_12b_it",
+      "variant": "direct_next_line",
+      "seed": 42,
+      "base_EM": 1.0,
+      "cf_EM": 0.9888888888888889,
+      "detected_boundary": 29,
+      "WR_at_known_boundary": 0.7666666666666667,
+      "best_WR": 0.7777777777777778,
+      "rank_7_flip": 0.0,
+      "probe_L27": 0.4222222222222222
+    },
+    {
+      "model": "gemma3_12b_it",
+      "variant": "direct_next_line",
+      "seed": 123,
+      "base_EM": 1.0,
+      "cf_EM": 1.0,
+      "detected_boundary": 29,
+      "WR_at_known_boundary": 0.7333333333333333,
+      "best_WR": 0.7666666666666667,
+      "rank_7_flip": 0.0,
+      "probe_L27": 0.45555555555555555
+    },
+    {
+      "model": "gemma3_12b_it",
+      "variant": "direct_next_line",
+      "seed": 777,
+      "base_EM": 1.0,
+      "cf_EM": 0.9888888888888889,
+      "detected_boundary": 29,
+      "WR_at_known_boundary": 0.7111111111111111,
+      "best_WR": 0.7555555555555555,
+      "rank_7_flip": 0.0,
+      "probe_L27": 0.46111111111111114
+    }
+  ]
+}

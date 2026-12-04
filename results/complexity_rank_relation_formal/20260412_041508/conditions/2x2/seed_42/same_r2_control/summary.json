@@ -1,0 +1,65 @@
+{
+  "target_layer": 20,
+  "n_pairs": 8,
+  "n_tested": 8,
+  "n_changed": 6,
+  "flip_rate": 0.75,
+  "records": [
+    {
+      "base_index": 0,
+      "source_index": 1,
+      "parsed": "Y",
+      "parsed_base": "Z",
+      "changed": true
+    },
+    {
+      "base_index": 1,
+      "source_index": 0,
+      "parsed": "Z",
+      "parsed_base": "Y",
+      "changed": true
+    },
+    {
+      "base_index": 2,
+      "source_index": 0,
+      "parsed": "Z",
+      "parsed_base": "Z",
+      "changed": false
+    },
+    {
+      "base_index": 3,
+      "source_index": 0,
+      "parsed": "Z",
+      "parsed_base": "Y",
+      "changed": true
+    },
+    {
+      "base_index": 4,
+      "source_index": 5,
+      "parsed": "Z",
+      "parsed_base": "Y",
+      "changed": true
+    },
+    {
+      "base_index": 5,
+      "source_index": 4,
+      "parsed": "Y",
+      "parsed_base": "Z",
+      "changed": true
+    },
+    {
+      "base_index": 6,
+      "source_index": 4,
+      "parsed": "Y",
+      "parsed_base": "Y",
+      "changed": false
+    },
+    {
+      "base_index": 7,
+      "source_index": 4,
+      "parsed": "Y",
+      "parsed_base": "Z",
+      "changed": true
+    }
+  ]
+}

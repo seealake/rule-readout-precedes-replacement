@@ -1,0 +1,13 @@
+{
+  "direction3_bundle": "results/direction3_linear_ceiling/20260412_093331",
+  "direction3_seed_subdir": "c3_1_rank_sweep",
+  "output_root": "results/multi_site_ceiling_test",
+  "output_dir": "results/multi_site_ceiling_test/20260412_133300",
+  "model_config": "gemma3_4b_it",
+  "batch_size": 8,
+  "layers": "22,23,24",
+  "target_layer": 23,
+  "bootstrap_samples": 5000,
+  "stop_loss_abs_gain": 0.05,
+  "seed_list": null
+}

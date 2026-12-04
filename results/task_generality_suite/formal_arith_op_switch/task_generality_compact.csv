@@ -1,0 +1,2 @@
+task,type,boundary,wr_flip,probe_at_b_minus_2,dissociation,provenance
+arith_op_switch,arithmetic_operator_switch,16,0.5888888888888889,1.0,1.0,fresh_suite_run

@@ -1,0 +1,31 @@
+{
+  "mode": "disjoint_random_support",
+  "estimated_support_size": 4778468633531093760000,
+  "test_samples": 90,
+  "train_total_samples": 1000,
+  "train_unique_samples": 1000,
+  "overlap_unique_samples": 0,
+  "split_seed": 777,
+  "task_version": "v2.2_10x10",
+  "ood_variant": "base",
+  "prompt_variant": "output",
+  "template_variant": "t1_current",
+  "requested_test_samples": 90,
+  "actual_test_samples": 90,
+  "support_size": 4778468633531093760000,
+  "task_label": "10x10",
+  "train_preview_pair_ids": [
+    "b0ace2c81797",
+    "bbc70a779de8",
+    "360f441a43c7",
+    "e002cf6483a0",
+    "08ddeed06212"
+  ],
+  "test_preview_pair_ids": [
+    "cb14b3710ae0",
+    "439a928f9a40",
+    "1cdd85d5172c",
+    "84a8da8c8e92",
+    "d042e9173b82"
+  ]
+}

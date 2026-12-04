@@ -1,0 +1,53 @@
+{
+  "row": "agree_mean_vector",
+  "column": "agree_disagree",
+  "family_kind": "mean_vector",
+  "aggregate": {
+    "pooled_flip_rate": 0.9888888888888889,
+    "pooled_flip_count": 89,
+    "pooled_n": 90,
+    "pooled_wilson95_low": 0.9397159168824657,
+    "pooled_wilson95_high": 0.9980359158990818,
+    "seed_mean_flip_rate": 0.9888888888888889,
+    "seed_bootstrap95": {
+      "mean": 0.9888888888888889,
+      "low": 0.9888888888888889,
+      "high": 0.9888888888888889,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 1
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.9888888888888889,
+        "cf_preferred_rate": 1.0,
+        "mean_delta_logp": 9.020833317633207,
+        "mean_kl_divergence": 20.108247351387842,
+        "mean_js_divergence": 0.6846930826215215,
+        "flip_count": 89,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.9397159168824657,
+        "wilson95_high": 0.9980359158990818,
+        "source_seed": 42
+      }
+    ],
+    "n_seeds": 1
+  },
+  "per_seed": {
+    "42": {
+      "flip_to_cf_rate": 0.9888888888888889,
+      "cf_preferred_rate": 1.0,
+      "mean_delta_logp": 9.020833317633207,
+      "mean_kl_divergence": 20.108247351387842,
+      "mean_js_divergence": 0.6846930826215215,
+      "flip_count": 89,
+      "n_total": 90,
+      "n_valid": 90,
+      "wilson95_low": 0.9397159168824657,
+      "wilson95_high": 0.9980359158990818,
+      "source_seed": 42
+    }
+  }
+}

@@ -1,0 +1,8022 @@
+{
+  "identity": "a956edfec9a67e8ff57e12c0fa091da2d7eca0ace52a717eea70fee6bb74f015",
+  "records": {
+    "0:18": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.750038146972656,
+        -3.8265450712060556e-05,
+        -18.250038146972656
+      ],
+      "base_index": 0,
+      "cf_index": 18,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 10.749999881521944,
+      "margin_change": 29.12499952412145,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "0:27": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -10.87504768371582,
+        -19.00004768371582,
+        -4.732496745418757e-05
+      ],
+      "base_index": 0,
+      "cf_index": 27,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.875000358748366,
+      "margin_change": 27.37500000134787,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "1:28": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0016281455755233765,
+        -14.001627922058105,
+        -9.001627922058105
+      ],
+      "base_index": 1,
+      "cf_index": 28,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 8.999999776482582,
+      "margin_change": 22.999999390158337,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "2:29": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.250226974487305,
+        -0.00022706791060045362,
+        -13.125226974487305
+      ],
+      "base_index": 2,
+      "cf_index": 29,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "3:12": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.250197410583496,
+        -0.00019751029321923852,
+        -18.750198364257812
+      ],
+      "base_index": 3,
+      "cf_index": 12,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.249999900290277,
+      "margin_change": 28.24999978445703,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "3:21": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.875182151794434,
+        -0.00018261195509694517,
+        -17.50018310546875
+      ],
+      "base_index": 3,
+      "cf_index": 21,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.874999539839337,
+      "margin_change": 28.87499942400609,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "4:31": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0003184764937032014,
+        -13.00031852722168,
+        -10.87531852722168
+      ],
+      "base_index": 4,
+      "cf_index": 31,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 10.875000050727976,
+      "margin_change": 26.25000008949428,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "5:23": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.001532214693725109,
+        -10.501532554626465,
+        -14.376532554626465
+      ],
+      "base_index": 5,
+      "cf_index": 23,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 10.50000033993274,
+      "margin_change": 27.2499997074774,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "6:15": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.500423431396484,
+        -0.0004231034545227885,
+        -21.250423431396484
+      ],
+      "base_index": 6,
+      "cf_index": 15,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.500000327941962,
+      "margin_change": 29.750000580082997,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "9:0": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -4.589452510117553e-05,
+        -11.875045776367188,
+        -19.375045776367188
+      ],
+      "base_index": 9,
+      "cf_index": 0,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.874999881842086,
+      "margin_change": 25.500000120438926,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "10:1": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -13.00101089477539,
+        -8.50101089477539,
+        -0.0010112178279086947
+      ],
+      "base_index": 10,
+      "cf_index": 1,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.999999676947482,
+      "margin_change": 33.74999873409979,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "11:38": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -2.5851073265075684,
+        -17.210107803344727,
+        -0.08510733395814896
+      ],
+      "base_index": 11,
+      "cf_index": 38,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": -2.4999999925494194,
+      "margin_change": 13.625000869680662,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "12:30": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -14.875385284423828,
+        -14.000385284423828,
+        -0.00038532938924618065
+      ],
+      "base_index": 12,
+      "cf_index": 30,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 13.999999955034582,
+      "margin_change": 36.499999009407475,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "13:31": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00026472879108041525,
+        -10.375265121459961,
+        -17.00026512145996
+      ],
+      "base_index": 13,
+      "cf_index": 31,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "14:23": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0018848287872970104,
+        -15.501884460449219,
+        -7.876884937286377
+      ],
+      "base_index": 14,
+      "cf_index": 23,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 7.87500010849908,
+      "margin_change": 25.125000800471753,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "15:6": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0002369599969824776,
+        -13.250236511230469,
+        -18.50023651123047
+      ],
+      "base_index": 15,
+      "cf_index": 6,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.249999551233486,
+      "margin_change": 28.99999971523357,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "18:0": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -4.672895011026412e-05,
+        -11.750046730041504,
+        -19.000045776367188
+      ],
+      "base_index": 18,
+      "cf_index": 0,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.750000001091394,
+      "margin_change": 25.87499952441067,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "18:36": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.000031471252441,
+        -15.125031471252441,
+        -3.111314072157256e-05
+      ],
+      "base_index": 18,
+      "cf_index": 36,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 15.12500035811172,
+      "margin_change": 36.374999881430995,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "19:37": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.250112533569336,
+        -0.00011193125828867778,
+        -15.25011157989502
+      ],
+      "base_index": 19,
+      "cf_index": 37,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 15.24999964863673,
+      "margin_change": 24.874999224768544,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "20:2": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.875146865844727,
+        -0.00014733182615600526,
+        -13.250146865844727
+      ],
+      "base_index": 20,
+      "cf_index": 2,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.87499953401857,
+      "margin_change": 28.374999857187504,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "21:12": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -16.250154495239258,
+        -0.00015436411194968969,
+        -22.000154495239258
+      ],
+      "base_index": 21,
+      "cf_index": 12,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "21:39": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -14.875265121459961,
+        -15.000265121459961,
+        -0.00026472879108041525
+      ],
+      "base_index": 21,
+      "cf_index": 39,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 15.00000039266888,
+      "margin_change": 37.31250051841198,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "22:31": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00043335105874575675,
+        -9.875432968139648,
+        -14.000432968139648
+      ],
+      "base_index": 22,
+      "cf_index": 31,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.999999617080903,
+      "margin_change": 28.99999945933814,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "23:32": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -8.250526428222656,
+        -0.0005261705373413861,
+        -14.500526428222656
+      ],
+      "base_index": 23,
+      "cf_index": 32,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 8.250000257685315,
+      "margin_change": 23.3750004444737,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "24:6": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0002673506969586015,
+        -13.125267028808594,
+        -18.375267028808594
+      ],
+      "base_index": 24,
+      "cf_index": 6,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.124999678111635,
+      "margin_change": 30.499999813371687,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "27:9": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -13.750019073486328,
+        -1.883488948806189e-05,
+        -14.000019073486328
+      ],
+      "base_index": 27,
+      "cf_index": 9,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 14.00000023859684,
+      "margin_change": 33.124999405048584,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "27:36": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.875043869018555,
+        -19.250043869018555,
+        -4.410646579344757e-05
+      ],
+      "base_index": 27,
+      "cf_index": 36,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "28:19": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.752215385437012,
+        -7.252215385437012,
+        -0.0022155519109219313
+      ],
+      "base_index": 28,
+      "cf_index": 19,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.74999983352609,
+      "margin_change": 26.49999953736551,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "29:2": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.25017738342285,
+        -0.0001770101225702092,
+        -14.125177383422852
+      ],
+      "base_index": 29,
+      "cf_index": 2,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "30:3": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -8.880697714630514e-05,
+        -19.375089645385742,
+        -15.250088691711426
+      ],
+      "base_index": 30,
+      "cf_index": 3,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 15.24999988473428,
+      "margin_change": 30.874999615291017,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "30:39": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.500391006469727,
+        -19.375391006469727,
+        -0.0003904534096363932
+      ],
+      "base_index": 30,
+      "cf_index": 39,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "31:40": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -11.250195503234863,
+        -0.00019596086349338293,
+        -16.75019645690918
+      ],
+      "base_index": 31,
+      "cf_index": 40,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.24999954237137,
+      "margin_change": 23.874999559833668,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "32:41": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0012037658598273993,
+        -10.376203536987305,
+        -13.251203536987305
+      ],
+      "base_index": 32,
+      "cf_index": 41,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 10.374999771127477,
+      "margin_change": 26.624999103223672,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "33:15": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -14.125346183776855,
+        -0.000346362212439999,
+        -15.750346183776855
+      ],
+      "base_index": 33,
+      "cf_index": 15,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 15.749999821564415,
+      "margin_change": 35.500000618660124,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "36:9": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -14.750019073486328,
+        -1.8715683836489916e-05,
+        -14.000019073486328
+      ],
+      "base_index": 36,
+      "cf_index": 9,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 14.000000357802492,
+      "margin_change": 34.37500023964458,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "37:19": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.8772029876709,
+        -6.877203464508057,
+        -0.0022034193389117718
+      ],
+      "base_index": 37,
+      "cf_index": 19,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 6.875000045169145,
+      "margin_change": 25.375000407868356,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "38:20": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0006504327175207436,
+        -17.87565040588379,
+        -11.000650405883789
+      ],
+      "base_index": 38,
+      "cf_index": 20,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "39:21": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -19.00029182434082,
+        -0.0002915434306487441,
+        -9.00029182434082
+      ],
+      "base_index": 39,
+      "cf_index": 21,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.000000280910172,
+      "margin_change": 28.5000003411551,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "39:30": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -15.125502586364746,
+        -19.000503540039062,
+        -0.0005026984144933522
+      ],
+      "base_index": 39,
+      "cf_index": 30,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "40:13": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00024136967840604484,
+        -9.25024127960205,
+        -14.62524127960205
+      ],
+      "base_index": 40,
+      "cf_index": 13,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.249999909923645,
+      "margin_change": 26.749999562845915,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "41:23": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0009283285471610725,
+        -16.62592887878418,
+        -11.875927925109863
+      ],
+      "base_index": 41,
+      "cf_index": 23,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "42:6": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00020930961181875318,
+        -20.87520980834961,
+        -13.750208854675293
+      ],
+      "base_index": 42,
+      "cf_index": 6,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.749999545063474,
+      "margin_change": 29.624999626670615,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "45:81": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -10.500049591064453,
+        -18.625049591064453,
+        -4.95898348162882e-05
+      ],
+      "base_index": 45,
+      "cf_index": 81,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.500000001229637,
+      "margin_change": 28.6249992867306,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "46:55": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0012677022023126483,
+        -9.251267433166504,
+        -15.501267433166504
+      ],
+      "base_index": 46,
+      "cf_index": 55,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.249999730964191,
+      "margin_change": 24.749999707157258,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "46:82": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -16.62563705444336,
+        -0.0006363751017488539,
+        -12.875636100769043
+      ],
+      "base_index": 46,
+      "cf_index": 82,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "49:76": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0003122795606032014,
+        -11.250311851501465,
+        -13.750311851501465
+      ],
+      "base_index": 49,
+      "cf_index": 76,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.249999571940862,
+      "margin_change": 25.624999948602635,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "50:59": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -15.751340866088867,
+        -13.876340866088867,
+        -0.001341158407740295
+      ],
+      "base_index": 50,
+      "cf_index": 59,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "50:77": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.62521743774414,
+        -0.0002181292074965313,
+        -11.750218391418457
+      ],
+      "base_index": 50,
+      "cf_index": 77,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.75000026221096,
+      "margin_change": 24.625000210522558,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "52:61": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.001711095916107297,
+        -12.001710891723633,
+        -14.376710891723633
+      ],
+      "base_index": 52,
+      "cf_index": 61,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.999999795807526,
+      "margin_change": 28.374999980442226,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "52:88": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -16.876514434814453,
+        -0.0015147175872698426,
+        -13.751514434814453
+      ],
+      "base_index": 52,
+      "cf_index": 88,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "53:71": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0006482883472926915,
+        -11.125648498535156,
+        -13.375648498535156
+      ],
+      "base_index": 53,
+      "cf_index": 71,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.375000210187864,
+      "margin_change": 27.500000657397322,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "54:45": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -6.210611172718927e-05,
+        -11.375061988830566,
+        -19.250062942504883
+      ],
+      "base_index": 54,
+      "cf_index": 45,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.37499988271884,
+      "margin_change": 25.99999952562939,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "55:64": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.250568389892578,
+        -17.125568389892578,
+        -0.0005685858195647597
+      ],
+      "base_index": 55,
+      "cf_index": 64,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.249999804073013,
+      "margin_change": 23.624999872758053,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "58:76": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00014768941036891192,
+        -15.875147819519043,
+        -12.500147819519043
+      ],
+      "base_index": 58,
+      "cf_index": 76,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "59:77": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -18.625173568725586,
+        -0.00017438798386137933,
+        -11.375174522399902
+      ],
+      "base_index": 59,
+      "cf_index": 77,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.375000134416041,
+      "margin_change": 24.624999852690962,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "59:86": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0015126940561458468,
+        -12.00151252746582,
+        -12.87651252746582
+      ],
+      "base_index": 59,
+      "cf_index": 86,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.874999833409674,
+      "margin_change": 29.249999551684596,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "61:52": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.375999450683594,
+        -0.0009997851448133588,
+        -13.375999450683594
+      ],
+      "base_index": 61,
+      "cf_index": 52,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.37499966553878,
+      "margin_change": 26.374999969266355,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "61:88": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.626240730285645,
+        -0.0012403184082359076,
+        -13.251240730285645
+      ],
+      "base_index": 61,
+      "cf_index": 88,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.625000411877409,
+      "margin_change": 26.625000715604983,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "62:89": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0011995985405519605,
+        -11.751199722290039,
+        -10.876199722290039
+      ],
+      "base_index": 62,
+      "cf_index": 89,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 10.875000123749487,
+      "margin_change": 26.62500057037687,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "63:81": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -14.000022888183594,
+        -12.625022888183594,
+        -2.3245540432981215e-05
+      ],
+      "base_index": 63,
+      "cf_index": 81,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.62499964264316,
+      "margin_change": 33.24999940469752,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "64:73": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.009177405387163162,
+        -15.634177207946777,
+        -6.009177207946777
+      ],
+      "base_index": 64,
+      "cf_index": 73,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 5.999999802559614,
+      "margin_change": 20.875000015832484,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "64:82": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -19.002239227294922,
+        -0.0022393406834453344,
+        -6.627239227294922
+      ],
+      "base_index": 64,
+      "cf_index": 82,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 6.6249998866114765,
+      "margin_change": 23.37499914621003,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "67:85": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -16.75020408630371,
+        -0.0002033503697020933,
+        -11.125203132629395
+      ],
+      "base_index": 67,
+      "cf_index": 85,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.124999782259692,
+      "margin_change": 24.74999950856727,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "68:50": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -6.254413604736328,
+        -11.504413604736328,
+        -0.00441350694745779
+      ],
+      "base_index": 68,
+      "cf_index": 50,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 6.25000009778887,
+      "margin_change": 24.625000780797563,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "68:59": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -5.009181499481201,
+        -12.134181022644043,
+        -0.009181421250104904
+      ],
+      "base_index": 68,
+      "cf_index": 59,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 5.000000078231096,
+      "margin_change": 23.37500076123979,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "70:61": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.006038161460310221,
+        -16.256038665771484,
+        -7.131038188934326
+      ],
+      "base_index": 70,
+      "cf_index": 61,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 7.125000027474016,
+      "margin_change": 24.37500048126094,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "70:79": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00923953391611576,
+        -17.134239196777344,
+        -7.384239673614502
+      ],
+      "base_index": 70,
+      "cf_index": 79,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 7.375000139698386,
+      "margin_change": 24.62500059348531,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "71:89": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0007289375062100589,
+        -12.000728607177734,
+        -16.500728607177734
+      ],
+      "base_index": 71,
+      "cf_index": 89,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "72:54": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -15.125028610229492,
+        -2.8371408916427754e-05,
+        -13.250028610229492
+      ],
+      "base_index": 72,
+      "cf_index": 54,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 13.250000238820576,
+      "margin_change": 32.874999881792974,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "73:82": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.50066089630127,
+        -0.0006609162664972246,
+        -10.50066089630127
+      ],
+      "base_index": 73,
+      "cf_index": 82,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.499999980034772,
+      "margin_change": 31.37500053382246,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "76:58": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0002203936892328784,
+        -17.375221252441406,
+        -11.25022029876709
+      ],
+      "base_index": 76,
+      "cf_index": 58,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "77:86": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.001644331612624228,
+        -8.876644134521484,
+        -18.626644134521484
+      ],
+      "base_index": 77,
+      "cf_index": 86,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 8.87499980290886,
+      "margin_change": 25.12499981932342,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "79:70": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.126511573791504,
+        -15.876511573791504,
+        -0.0015113847330212593
+      ],
+      "base_index": 79,
+      "cf_index": 70,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.125000189058483,
+      "margin_change": 24.00000005273614,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "79:88": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.000961303710938,
+        -0.0009615565068088472,
+        -13.000961303710938
+      ],
+      "base_index": 79,
+      "cf_index": 88,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.999999747204129,
+      "margin_change": 29.374999610881787,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "80:53": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -15.000737190246582,
+        -8.625737190246582,
+        -0.0007370378007180989
+      ],
+      "base_index": 80,
+      "cf_index": 53,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 8.625000152445864,
+      "margin_change": 26.375001048843842,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "81:45": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -5.018585216021165e-05,
+        -17.875049591064453,
+        -12.50005054473877
+      ],
+      "base_index": 81,
+      "cf_index": 45,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.50000035888661,
+      "margin_change": 25.625000717725925,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "82:55": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.004149636719375849,
+        -10.879149436950684,
+        -9.879149436950684
+      ],
+      "base_index": 82,
+      "cf_index": 55,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 10.874999800231308,
+      "margin_change": 27.500000604835805,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "82:64": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -15.125557899475098,
+        -12.750557899475098,
+        -0.0005576247931458056
+      ],
+      "base_index": 82,
+      "cf_index": 64,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.750000274681952,
+      "margin_change": 24.375000125612132,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "85:58": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0005134217790327966,
+        -11.625513076782227,
+        -11.125513076782227
+      ],
+      "base_index": 85,
+      "cf_index": 58,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.624999655003194,
+      "margin_change": 26.99999943630246,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "86:50": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -5.258029937744141,
+        -13.13302993774414,
+        -0.008030153810977936
+      ],
+      "base_index": 86,
+      "cf_index": 50,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 5.249999783933163,
+      "margin_change": 20.87500009330688,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "86:77": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -8.875329971313477,
+        -0.0003302744007669389,
+        -19.125329971313477
+      ],
+      "base_index": 86,
+      "cf_index": 77,
+      "group_key": [
+        "e3dacefa",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 8.87499969691271,
+      "margin_change": 23.375000006286427,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "88:52": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.25092124938965,
+        -0.0009218971827067435,
+        -13.125922203063965
+      ],
+      "base_index": 88,
+      "cf_index": 52,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "88:79": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.005249644163995981,
+        -12.505249977111816,
+        -11.505249977111816
+      ],
+      "base_index": 88,
+      "cf_index": 79,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.50000033294782,
+      "margin_change": 29.12500115518924,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "89:80": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.000540733337402,
+        -0.0005403488758020103,
+        -19.125539779663086
+      ],
+      "base_index": 89,
+      "cf_index": 80,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 10.0000003844616,
+      "margin_change": 23.500000748084858,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "91:118": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00038652101648040116,
+        -13.000386238098145,
+        -16.62538719177246
+      ],
+      "base_index": 91,
+      "cf_index": 118,
+      "group_key": [
+        "5959adca",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.999999717081664,
+      "margin_change": 20.999999693682184,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "92:119": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -19.038707733154297,
+        -1.913708209991455,
+        -0.16370825469493866
+      ],
+      "base_index": 92,
+      "cf_index": 119,
+      "group_key": [
+        "5959adca",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": -1.7499999552965164,
+      "margin_change": 14.125000439176802,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "94:130": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.625136375427246,
+        -0.00013672371278516948,
+        -16.750137329101562
+      ],
+      "base_index": 94,
+      "cf_index": 130,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "95:113": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.002040567807853222,
+        -16.25204086303711,
+        -8.00204086303711
+      ],
+      "base_index": 95,
+      "cf_index": 113,
+      "group_key": [
+        "5959adca",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 8.000000295229256,
+      "margin_change": 22.12500072841067,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "96:123": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -13.250924110412598,
+        -17.12592315673828,
+        -0.0009239218779839575
+      ],
+      "base_index": 96,
+      "cf_index": 123,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 13.250000188534614,
+      "margin_change": 32.49999963864684,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "97:133": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.500675201416016,
+        -0.0006749735912308097,
+        -20.250675201416016
+      ],
+      "base_index": 97,
+      "cf_index": 133,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "98:107": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.125349044799805,
+        -0.00034957972820848227,
+        -11.625349998474121
+      ],
+      "base_index": 98,
+      "cf_index": 107,
+      "group_key": [
+        "5959adca",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.625000418745913,
+      "margin_change": 28.749999940395355,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "100:109": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -10.376205444335938,
+        -15.126205444335938,
+        -0.0012051946250721812
+      ],
+      "base_index": 100,
+      "cf_index": 109,
+      "group_key": [
+        "5959adca",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "101:92": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.000261306762695,
+        -10.500262260437012,
+        -0.00026222606538794935
+      ],
+      "base_index": 101,
+      "cf_index": 92,
+      "group_key": [
+        "5959adca",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.500000034371624,
+      "margin_change": 24.7499999483407,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "103:112": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.375345230102539,
+        -14.625345230102539,
+        -0.00034481301554478705
+      ],
+      "base_index": 103,
+      "cf_index": 112,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "103:121": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00043644916149787605,
+        -16.500436782836914,
+        -13.375436782836914
+      ],
+      "base_index": 103,
+      "cf_index": 121,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.375000333675416,
+      "margin_change": 24.999999983789166,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "104:122": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.500316619873047,
+        -0.00031716562807559967,
+        -12.000317573547363
+      ],
+      "base_index": 104,
+      "cf_index": 122,
+      "group_key": [
+        "5959adca",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "105:132": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -13.000920295715332,
+        -15.625920295715332,
+        -0.0009204680100083351
+      ],
+      "base_index": 105,
+      "cf_index": 132,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.999999827705324,
+      "margin_change": 31.374999278399628,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "106:124": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0009172523277811706,
+        -17.500917434692383,
+        -13.375917434692383
+      ],
+      "base_index": 106,
+      "cf_index": 124,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.375000182364602,
+      "margin_change": 22.49999983079033,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "107:98": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.75197410583496,
+        -10.251974105834961,
+        -0.001974539365619421
+      ],
+      "base_index": 107,
+      "cf_index": 98,
+      "group_key": [
+        "5959adca",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.249999566469342,
+      "margin_change": 23.874999497726094,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "107:134": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0011104138102382421,
+        -9.501110076904297,
+        -15.126110076904297
+      ],
+      "base_index": 107,
+      "cf_index": 134,
+      "group_key": [
+        "5959adca",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.499999663094059,
+      "margin_change": 24.49999959435081,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "109:91": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -8.511276245117188,
+        -0.011276441626250744,
+        -4.7612762451171875
+      ],
+      "base_index": 109,
+      "cf_index": 91,
+      "group_key": [
+        "5959adca",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 4.749999803490937,
+      "margin_change": 20.24999963270966,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "110:119": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.706890106201172,
+        -0.08189024776220322,
+        -2.581890344619751
+      ],
+      "base_index": 110,
+      "cf_index": 119,
+      "group_key": [
+        "5959adca",
+        "A",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.624999858438969,
+      "margin_change": 26.875000156345777,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "112:94": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -11.250123977661133,
+        -0.00012385078298393637,
+        -11.125123977661133
+      ],
+      "base_index": 112,
+      "cf_index": 94,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.125000126878149,
+      "margin_change": 27.37500022306631,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "112:121": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0008199428557418287,
+        -16.37582015991211,
+        -11.62582015991211
+      ],
+      "base_index": 112,
+      "cf_index": 121,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.625000217056368,
+      "margin_change": 24.125000313244527,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "113:104": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.37542724609375,
+        -0.0004273931554052979,
+        -8.75042724609375
+      ],
+      "base_index": 113,
+      "cf_index": 104,
+      "group_key": [
+        "5959adca",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.374999852938345,
+      "margin_change": 29.124999603576725,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "114:105": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0008157739648595452,
+        -11.875815391540527,
+        -17.500816345214844
+      ],
+      "base_index": 114,
+      "cf_index": 105,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.874999617575668,
+      "margin_change": 31.3749995002363,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "115:133": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -11.626046180725098,
+        -0.001046467456035316,
+        -9.001046180725098
+      ],
+      "base_index": 115,
+      "cf_index": 133,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 8.999999713269062,
+      "margin_change": 26.124998852261342,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "116:107": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.75023078918457,
+        -0.00023052419419400394,
+        -14.50023078918457
+      ],
+      "base_index": 116,
+      "cf_index": 107,
+      "group_key": [
+        "5959adca",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 10.750000264990376,
+      "margin_change": 26.749999728082912,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "116:125": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.250308990478516,
+        -0.00030894274823367596,
+        -12.875308990478516
+      ],
+      "base_index": 116,
+      "cf_index": 125,
+      "group_key": [
+        "5959adca",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.250000047730282,
+      "margin_change": 28.249999510822818,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "118:100": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -3.534834146499634,
+        -16.534833908081055,
+        -0.034834254533052444
+      ],
+      "base_index": 118,
+      "cf_index": 100,
+      "group_key": [
+        "5959adca",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 3.4999998919665813,
+      "margin_change": 19.37499981847941,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "119:128": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0010508735431358218,
+        -11.12605094909668,
+        -13.62605094909668
+      ],
+      "base_index": 119,
+      "cf_index": 128,
+      "group_key": [
+        "5959adca",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.125000075553544,
+      "margin_change": 28.750000584928785,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "121:94": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -8.250359535217285,
+        -0.0003592322755139321,
+        -16.75035858154297
+      ],
+      "base_index": 121,
+      "cf_index": 94,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 8.250000302941771,
+      "margin_change": 24.625000084837666,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "122:131": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0015786340227350593,
+        -9.501578330993652,
+        -15.626578330993652
+      ],
+      "base_index": 122,
+      "cf_index": 131,
+      "group_key": [
+        "5959adca",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.499999696970917,
+      "margin_change": 26.87499925904558,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "123:132": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -19.125932693481445,
+        -17.875932693481445,
+        -0.0009328543092124164
+      ],
+      "base_index": 123,
+      "cf_index": 132,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "124:106": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -2.839959144592285,
+        -17.3399600982666,
+        -0.08995923399925232
+      ],
+      "base_index": 124,
+      "cf_index": 106,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 2.749999910593033,
+      "margin_change": 18.499999881605618,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "125:107": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -15.250320434570312,
+        -0.00032085992279462516,
+        -13.125320434570312
+      ],
+      "base_index": 125,
+      "cf_index": 107,
+      "group_key": [
+        "5959adca",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "125:116": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0006621075444854796,
+        -10.375661849975586,
+        -13.625661849975586
+      ],
+      "base_index": 125,
+      "cf_index": 116,
+      "group_key": [
+        "5959adca",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 10.3749997424311,
+      "margin_change": 27.249999650317477,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "127:91": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -8.125937461853027,
+        -0.0009370227344334126,
+        -19.50093650817871
+      ],
+      "base_index": 127,
+      "cf_index": 91,
+      "group_key": [
+        "5959adca",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "128:110": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00030310326837934554,
+        -16.750303268432617,
+        -13.500303268432617
+      ],
+      "base_index": 128,
+      "cf_index": 110,
+      "group_key": [
+        "5959adca",
+        "A",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "130:121": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0009247555863112211,
+        -12.500925064086914,
+        -14.875925064086914
+      ],
+      "base_index": 130,
+      "cf_index": 121,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.500000308500603,
+      "margin_change": 24.000000439045834,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "131:122": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.625422477722168,
+        -0.0004228651523590088,
+        -11.250422477722168
+      ],
+      "base_index": 131,
+      "cf_index": 122,
+      "group_key": [
+        "5959adca",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 10.624999612569809,
+      "margin_change": 27.374999921070412,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "132:96": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.000714404450263828,
+        -16.125715255737305,
+        -14.000714302062988
+      ],
+      "base_index": 132,
+      "cf_index": 96,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.999999897612724,
+      "margin_change": 32.50000035756966,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "133:106": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -6.27516508102417,
+        -10.275165557861328,
+        -0.025165127590298653
+      ],
+      "base_index": 133,
+      "cf_index": 106,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.25000043027103,
+      "margin_change": 29.37500092521077,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "134:107": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.375239372253418,
+        -0.00023934361524879932,
+        -15.250239372253418
+      ],
+      "base_index": 134,
+      "cf_index": 107,
+      "group_key": [
+        "5959adca",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 10.37500002863817,
+      "margin_change": 26.749999080144335,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "135:144": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -4.470248313737102e-05,
+        -14.000044822692871,
+        -18.625043869018555
+      ],
+      "base_index": 135,
+      "cf_index": 144,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "137:155": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.125514030456543,
+        -16.750513076782227,
+        -0.0005136600811965764
+      ],
+      "base_index": 137,
+      "cf_index": 155,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "138:156": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.125070571899414,
+        -7.033100700937212e-05,
+        -21.000070571899414
+      ],
+      "base_index": 138,
+      "cf_index": 156,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.125000240892405,
+      "margin_change": 30.750000406056643,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "139:157": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0005627478822134435,
+        -12.75056266784668,
+        -12.37556266784668
+      ],
+      "base_index": 139,
+      "cf_index": 157,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.749999919964466,
+      "margin_change": 26.62499946898606,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "140:167": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.625326156616211,
+        -0.00032610344351269305,
+        -9.750326156616211
+      ],
+      "base_index": 140,
+      "cf_index": 167,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.750000053172698,
+      "margin_change": 26.124999558523996,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "141:159": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.250081062316895,
+        -8.082063141046092e-05,
+        -22.750080108642578
+      ],
+      "base_index": 141,
+      "cf_index": 159,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.250000241685484,
+      "margin_change": 30.24999992550147,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "143:170": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -13.62576961517334,
+        -0.0007700338610447943,
+        -7.750770092010498
+      ],
+      "base_index": 143,
+      "cf_index": 170,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 7.750000058149453,
+      "margin_change": 24.50000052759424,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "144:162": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.750045776367188,
+        -13.375045776367188,
+        -4.565611743601039e-05
+      ],
+      "base_index": 144,
+      "cf_index": 162,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.750000120249751,
+      "margin_change": 31.125000240499503,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "146:173": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0002369599969824776,
+        -12.625236511230469,
+        -19.25023651123047
+      ],
+      "base_index": 146,
+      "cf_index": 173,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.624999551233486,
+      "margin_change": 18.374999405015842,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "147:156": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.000057220458984,
+        -5.721882189391181e-05,
+        -20.625057220458984
+      ],
+      "base_index": 147,
+      "cf_index": 156,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.00000000163709,
+      "margin_change": 29.750000734937203,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "148:157": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00046826363541185856,
+        -15.750468254089355,
+        -10.250468254089355
+      ],
+      "base_index": 148,
+      "cf_index": 157,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 10.249999990453944,
+      "margin_change": 25.500000441039447,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "148:175": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -18.125093460083008,
+        -9.393251093570143e-05,
+        -10.375093460083008
+      ],
+      "base_index": 148,
+      "cf_index": 175,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 10.374999527572072,
+      "margin_change": 26.874999978157575,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "149:158": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -9.817147254943848,
+        -1.3171474933624268,
+        -0.31714755296707153
+      ],
+      "base_index": 149,
+      "cf_index": 158,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 0.9999999403953552,
+      "margin_change": 21.250000830274075,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "149:176": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0003965306677855551,
+        -11.250396728515625,
+        -16.875396728515625
+      ],
+      "base_index": 149,
+      "cf_index": 176,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.25000019784784,
+      "margin_change": 20.625000134052243,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "150:141": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00044276448898017406,
+        -18.125442504882812,
+        -19.375442504882812
+      ],
+      "base_index": 150,
+      "cf_index": 141,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "152:161": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.50715446472168,
+        -5.00715446472168,
+        -0.007154558785259724
+      ],
+      "base_index": 152,
+      "cf_index": 161,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 4.99999990593642,
+      "margin_change": 23.999999454958015,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "153:144": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -8.880697714630514e-05,
+        -11.375088691711426,
+        -18.500089645385742
+      ],
+      "base_index": 153,
+      "cf_index": 144,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.37499988473428,
+      "margin_change": 26.874999765674147,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "155:137": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -5.878839492797852,
+        -18.12883949279785,
+        -0.0038392660208046436
+      ],
+      "base_index": 155,
+      "cf_index": 137,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "156:174": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.375320434570312,
+        -9.750321388244629,
+        -0.0003209791029803455
+      ],
+      "base_index": 156,
+      "cf_index": 174,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 9.750000409141649,
+      "margin_change": 30.37500005351467,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "157:139": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -11.000186920166016,
+        -0.00018702188390307128,
+        -15.375186920166016
+      ],
+      "base_index": 157,
+      "cf_index": 139,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 10.999999898282113,
+      "margin_change": 26.499999756575562,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "158:149": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -7.250878810882568,
+        -0.000878663151524961,
+        -11.50087833404541
+      ],
+      "base_index": 158,
+      "cf_index": 149,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.499999670893885,
+      "margin_change": 27.250000101164915,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "159:177": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.125925064086914,
+        -11.375925064086914,
+        -0.000924993772059679
+      ],
+      "base_index": 159,
+      "cf_index": 177,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.375000070314854,
+      "margin_change": 33.500000788284524,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "161:152": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -11.375114440917969,
+        -0.00011491115583339706,
+        -12.375114440917969
+      ],
+      "base_index": 161,
+      "cf_index": 152,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.374999529762135,
+      "margin_change": 28.62499921683775,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "162:144": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -9.047575440490618e-05,
+        -13.375090599060059,
+        -13.125090599060059
+      ],
+      "base_index": 162,
+      "cf_index": 144,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.125000123305654,
+      "margin_change": 30.62499917081368,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "164:173": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00026925752172246575,
+        -12.375268936157227,
+        -18.000268936157227
+      ],
+      "base_index": 164,
+      "cf_index": 173,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.374999678635504,
+      "margin_change": 23.24999947825563,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "165:147": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0004345426568761468,
+        -17.25043487548828,
+        -13.250434875488281
+      ],
+      "base_index": 165,
+      "cf_index": 147,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.250000332831405,
+      "margin_change": 31.375000940985046,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "166:139": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -11.750155448913574,
+        -0.00015567521040793508,
+        -12.750155448913574
+      ],
+      "base_index": 166,
+      "cf_index": 139,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.749999773703166,
+      "margin_change": 28.124999964857125,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "167:140": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.629091262817383,
+        -0.00409158319234848,
+        -5.754091739654541
+      ],
+      "base_index": 167,
+      "cf_index": 140,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": -5.7500001564621925,
+      "margin_change": 12.999999066989403,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "167:149": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.625314712524414,
+        -0.0003147821989841759,
+        -20.125314712524414
+      ],
+      "base_index": 167,
+      "cf_index": 149,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "168:177": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.751338958740234,
+        -18.001338958740234,
+        -0.0013385392958298326
+      ],
+      "base_index": 168,
+      "cf_index": 177,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "170:143": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.829771995544434,
+        -0.20477208495140076,
+        -1.7047721147537231
+      ],
+      "base_index": 170,
+      "cf_index": 143,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": -1.5000000298023224,
+      "margin_change": 14.62499977441621,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "171:162": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.750049591064453,
+        -12.875049591064453,
+        -4.9470632802695036e-05
+      ],
+      "base_index": 171,
+      "cf_index": 162,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "173:155": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -5.504789352416992,
+        -18.254789352416992,
+        -0.004789190832525492
+      ],
+      "base_index": 173,
+      "cf_index": 155,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 5.500000161584467,
+      "margin_change": 22.75000017869752,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "174:147": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0004351384413894266,
+        -17.75043487548828,
+        -12.875434875488281
+      ],
+      "base_index": 174,
+      "cf_index": 147,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.874999737046892,
+      "margin_change": 31.50000043239561,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "175:148": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.875816345214844,
+        -12.000816345214844,
+        -0.0008166077313944697
+      ],
+      "base_index": 175,
+      "cf_index": 148,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.99999973748345,
+      "margin_change": 23.874999624094926,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "175:166": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0017210922669619322,
+        -12.126721382141113,
+        -11.376721382141113
+      ],
+      "base_index": 175,
+      "cf_index": 166,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.125000289874151,
+      "margin_change": 29.625001130159944,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "176:149": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -3.288238286972046,
+        -0.03823820874094963,
+        -23.413238525390625
+      ],
+      "base_index": 176,
+      "cf_index": 149,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 3.2500000782310963,
+      "margin_change": 20.249999409163138,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "177:168": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.50092887878418,
+        -17.87592887878418,
+        -0.0009286858257837594
+      ],
+      "base_index": 177,
+      "cf_index": 168,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "179:170": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.875288963317871,
+        -0.00028880240279249847,
+        -16.125288009643555
+      ],
+      "base_index": 179,
+      "cf_index": 170,
+      "group_key": [
+        "dc35d4d5",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.875000160915079,
+      "margin_change": 28.000000558356987,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "180:207": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -13.3750581741333,
+        -5.829164365422912e-05,
+        -14.1250581741333
+      ],
+      "base_index": 180,
+      "cf_index": 207,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 13.374999882489647,
+      "margin_change": 32.249999526306055,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "180:216": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.000041007995605,
+        -18.50004005432129,
+        -4.0649541915627196e-05
+      ],
+      "base_index": 180,
+      "cf_index": 216,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.00000035845369,
+      "margin_change": 25.7500000022701,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "181:190": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -2.3563709259033203,
+        -9.35637092590332,
+        -0.10637081414461136
+      ],
+      "base_index": 181,
+      "cf_index": 190,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 9.250000111758709,
+      "margin_change": 27.12499938136898,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "183:219": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.250248908996582,
+        -20.250247955322266,
+        -0.0002485204895492643
+      ],
+      "base_index": 183,
+      "cf_index": 219,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.250000388507033,
+      "margin_change": 28.74999968589691,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "184:220": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -10.750113487243652,
+        -0.00011324241495458409,
+        -16.375112533569336
+      ],
+      "base_index": 184,
+      "cf_index": 220,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "185:221": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0024819541722536087,
+        -15.127482414245605,
+        -7.502481937408447
+      ],
+      "base_index": 185,
+      "cf_index": 221,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 7.499999983236194,
+      "margin_change": 22.124999581516022,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "187:196": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -6.005647659301758,
+        -14.255647659301758,
+        -0.0056475368328392506
+      ],
+      "base_index": 187,
+      "cf_index": 196,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 14.250000122468919,
+      "margin_change": 32.875000212108716,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "188:206": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -14.625228881835938,
+        -11.000228881835938,
+        -0.00022909401741344482
+      ],
+      "base_index": 188,
+      "cf_index": 206,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "189:207": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -13.125052452087402,
+        -5.221230458118953e-05,
+        -15.250052452087402
+      ],
+      "base_index": 189,
+      "cf_index": 207,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 13.125000239782821,
+      "margin_change": 32.50000059925151,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "190:208": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -8.75167179107666,
+        -16.626672744750977,
+        -0.0016720612766221166
+      ],
+      "base_index": 190,
+      "cf_index": 208,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "192:219": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.625216484069824,
+        -19.75021743774414,
+        -0.00021681819634977728
+      ],
+      "base_index": 192,
+      "cf_index": 219,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.624999665873474,
+      "margin_change": 28.125000512431143,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "193:202": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00034254882484674454,
+        -15.25034236907959,
+        -12.87534236907959
+      ],
+      "base_index": 193,
+      "cf_index": 202,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.874999820254743,
+      "margin_change": 21.999999609863153,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "194:212": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0016625404823571444,
+        -8.001662254333496,
+        -19.376663208007812
+      ],
+      "base_index": 194,
+      "cf_index": 212,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 7.999999713851139,
+      "margin_change": 23.37499936325912,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "196:205": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0004907834227196872,
+        -16.625490188598633,
+        -13.75049114227295
+      ],
+      "base_index": 196,
+      "cf_index": 205,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.75000035885023,
+      "margin_change": 23.250000531144906,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "197:206": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -15.125786781311035,
+        -7.500786781311035,
+        -0.00078671018127352
+      ],
+      "base_index": 197,
+      "cf_index": 206,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 7.500000071129762,
+      "margin_change": 25.624999738050974,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "198:189": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -9.417090768693015e-05,
+        -12.250094413757324,
+        -14.000094413757324
+      ],
+      "base_index": 198,
+      "cf_index": 189,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.250000242849637,
+      "margin_change": 30.624999409221346,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "198:216": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -18.50004005432129,
+        -10.875039100646973,
+        -3.9219088648678735e-05
+      ],
+      "base_index": 198,
+      "cf_index": 216,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.874999881558324,
+      "margin_change": 25.50000000160435,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "199:217": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -5.25594425201416,
+        -0.005944074597209692,
+        -20.505943298339844
+      ],
+      "base_index": 199,
+      "cf_index": 217,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 5.2500001774169505,
+      "margin_change": 22.12500022223685,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "201:219": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.250150680541992,
+        -11.500151634216309,
+        -0.00015162272029556334
+      ],
+      "base_index": 201,
+      "cf_index": 219,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.500000011496013,
+      "margin_change": 28.624999304011,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "202:184": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.1253023147583,
+        -0.00030214988510124385,
+        -16.250301361083984
+      ],
+      "base_index": 202,
+      "cf_index": 184,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.1250001648732,
+      "margin_change": 23.499999734165613,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "203:212": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00296106212772429,
+        -15.627961158752441,
+        -6.877961158752441
+      ],
+      "base_index": 203,
+      "cf_index": 212,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 6.875000096624717,
+      "margin_change": 22.75000051537063,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "205:196": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -3.5362720489501953,
+        -17.411272048950195,
+        -0.03627197816967964
+      ],
+      "base_index": 205,
+      "cf_index": 196,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 3.5000000707805157,
+      "margin_change": 21.124999356805347,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "206:188": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -14.250360488891602,
+        -11.125360488891602,
+        -0.00036030475166626275
+      ],
+      "base_index": 206,
+      "cf_index": 188,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "206:224": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0006102845072746277,
+        -12.2506103515625,
+        -9.8756103515625
+      ],
+      "base_index": 206,
+      "cf_index": 224,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.875000067055225,
+      "margin_change": 24.999999659892637,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "207:216": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.750045776367188,
+        -10.875044822692871,
+        -4.494089080253616e-05
+      ],
+      "base_index": 207,
+      "cf_index": 216,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.874999881802069,
+      "margin_change": 26.75000024050678,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "208:190": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -8.126810073852539,
+        -16.62681007385254,
+        -0.0018104605842381716
+      ],
+      "base_index": 208,
+      "cf_index": 190,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "210:183": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0003587556129787117,
+        -10.750358581542969,
+        -19.75035858154297
+      ],
+      "base_index": 210,
+      "cf_index": 183,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 10.74999982592999,
+      "margin_change": 29.749999125197064,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "211:184": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.125204086303711,
+        -0.00020454221521504223,
+        -11.250204086303711
+      ],
+      "base_index": 211,
+      "cf_index": 184,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.249999544088496,
+      "margin_change": 24.249999201259925,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "212:194": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.000244140625,
+        -0.00024387246230617166,
+        -18.375244140625
+      ],
+      "base_index": 212,
+      "cf_index": 194,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.000000268162694,
+      "margin_change": 24.500000003317837,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "214:196": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -10.251748085021973,
+        -17.12674903869629,
+        -0.0017482249531894922
+      ],
+      "base_index": 214,
+      "cf_index": 196,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "215:206": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -8.125927925109863,
+        -9.500927925109863,
+        -0.0009276139317080379
+      ],
+      "base_index": 215,
+      "cf_index": 206,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 8.125000311178155,
+      "margin_change": 25.000000953034032,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "215:224": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0001839230244513601,
+        -13.250184059143066,
+        -16.00018310546875
+      ],
+      "base_index": 215,
+      "cf_index": 224,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "216:189": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00011300401820335537,
+        -16.875112533569336,
+        -10.000112533569336
+      ],
+      "base_index": 216,
+      "cf_index": 189,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.999999529551133,
+      "margin_change": 26.74999964955714,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "216:207": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -19.250049591064453,
+        -5.0424259825376794e-05,
+        -11.87505054473877
+      ],
+      "base_index": 216,
+      "cf_index": 207,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.875000120478944,
+      "margin_change": 28.62500024048495,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "217:199": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0003885467885993421,
+        -11.875388145446777,
+        -16.250389099121094
+      ],
+      "base_index": 217,
+      "cf_index": 199,
+      "group_key": [
+        "4572bcbe",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.874999598658178,
+      "margin_change": 22.124999704945367,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "219:201": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -21.375335693359375,
+        -0.00033539868309162557,
+        -8.750335693359375
+      ],
+      "base_index": 219,
+      "cf_index": 201,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 8.750000294676283,
+      "margin_change": 28.250000799816917,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "220:184": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -11.375203132629395,
+        -0.0002033503697020933,
+        -16.62520408630371
+      ],
+      "base_index": 220,
+      "cf_index": 184,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "221:203": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.000533103942871,
+        -8.625533103942871,
+        -0.0005332001601345837
+      ],
+      "base_index": 221,
+      "cf_index": 203,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.999999903782737,
+      "margin_change": 27.000000088417437,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "223:196": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -8.25767993927002,
+        -7.257680416107178,
+        -0.007680410053580999
+      ],
+      "base_index": 223,
+      "cf_index": 196,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 7.250000006053597,
+      "margin_change": 26.37500092224218,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "224:215": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00038652101648040116,
+        -13.125386238098145,
+        -17.12538719177246
+      ],
+      "base_index": 224,
+      "cf_index": 215,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "225:252": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -13.250041007995605,
+        -4.136476854910143e-05,
+        -15.750041007995605
+      ],
+      "base_index": 225,
+      "cf_index": 252,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 13.249999643227056,
+      "margin_change": 32.62500048114089,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "225:261": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.375046730041504,
+        -18.875045776367188,
+        -4.672895011026412e-05
+      ],
+      "base_index": 225,
+      "cf_index": 261,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.375000001091394,
+      "margin_change": 23.749999885330908,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "226:244": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.003230117727071047,
+        -9.878230094909668,
+        -16.503231048583984
+      ],
+      "base_index": 226,
+      "cf_index": 244,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.874999977182597,
+      "margin_change": 25.874999522449798,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "227:245": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -8.126632690429688,
+        -18.001632690429688,
+        -0.001632549217902124
+      ],
+      "base_index": 227,
+      "cf_index": 245,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "228:264": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.000214576721191,
+        -18.125213623046875,
+        -0.00021419614495243877
+      ],
+      "base_index": 228,
+      "cf_index": 264,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.000000380576239,
+      "margin_change": 27.25000051369716,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "229:247": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0007314390386454761,
+        -11.000731468200684,
+        -13.875731468200684
+      ],
+      "base_index": 229,
+      "cf_index": 247,
+      "group_key": [
+        "9a444872",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.000000029162038,
+      "margin_change": 23.50000045026536,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "230:239": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -13.828892707824707,
+        -0.5788923501968384,
+        -0.8288923501968384
+      ],
+      "base_index": 230,
+      "cf_index": 239,
+      "group_key": [
+        "9a444872",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 0.25,
+      "margin_change": 16.374999507970642,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "231:267": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -10.37594985961914,
+        -20.37594985961914,
+        -0.000950004265177995
+      ],
+      "base_index": 231,
+      "cf_index": 267,
+      "group_key": [
+        "9a444872",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.374999855353963,
+      "margin_change": 25.999999455118086,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "232:268": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.005249762907624245,
+        -11.130249977111816,
+        -17.3802490234375
+      ],
+      "base_index": 232,
+      "cf_index": 268,
+      "group_key": [
+        "9a444872",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.125000214204192,
+      "margin_change": 26.25000021752203,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "234:243": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -13.62503719329834,
+        -3.683499380713329e-05,
+        -14.75003719329834
+      ],
+      "base_index": 234,
+      "cf_index": 243,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 13.625000358304533,
+      "margin_change": 32.37500060007005,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "234:252": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -13.625038146972656,
+        -3.814624506048858e-05,
+        -14.250038146972656
+      ],
+      "base_index": 234,
+      "cf_index": 252,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 13.625000000727596,
+      "margin_change": 32.375000242493115,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "235:226": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -18.500192642211914,
+        -0.00019178935326635838,
+        -11.500191688537598
+      ],
+      "base_index": 235,
+      "cf_index": 226,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 11.499999899184331,
+      "margin_change": 23.125000126077794,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "236:227": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0007377525325864553,
+        -8.625738143920898,
+        -12.250738143920898
+      ],
+      "base_index": 236,
+      "cf_index": 227,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": -3.625,
+      "margin_change": 16.625000687257852,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "237:246": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -12.250116348266602,
+        -0.00011634149996098131,
+        -13.750116348266602
+      ],
+      "base_index": 237,
+      "cf_index": 246,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.25000000676664,
+      "margin_change": 31.874999328385456,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "238:229": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -15.625420570373535,
+        -0.00042060110718011856,
+        -10.250420570373535
+      ],
+      "base_index": 238,
+      "cf_index": 229,
+      "group_key": [
+        "9a444872",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 10.249999969266355,
+      "margin_change": 22.625000230240403,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "239:230": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -5.507163047790527,
+        -6.257163047790527,
+        -0.007163199130445719
+      ],
+      "base_index": 239,
+      "cf_index": 230,
+      "group_key": [
+        "9a444872",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 6.249999848660082,
+      "margin_change": 23.624999296473106,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "240:249": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -14.500231742858887,
+        -0.0002320735511602834,
+        -12.875231742858887
+      ],
+      "base_index": 240,
+      "cf_index": 249,
+      "group_key": [
+        "9a444872",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 14.499999669307726,
+      "margin_change": 34.62499943857256,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "241:250": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.01857481710612774,
+        -15.143574714660645,
+        -7.7685747146606445
+      ],
+      "base_index": 241,
+      "cf_index": 250,
+      "group_key": [
+        "9a444872",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 7.749999897554517,
+      "margin_change": 23.249999470892362,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "243:225": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0001685477327555418,
+        -13.875168800354004,
+        -11.875168800354004
+      ],
+      "base_index": 243,
+      "cf_index": 225,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.875000252621248,
+      "margin_change": 32.1250010874719,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "243:261": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.500032424926758,
+        -12.125032424926758,
+        -3.218599158572033e-05
+      ],
+      "base_index": 243,
+      "cf_index": 261,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.125000238935172,
+      "margin_change": 29.125001073785825,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "244:235": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -9.50173282623291,
+        -7.62673282623291,
+        -0.0017329927068203688
+      ],
+      "base_index": 244,
+      "cf_index": 235,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 9.49999983352609,
+      "margin_change": 23.99999997159466,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "245:254": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00034791138023138046,
+        -17.875347137451172,
+        -12.000348091125488
+      ],
+      "base_index": 245,
+      "cf_index": 254,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 12.000000179745257,
+      "margin_change": 20.125000201980583,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "246:264": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -18.62518882751465,
+        -12.125188827514648,
+        -0.00018857131362892687
+      ],
+      "base_index": 246,
+      "cf_index": 264,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.12500025620102,
+      "margin_change": 32.374999549705535,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "247:256": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.250323295593262,
+        -8.375323295593262,
+        -0.0003232433518860489
+      ],
+      "base_index": 247,
+      "cf_index": 256,
+      "group_key": [
+        "9a444872",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.250000052241376,
+      "margin_change": 25.000000414409442,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "248:257": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.000614216027315706,
+        -15.625614166259766,
+        -9.750614166259766
+      ],
+      "base_index": 248,
+      "cf_index": 257,
+      "group_key": [
+        "9a444872",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.74999995023245,
+      "margin_change": 23.124999495281372,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "249:231": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.001177213853225112,
+        -13.126176834106445,
+        -15.001176834106445
+      ],
+      "base_index": 249,
+      "cf_index": 231,
+      "group_key": [
+        "9a444872",
+        "C",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.12499962025322,
+      "margin_change": 31.74999915632361,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "250:241": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.626984596252441,
+        -9.876984596252441,
+        -0.001984533155336976
+      ],
+      "base_index": 250,
+      "cf_index": 241,
+      "group_key": [
+        "9a444872",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.625000063097104,
+      "margin_change": 27.6249999452848,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "252:225": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0001662831346038729,
+        -13.750165939331055,
+        -12.375165939331055
+      ],
+      "base_index": 252,
+      "cf_index": 225,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.74999965619645,
+      "margin_change": 32.62499965660572,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "252:234": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.00021169328829273582,
+        -13.375211715698242,
+        -12.750211715698242
+      ],
+      "base_index": 252,
+      "cf_index": 234,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.37500002240995,
+      "margin_change": 32.25000002281922,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "253:235": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -15.87615966796875,
+        -9.00115966796875,
+        -0.0011595914838835597
+      ],
+      "base_index": 253,
+      "cf_index": 235,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "254:236": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0002526917669456452,
+        -10.000252723693848,
+        -18.50025177001953
+      ],
+      "base_index": 254,
+      "cf_index": 236,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": -10.000000031926902,
+      "margin_change": 8.375000467218342,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "255:237": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0005583396414294839,
+        -14.500557899475098,
+        -14.750557899475098
+      ],
+      "base_index": 255,
+      "cf_index": 237,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 14.499999559833668,
+      "margin_change": 33.99999932889477,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "256:265": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0005451146862469614,
+        -12.375545501708984,
+        -9.875545501708984
+      ],
+      "base_index": 256,
+      "cf_index": 265,
+      "group_key": [
+        "9a444872",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.875000387022737,
+      "margin_change": 25.999999568099156,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "257:230": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -1.1387810707092285,
+        -15.76378059387207,
+        -0.38878101110458374
+      ],
+      "base_index": 257,
+      "cf_index": 230,
+      "group_key": [
+        "9a444872",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 0.7500000596046448,
+      "margin_change": 16.750000445565092,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "258:249": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -19.500185012817383,
+        -0.00018559163436293602,
+        -19.375185012817383
+      ],
+      "base_index": 258,
+      "cf_index": 249,
+      "group_key": [
+        "9a444872",
+        "C",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "259:250": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.014260996133089066,
+        -13.889261245727539,
+        -9.264261245727539
+      ],
+      "base_index": 259,
+      "cf_index": 250,
+      "group_key": [
+        "9a444872",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.25000024959445,
+      "margin_change": 27.250000091735274,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "261:243": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -18.12502670288086,
+        -2.5987286790041253e-05,
+        -12.250025749206543
+      ],
+      "base_index": 261,
+      "cf_index": 243,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.249999761919753,
+      "margin_change": 30.875000000985892,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "261:252": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -18.000022888183594,
+        -2.3483953555114567e-05,
+        -12.37502384185791
+      ],
+      "base_index": 261,
+      "cf_index": 252,
+      "group_key": [
+        "9a444872",
+        "A",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.375000357904355,
+      "margin_change": 31.000000596970494,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "262:244": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0021878371480852365,
+        -14.252187728881836,
+        -15.502187728881836
+      ],
+      "base_index": 262,
+      "cf_index": 244,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "263:245": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.258964478969574,
+        -1.5089645385742188,
+        -8.008964538574219
+      ],
+      "base_index": 263,
+      "cf_index": 245,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": -6.5,
+      "margin_change": 12.874999297549948,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "264:246": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.500503540039062,
+        -0.0005042473785579205,
+        -8.000504493713379
+      ],
+      "base_index": 264,
+      "cf_index": 246,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 8.000000246334821,
+      "margin_change": 25.749999321298674,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "265:229": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -8.375574111938477,
+        -0.0005738280597142875,
+        -19.125574111938477
+      ],
+      "base_index": 265,
+      "cf_index": 229,
+      "group_key": [
+        "9a444872",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 8.375000283878762,
+      "margin_change": 21.499999947933247,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "266:257": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0006073060794733465,
+        -9.87560749053955,
+        -17.500606536865234
+      ],
+      "base_index": 266,
+      "cf_index": 257,
+      "group_key": [
+        "9a444872",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.875000184460077,
+      "margin_change": 20.62500034083496,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "267:240": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0013322297018021345,
+        -21.751331329345703,
+        -8.75133228302002
+      ],
+      "base_index": 267,
+      "cf_index": 240,
+      "group_key": [
+        "9a444872",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 8.750000053318217,
+      "margin_change": 23.499999837309588,
+      "hook_lengths": [
+        95
+      ]
+    },
+    "268:250": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.004082203842699528,
+        -15.254082679748535,
+        -16.50408172607422
+      ],
+      "base_index": 268,
+      "cf_index": 250,
+      "group_key": [
+        "9a444872",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ]
+    }
+  },
+  "layer": 30,
+  "position": "answer_window",
+  "per_seed": {
+    "42": {
+      "n": 90,
+      "flip_count": 75,
+      "flip_rate": 0.8333333333333334,
+      "flip_wilson95": [
+        0.743061136966912,
+        0.8963151126568702
+      ],
+      "different_target_n": 76,
+      "different_target_flip_count": 75,
+      "different_target_flip_rate": 0.9868421052631579,
+      "base_accuracy": 1.0,
+      "cf_accuracy": 1.0,
+      "base_cf_hit_rate": 0.15555555555555556,
+      "patched_cf_hit_rate": 0.9888888888888889,
+      "cf_preferred_rate": 0.8333333333333334,
+      "mean_margin": 8.859722224281803,
+      "mean_margin_change": 22.79236104043343
+    },
+    "123": {
+      "n": 90,
+      "flip_count": 68,
+      "flip_rate": 0.7555555555555555,
+      "flip_wilson95": [
+        0.6575162887069911,
+        0.8326721693379086
+      ],
+      "different_target_n": 71,
+      "different_target_flip_count": 68,
+      "different_target_flip_rate": 0.9577464788732394,
+      "base_accuracy": 1.0,
+      "cf_accuracy": 1.0,
+      "base_cf_hit_rate": 0.2111111111111111,
+      "patched_cf_hit_rate": 0.9666666666666667,
+      "cf_preferred_rate": 0.7555555555555555,
+      "mean_margin": 7.912499990364207,
+      "mean_margin_change": 20.691666654299883
+    },
+    "777": {
+      "n": 90,
+      "flip_count": 70,
+      "flip_rate": 0.7777777777777778,
+      "flip_wilson95": [
+        0.6815268960895451,
+        0.8512866452636068
+      ],
+      "different_target_n": 73,
+      "different_target_flip_count": 70,
+      "different_target_flip_rate": 0.958904109589041,
+      "base_accuracy": 1.0,
+      "cf_accuracy": 1.0,
+      "base_cf_hit_rate": 0.18888888888888888,
+      "patched_cf_hit_rate": 0.9666666666666667,
+      "cf_preferred_rate": 0.7777777777777778,
+      "mean_margin": 8.072222210451743,
+      "mean_margin_change": 21.161111089782125
+    }
+  },
+  "pooled": {
+    "n": 270,
+    "flip_count": 213,
+    "flip_rate": 0.7888888888888889,
+    "flip_wilson95": [
+      0.7363317272547238,
+      0.8333409609927691
+    ],
+    "different_target_n": 220,
+    "different_target_flip_count": 213,
+    "different_target_flip_rate": 0.9681818181818181,
+    "base_accuracy": 1.0,
+    "cf_accuracy": 1.0,
+    "base_cf_hit_rate": 0.18518518518518517,
+    "patched_cf_hit_rate": 0.9740740740740741,
+    "cf_preferred_rate": 0.7888888888888889,
+    "mean_margin": 8.281481475032585,
+    "mean_margin_change": 21.54837959483848
+  },
+  "complete": true
+}

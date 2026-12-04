@@ -1,0 +1,49 @@
+{
+  "field_mode": "reduced",
+  "split_meta": {
+    "task_family": "structured_format_switching",
+    "seed": 42,
+    "support_per_schema": 400,
+    "train_samples": 1000,
+    "test_samples": 90,
+    "field_mode": "reduced",
+    "schema_split_meta": {
+      "person_profile": {
+        "support_size": 400,
+        "train_size": 334,
+        "test_size": 30,
+        "unused_size": 36
+      },
+      "product": {
+        "support_size": 400,
+        "train_size": 333,
+        "test_size": 30,
+        "unused_size": 37
+      },
+      "event": {
+        "support_size": 400,
+        "train_size": 333,
+        "test_size": 30,
+        "unused_size": 37
+      }
+    },
+    "overlap_unique_samples": 0,
+    "base_format": "json",
+    "counterfactual_format": "yaml"
+  },
+  "json": {
+    "n_total": 90,
+    "exact_match": 0.9888888888888889,
+    "parseable_rate": 1.0,
+    "format_match_rate": 1.0,
+    "schema_correct_rate": 0.9888888888888889
+  },
+  "yaml": {
+    "n_total": 90,
+    "exact_match": 0.9777777777777777,
+    "parseable_rate": 1.0,
+    "format_match_rate": 1.0,
+    "schema_correct_rate": 0.9777777777777777
+  },
+  "attempt_dir": "results/structured_format_lifecycle/20260412_full/step0_baseline/attempt_2_reduced"
+}

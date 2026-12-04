@@ -1,0 +1,344 @@
+[
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "pca_rank_1",
+    "flip_to_cf_rate": 0.3888888888888889
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "random_rank_1",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "pca_rank_2",
+    "flip_to_cf_rate": 0.4444444444444444
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "random_rank_2",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "pca_rank_4",
+    "flip_to_cf_rate": 0.5
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "random_rank_4",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "pca_rank_6",
+    "flip_to_cf_rate": 0.5888888888888889
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "random_rank_6",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "pca_rank_8",
+    "flip_to_cf_rate": 0.6555555555555556
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "random_rank_8",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "pca_rank_12",
+    "flip_to_cf_rate": 0.7888888888888889
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "random_rank_12",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "pca_rank_16",
+    "flip_to_cf_rate": 0.7555555555555555
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "random_rank_16",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "pca_rank_32",
+    "flip_to_cf_rate": 0.7555555555555555
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "random_rank_32",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "pca_rank_64",
+    "flip_to_cf_rate": 0.7666666666666667
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "random_rank_64",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 42,
+    "method": "mean_vector",
+    "flip_to_cf_rate": 0.35555555555555557
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "pca_rank_1",
+    "flip_to_cf_rate": 0.4222222222222222
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "random_rank_1",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "pca_rank_2",
+    "flip_to_cf_rate": 0.5444444444444444
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "random_rank_2",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "pca_rank_4",
+    "flip_to_cf_rate": 0.5666666666666667
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "random_rank_4",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "pca_rank_6",
+    "flip_to_cf_rate": 0.6333333333333333
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "random_rank_6",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "pca_rank_8",
+    "flip_to_cf_rate": 0.6555555555555556
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "random_rank_8",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "pca_rank_12",
+    "flip_to_cf_rate": 0.7777777777777778
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "random_rank_12",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "pca_rank_16",
+    "flip_to_cf_rate": 0.7666666666666667
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "random_rank_16",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "pca_rank_32",
+    "flip_to_cf_rate": 0.7222222222222222
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "random_rank_32",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "pca_rank_64",
+    "flip_to_cf_rate": 0.7666666666666667
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "random_rank_64",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 123,
+    "method": "mean_vector",
+    "flip_to_cf_rate": 0.36666666666666664
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "pca_rank_1",
+    "flip_to_cf_rate": 0.4
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "random_rank_1",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "pca_rank_2",
+    "flip_to_cf_rate": 0.5111111111111111
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "random_rank_2",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "pca_rank_4",
+    "flip_to_cf_rate": 0.5666666666666667
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "random_rank_4",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "pca_rank_6",
+    "flip_to_cf_rate": 0.6888888888888889
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "random_rank_6",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "pca_rank_8",
+    "flip_to_cf_rate": 0.7333333333333333
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "random_rank_8",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "pca_rank_12",
+    "flip_to_cf_rate": 0.7888888888888889
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "random_rank_12",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "pca_rank_16",
+    "flip_to_cf_rate": 0.8111111111111111
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "random_rank_16",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "pca_rank_32",
+    "flip_to_cf_rate": 0.8
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "random_rank_32",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "pca_rank_64",
+    "flip_to_cf_rate": 0.8222222222222222
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "random_rank_64",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "evidence_selection",
+    "seed": 777,
+    "method": "mean_vector",
+    "flip_to_cf_rate": 0.4111111111111111
+  }
+]

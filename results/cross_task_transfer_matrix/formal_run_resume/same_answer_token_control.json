@@ -1,0 +1,42 @@
+{
+  "per_seed": {
+    "42": {
+      "n_samples": 20,
+      "base_probe_acc": 0.1,
+      "cf_probe_acc": 0.15,
+      "patched_probe_flip_to_cf_rate": 0.9,
+      "projected_norm_mean": 236.73019409179688,
+      "full_diff_norm_mean": 611.4918823242188
+    },
+    "123": {
+      "n_samples": 21,
+      "base_probe_acc": 0.09523809523809523,
+      "cf_probe_acc": 0.23809523809523808,
+      "patched_probe_flip_to_cf_rate": 0.8095238095238095,
+      "projected_norm_mean": 286.8557434082031,
+      "full_diff_norm_mean": 637.1387939453125
+    },
+    "777": {
+      "n_samples": 20,
+      "base_probe_acc": 0.05,
+      "cf_probe_acc": 0.2,
+      "patched_probe_flip_to_cf_rate": 0.95,
+      "projected_norm_mean": 265.62628173828125,
+      "full_diff_norm_mean": 555.7756958007812
+    }
+  },
+  "aggregate": {
+    "mean_patched_probe_flip_to_cf_rate": 0.8865079365079366,
+    "bootstrap95": {
+      "mean": 0.8865079365079366,
+      "low": 0.8095238095238096,
+      "high": 0.9499999999999998,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "mean_projected_norm": 263.07073974609375,
+    "mean_full_diff_norm": 601.4687906901041,
+    "total_samples": 61
+  }
+}

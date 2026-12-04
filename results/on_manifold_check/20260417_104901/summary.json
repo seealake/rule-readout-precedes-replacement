@@ -1,0 +1,37 @@
+{
+  "4b_L23": {
+    "WR": {
+      "mahalanobis_to_cf_mean": 7.0,
+      "knn_accuracy": 0.5,
+      "cosine_to_nearest_cf": 1.0
+    },
+    "Rank-2": {
+      "mahalanobis_to_cf_mean": 7.02,
+      "knn_accuracy": 0.6,
+      "cosine_to_nearest_cf": 0.9998
+    },
+    "h3-only": {
+      "mahalanobis_to_cf_mean": 7.06,
+      "knn_accuracy": 0.504,
+      "cosine_to_nearest_cf": 0.9999
+    },
+    "base_to_cf_reference": {
+      "mahalanobis_to_cf_mean": 7.0
+    }
+  },
+  "12b_L29": {
+    "WR": {
+      "mahalanobis_to_cf_mean": 6.9940788095791575,
+      "knn_accuracy": 0.5,
+      "cosine_to_nearest_cf": 1.0
+    },
+    "Rank-2": {
+      "mahalanobis_to_cf_mean": 6.500735118824766,
+      "knn_accuracy": 0.562962962962963,
+      "cosine_to_nearest_cf": 0.9993422031402588
+    },
+    "base_to_cf_reference": {
+      "mahalanobis_to_cf_mean": 6.5207522289483135
+    }
+  }
+}

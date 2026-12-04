@@ -1,0 +1,13 @@
+task,seed,rank,flip_to_cf_rate
+sentiment_switch,42,1,0.9
+sentiment_switch,42,2,0.8888888888888888
+sentiment_switch,42,4,0.8888888888888888
+sentiment_switch,42,8,0.9
+sentiment_switch,123,1,0.9
+sentiment_switch,123,2,0.8888888888888888
+sentiment_switch,123,4,0.9111111111111111
+sentiment_switch,123,8,0.9333333333333333
+sentiment_switch,777,1,0.9111111111111111
+sentiment_switch,777,2,0.9222222222222223
+sentiment_switch,777,4,0.9222222222222223
+sentiment_switch,777,8,0.9

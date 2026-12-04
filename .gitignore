@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated caches, figures, and large weights
+cache/
+outputs/
+runs/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.npy
+*.npz
+!results/**/*.npy
+!results/**/*.npz
+*.lock
+*.log
+.env
+.env.local

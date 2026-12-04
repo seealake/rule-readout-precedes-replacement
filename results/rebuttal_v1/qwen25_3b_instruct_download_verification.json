@@ -1,0 +1,62 @@
+{
+  "name": "qwen25_3b_instruct",
+  "repo": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "verified_at": "2026-10-25T05:24:33.278582+00:00",
+  "files": [
+    {
+      "path": "config.json",
+      "size": 661,
+      "algorithm": "git-sha1",
+      "digest": "51b83fbd4e2d363b60235b9c8d494046a83c1cbf"
+    },
+    {
+      "path": "generation_config.json",
+      "size": 242,
+      "algorithm": "git-sha1",
+      "digest": "bf077f03dc569cfb8a90b3ec1ad20365a620bad6"
+    },
+    {
+      "path": "merges.txt",
+      "size": 1671839,
+      "algorithm": "git-sha1",
+      "digest": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+    },
+    {
+      "path": "model-00001-of-00002.safetensors",
+      "size": 3968658944,
+      "algorithm": "sha256",
+      "digest": "67347b23fb4165b652eb6611f5e1f2a06dfcddba8e909df1b2b0b1857bee06c2"
+    },
+    {
+      "path": "model-00002-of-00002.safetensors",
+      "size": 2203268048,
+      "algorithm": "sha256",
+      "digest": "a40d941d0e7e0b966ad8b62bb6d6b7c88cce1299197b599d9d0a4ce59aabfc1d"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "size": 35581,
+      "algorithm": "git-sha1",
+      "digest": "38047c6284a25427043f0ab040f623a2a20dd093"
+    },
+    {
+      "path": "tokenizer.json",
+      "size": 7031645,
+      "algorithm": "git-sha1",
+      "digest": "443909a61d429dff23010e5bddd28ff530edda00"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "size": 7305,
+      "algorithm": "git-sha1",
+      "digest": "07bfe0640cb5a0037f9322287fbfc682806cf672"
+    },
+    {
+      "path": "vocab.json",
+      "size": 2776833,
+      "algorithm": "git-sha1",
+      "digest": "4783fe10ac3adce15ac8f358ef5462739852c569"
+    }
+  ]
+}

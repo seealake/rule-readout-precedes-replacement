@@ -1,0 +1,163 @@
+{
+  "best_layer": 26,
+  "pca_explained_variance": [
+    0.5406238436698914,
+    0.6427668333053589
+  ],
+  "function_vector_norm": 1336.936279296875,
+  "fv_direction_overlap_to_rank2": {
+    "projection_ratio": 0.18631561019518816,
+    "cosine_to_subspace": 0.43164291977882385,
+    "principal_angle_deg": 64.42813077869009
+  },
+  "fv_plane_projection": {
+    "coords": [
+      -486.5498962402344,
+      -310.30426025390625
+    ],
+    "plane_projection_ratio": 0.1863152028243607,
+    "plane_angle_deg": 32.52828557486859
+  },
+  "pc1_rank1": {
+    "flip_to_cf_rate": 0.0,
+    "cf_preferred_rate": 0.011111111111111112,
+    "mean_delta_logp": -19.25833333850735,
+    "std_delta_logp": 4.727240772474108,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 26,
+    "hook_point": "resid_post"
+  },
+  "pc2_rank1": {
+    "flip_to_cf_rate": 0.0,
+    "cf_preferred_rate": 0.011111111111111112,
+    "mean_delta_logp": -19.7597221911782,
+    "std_delta_logp": 3.8464552811378088,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 26,
+    "hook_point": "resid_post"
+  },
+  "pca_rank2": {
+    "flip_to_cf_rate": 0.0,
+    "cf_preferred_rate": 0.011111111111111112,
+    "mean_delta_logp": -18.604166646581444,
+    "std_delta_logp": 4.991955327689682,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 26,
+    "hook_point": "resid_post"
+  },
+  "fv_direction_rank1": {
+    "flip_to_cf_rate": 0.1111111111111111,
+    "cf_preferred_rate": 0.12222222222222222,
+    "mean_delta_logp": -13.658333325951308,
+    "std_delta_logp": 14.5835481648181,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 26,
+    "hook_point": "resid_post"
+  },
+  "fv_plane_rank1": {
+    "flip_to_cf_rate": 0.0,
+    "cf_preferred_rate": 0.011111111111111112,
+    "mean_delta_logp": -18.655902783079146,
+    "std_delta_logp": 5.337096838097091,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 26,
+    "hook_point": "resid_post"
+  },
+  "fv_constant_vector": {
+    "flip_to_cf_rate": 0.9888888888888889,
+    "cf_preferred_rate": 1.0,
+    "mean_delta_logp": 28.426388874577565,
+    "std_delta_logp": 0.8671562648811548,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 26,
+    "hook_point": "resid_post"
+  },
+  "best_scan_angle_deg": 0.0,
+  "best_scan_flip_to_cf_rate": 0.0,
+  "angle_scan": [
+    {
+      "angle_deg": 0.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.25833333850735
+    },
+    {
+      "angle_deg": 15.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -18.989583351877016
+    },
+    {
+      "angle_deg": 30.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -18.69097220641223
+    },
+    {
+      "angle_deg": 45.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -18.846636255615653
+    },
+    {
+      "angle_deg": 60.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.39638670423217
+    },
+    {
+      "angle_deg": 75.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.327430548108293
+    },
+    {
+      "angle_deg": 90.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.7597221911782
+    },
+    {
+      "angle_deg": 105.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.294444431101766
+    },
+    {
+      "angle_deg": 120.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.295486066588207
+    },
+    {
+      "angle_deg": 135.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.276215228438655
+    },
+    {
+      "angle_deg": 150.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.275694420429506
+    },
+    {
+      "angle_deg": 165.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.43472222465895
+    },
+    {
+      "angle_deg": 180.0,
+      "flip_to_cf_rate": 0.0,
+      "cf_preferred_rate": 0.011111111111111112,
+      "mean_delta_logp": -19.25833333850735
+    }
+  ]
+}

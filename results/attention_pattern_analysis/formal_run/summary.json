@@ -1,0 +1,297 @@
+{
+  "config": {
+    "model_config": "gemma3_4b_it",
+    "direction3_subdir": "results/direction3_linear_ceiling/20260412_093331/c3_1_rank_sweep",
+    "seeds": [
+      42,
+      123,
+      777
+    ],
+    "layer_idx": 23,
+    "head_idx": 3,
+    "git_commit": "b1f100fb52c77461a2873610d6749146e83cc7be",
+    "timestamp": "2026-04-15 09:50:15",
+    "attn_implementation": "eager"
+  },
+  "per_seed": {
+    "42": {
+      "split_meta": {
+        "mode": "disjoint_random_support_with_train_repeats",
+        "estimated_support_size": 1080,
+        "test_samples": 90,
+        "train_total_samples": 990,
+        "train_unique_samples": 990,
+        "overlap_unique_samples": 0,
+        "split_seed": 42,
+        "task_version": "v2.2",
+        "ood_variant": "base",
+        "prompt_variant": "output",
+        "template_variant": "t1_current",
+        "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+        "train_unique_pool_samples": 990,
+        "train_repeated_samples": 10,
+        "requested_train_pool_samples": 1000,
+        "predictor_train_samples": 800,
+        "val_samples": 100,
+        "unused_pool_samples": 100,
+        "requested_test_samples": 90,
+        "actual_train_pool_samples": 1000,
+        "actual_test_samples": 90
+      },
+      "baseline_accuracy": 1.0,
+      "base_category_means": {
+        "rule_definition_span": 0.8464874194728004,
+        "switch_span": 0.000488997995853424,
+        "pre_switch_example_answer": 0.015201992458767362,
+        "other_prompt_tokens": 0.13778911721375253
+      },
+      "cf_category_means": {
+        "rule_definition_span": 0.8503029929267035,
+        "switch_span": 0.0004868711448378033,
+        "pre_switch_example_answer": 0.014791700575086806,
+        "other_prompt_tokens": 0.13447649863859018
+      },
+      "diff_category_means": {
+        "rule_definition_span": 0.003815573453903198,
+        "switch_span": -2.1268510156207614e-06,
+        "pre_switch_example_answer": -0.00041029188368055556,
+        "other_prompt_tokens": -0.0033126185751623577
+      },
+      "masking": {
+        "rule_definition_span": {
+          "masked_accuracy": 1.0,
+          "accuracy_drop": 0.0
+        },
+        "switch_span": {
+          "masked_accuracy": 1.0,
+          "accuracy_drop": 0.0
+        },
+        "pre_switch_example_answer": {
+          "masked_accuracy": 1.0,
+          "accuracy_drop": 0.0
+        }
+      }
+    },
+    "123": {
+      "split_meta": {
+        "mode": "disjoint_random_support_with_train_repeats",
+        "estimated_support_size": 1080,
+        "test_samples": 90,
+        "train_total_samples": 990,
+        "train_unique_samples": 990,
+        "overlap_unique_samples": 0,
+        "split_seed": 123,
+        "task_version": "v2.2",
+        "ood_variant": "base",
+        "prompt_variant": "output",
+        "template_variant": "t1_current",
+        "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+        "train_unique_pool_samples": 990,
+        "train_repeated_samples": 10,
+        "requested_train_pool_samples": 1000,
+        "predictor_train_samples": 800,
+        "val_samples": 100,
+        "unused_pool_samples": 100,
+        "requested_test_samples": 90,
+        "actual_train_pool_samples": 1000,
+        "actual_test_samples": 90
+      },
+      "baseline_accuracy": 1.0,
+      "base_category_means": {
+        "rule_definition_span": 0.825366657310062,
+        "switch_span": 0.0005934920989804798,
+        "pre_switch_example_answer": 0.023247273763020833,
+        "other_prompt_tokens": 0.1508592349373632
+      },
+      "cf_category_means": {
+        "rule_definition_span": 0.8248720831341214,
+        "switch_span": 0.0006222711669074165,
+        "pre_switch_example_answer": 0.02261632283528646,
+        "other_prompt_tokens": 0.15193804651498793
+      },
+      "diff_category_means": {
+        "rule_definition_span": -0.0004945741759406196,
+        "switch_span": 2.877906792693668e-05,
+        "pre_switch_example_answer": -0.000630950927734375,
+        "other_prompt_tokens": 0.0010788115776247447
+      },
+      "masking": {
+        "rule_definition_span": {
+          "masked_accuracy": 1.0,
+          "accuracy_drop": 0.0
+        },
+        "switch_span": {
+          "masked_accuracy": 1.0,
+          "accuracy_drop": 0.0
+        },
+        "pre_switch_example_answer": {
+          "masked_accuracy": 1.0,
+          "accuracy_drop": 0.0
+        }
+      }
+    },
+    "777": {
+      "split_meta": {
+        "mode": "disjoint_random_support_with_train_repeats",
+        "estimated_support_size": 1080,
+        "test_samples": 90,
+        "train_total_samples": 990,
+        "train_unique_samples": 990,
+        "overlap_unique_samples": 0,
+        "split_seed": 777,
+        "task_version": "v2.2",
+        "ood_variant": "base",
+        "prompt_variant": "output",
+        "template_variant": "t1_current",
+        "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+        "train_unique_pool_samples": 990,
+        "train_repeated_samples": 10,
+        "requested_train_pool_samples": 1000,
+        "predictor_train_samples": 800,
+        "val_samples": 100,
+        "unused_pool_samples": 100,
+        "requested_test_samples": 90,
+        "actual_train_pool_samples": 1000,
+        "actual_test_samples": 90
+      },
+      "baseline_accuracy": 1.0,
+      "base_category_means": {
+        "rule_definition_span": 0.8524664766258664,
+        "switch_span": 0.0004705988284614351,
+        "pre_switch_example_answer": 0.01667573716905382,
+        "other_prompt_tokens": 0.13055141121149064
+      },
+      "cf_category_means": {
+        "rule_definition_span": 0.8485122601191203,
+        "switch_span": 0.0004863632635937797,
+        "pre_switch_example_answer": 0.01752539740668403,
+        "other_prompt_tokens": 0.13350993937088385
+      },
+      "diff_category_means": {
+        "rule_definition_span": -0.00395421650674608,
+        "switch_span": 1.5764435132344565e-05,
+        "pre_switch_example_answer": 0.0008496602376302083,
+        "other_prompt_tokens": 0.0029585281593932046
+      },
+      "masking": {
+        "rule_definition_span": {
+          "masked_accuracy": 1.0,
+          "accuracy_drop": 0.0
+        },
+        "switch_span": {
+          "masked_accuracy": 1.0,
+          "accuracy_drop": 0.0
+        },
+        "pre_switch_example_answer": {
+          "masked_accuracy": 1.0,
+          "accuracy_drop": 0.0
+        }
+      }
+    }
+  },
+  "aggregate": {
+    "baseline_accuracy": {
+      "mean": 1.0,
+      "low": 1.0,
+      "high": 1.0
+    },
+    "layer_a_base": {
+      "rule_definition_span": {
+        "category": "rule_definition_span",
+        "seed_mean": 0.8414401844695764,
+        "seed_low": 0.8253666573100619,
+        "seed_high": 0.8524664766258664
+      },
+      "switch_span": {
+        "category": "switch_span",
+        "seed_mean": 0.000517696307765113,
+        "seed_low": 0.0004705988284614351,
+        "seed_high": 0.0005934920989804798
+      },
+      "pre_switch_example_answer": {
+        "category": "pre_switch_example_answer",
+        "seed_mean": 0.018375001130280674,
+        "seed_low": 0.015201992458767362,
+        "seed_high": 0.023247273763020836
+      },
+      "other_prompt_tokens": {
+        "category": "other_prompt_tokens",
+        "seed_mean": 0.13973325445420212,
+        "seed_low": 0.13055141121149064,
+        "seed_high": 0.1508592349373632
+      }
+    },
+    "layer_a_cf": {
+      "rule_definition_span": {
+        "category": "rule_definition_span",
+        "seed_mean": 0.8412291120599819,
+        "seed_low": 0.8248720831341214,
+        "seed_high": 0.8503029929267035
+      },
+      "switch_span": {
+        "category": "switch_span",
+        "seed_mean": 0.0005318351917796665,
+        "seed_low": 0.0004863632635937797,
+        "seed_high": 0.0006222711669074165
+      },
+      "pre_switch_example_answer": {
+        "category": "pre_switch_example_answer",
+        "seed_mean": 0.018311140272352432,
+        "seed_low": 0.014791700575086808,
+        "seed_high": 0.02261632283528646
+      },
+      "other_prompt_tokens": {
+        "category": "other_prompt_tokens",
+        "seed_mean": 0.13997482817482065,
+        "seed_low": 0.13350993937088385,
+        "seed_high": 0.15193804651498793
+      }
+    },
+    "layer_b_difference": {
+      "rule_definition_span": {
+        "category": "rule_definition_span",
+        "seed_mean": -0.00021107240959450046,
+        "seed_low": -0.00395421650674608,
+        "seed_high": 0.0038155734539031976
+      },
+      "switch_span": {
+        "category": "switch_span",
+        "seed_mean": 1.4138884014553494e-05,
+        "seed_low": -2.1268510156207614e-06,
+        "seed_high": 2.877906792693668e-05
+      },
+      "pre_switch_example_answer": {
+        "category": "pre_switch_example_answer",
+        "seed_mean": -6.386085792824078e-05,
+        "seed_low": -0.000630950927734375,
+        "seed_high": 0.0008496602376302083
+      },
+      "other_prompt_tokens": {
+        "category": "other_prompt_tokens",
+        "seed_mean": 0.00024157372061853056,
+        "seed_low": -0.0033126185751623572,
+        "seed_high": 0.002958528159393204
+      }
+    },
+    "layer_c_masking": {
+      "rule_definition_span": {
+        "category": "rule_definition_span",
+        "seed_mean": 1.0,
+        "seed_low": 1.0,
+        "seed_high": 1.0
+      },
+      "switch_span": {
+        "category": "switch_span",
+        "seed_mean": 1.0,
+        "seed_low": 1.0,
+        "seed_high": 1.0
+      },
+      "pre_switch_example_answer": {
+        "category": "pre_switch_example_answer",
+        "seed_mean": 1.0,
+        "seed_low": 1.0,
+        "seed_high": 1.0
+      }
+    }
+  }
+}

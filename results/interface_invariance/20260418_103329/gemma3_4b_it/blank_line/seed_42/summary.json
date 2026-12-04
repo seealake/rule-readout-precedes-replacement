@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "variant": "blank_line",
+  "model": "gemma3_4b_it",
+  "baseline": {
+    "base_exact_match": 1.0,
+    "cf_exact_match": 1.0
+  },
+  "detected_boundary": 26,
+  "best_layer": 33,
+  "wr_at_known_boundary": 0.34444444444444444,
+  "layer_flips": {
+    "0": 0.0,
+    "8": 0.0,
+    "16": 0.0,
+    "20": 0.011111111111111112,
+    "22": 0.0,
+    "23": 0.34444444444444444,
+    "24": 0.36666666666666664,
+    "26": 0.4111111111111111,
+    "29": 0.4777777777777778,
+    "33": 0.5111111111111111
+  },
+  "rank_layer": 26,
+  "rank_k": 2,
+  "rank_flip": 0.0,
+  "probe_layer": 21,
+  "probe_acc": 0.4888888888888889
+}

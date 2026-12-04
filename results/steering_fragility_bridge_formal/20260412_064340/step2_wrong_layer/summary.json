@@ -1,0 +1,77 @@
+{
+  "best_layer": 26,
+  "target_layers": [
+    21,
+    23,
+    25,
+    26,
+    27,
+    29,
+    31
+  ],
+  "rows": [
+    {
+      "layer": 21,
+      "offset": -5,
+      "best_vector_flip_to_cf_rate": 0.9888888888888889,
+      "best_vector_cf_preferred_rate": 1.0,
+      "best_vector_mean_delta_logp": 26.029668606652155,
+      "native_steering_flip_to_cf_rate": 0.0,
+      "whole_residual_flip_to_cf_rate": 0.9888888888888889
+    },
+    {
+      "layer": 23,
+      "offset": -3,
+      "best_vector_flip_to_cf_rate": 0.8222222222222222,
+      "best_vector_cf_preferred_rate": 1.0,
+      "best_vector_mean_delta_logp": 26.134635512034098,
+      "native_steering_flip_to_cf_rate": 0.0,
+      "whole_residual_flip_to_cf_rate": 0.9888888888888889
+    },
+    {
+      "layer": 25,
+      "offset": -1,
+      "best_vector_flip_to_cf_rate": 0.12222222222222222,
+      "best_vector_cf_preferred_rate": 1.0,
+      "best_vector_mean_delta_logp": 27.83871525902715,
+      "native_steering_flip_to_cf_rate": 0.07777777777777778,
+      "whole_residual_flip_to_cf_rate": 0.9888888888888889
+    },
+    {
+      "layer": 26,
+      "offset": 0,
+      "best_vector_flip_to_cf_rate": 0.9888888888888889,
+      "best_vector_cf_preferred_rate": 1.0,
+      "best_vector_mean_delta_logp": 28.426388874577565,
+      "native_steering_flip_to_cf_rate": 0.9888888888888889,
+      "whole_residual_flip_to_cf_rate": 0.9888888888888889
+    },
+    {
+      "layer": 27,
+      "offset": 1,
+      "best_vector_flip_to_cf_rate": 0.9888888888888889,
+      "best_vector_cf_preferred_rate": 1.0,
+      "best_vector_mean_delta_logp": 31.261805696522682,
+      "native_steering_flip_to_cf_rate": 0.9888888888888889,
+      "whole_residual_flip_to_cf_rate": 0.9888888888888889
+    },
+    {
+      "layer": 29,
+      "offset": 3,
+      "best_vector_flip_to_cf_rate": 0.9888888888888889,
+      "best_vector_cf_preferred_rate": 1.0,
+      "best_vector_mean_delta_logp": 41.85833323541992,
+      "native_steering_flip_to_cf_rate": 0.9888888888888889,
+      "whole_residual_flip_to_cf_rate": 0.9888888888888889
+    },
+    {
+      "layer": 31,
+      "offset": 5,
+      "best_vector_flip_to_cf_rate": 0.9888888888888889,
+      "best_vector_cf_preferred_rate": 1.0,
+      "best_vector_mean_delta_logp": 41.47083217211895,
+      "native_steering_flip_to_cf_rate": 0.9888888888888889,
+      "whole_residual_flip_to_cf_rate": 0.9888888888888889
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+model_name: gemma3_12b_it
+hf_model_id: "google/gemma-3-12b-it"
+
+loading:
+  dtype: bfloat16
+  device_map: auto
+  load_in_8bit: true
+
+generation:
+  temperature: 0.0
+  max_new_tokens: 8
+  do_sample: false
+
+core_replication:
+  phase_a_layers: [0, 4, 8, 12, 16, 18, 20, 22, 24, 28, 32, 36]
+  phase_a_relative_depths: [0.0, 0.10, 0.20, 0.35, 0.45, 0.50, 0.55, 0.60, 0.65, 0.75, 0.85, 0.95]
+  probe_layers: [9, 17, 20, 22, 24, 28, 32]
+  probe_relative_depths: [0.20, 0.35, 0.45, 0.55, 0.65, 0.75, 0.85]
+  qwen_like_probe_layers: [8, 16, 20, 24, 28, 32]

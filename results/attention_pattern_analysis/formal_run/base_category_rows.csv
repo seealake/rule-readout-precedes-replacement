@@ -1,0 +1,13 @@
+seed,category,attention_mass
+42,other_prompt_tokens,0.13778911721375253
+42,pre_switch_example_answer,0.015201992458767362
+42,rule_definition_span,0.8464874194728004
+42,switch_span,0.000488997995853424
+123,other_prompt_tokens,0.1508592349373632
+123,pre_switch_example_answer,0.023247273763020833
+123,rule_definition_span,0.825366657310062
+123,switch_span,0.0005934920989804798
+777,other_prompt_tokens,0.13055141121149064
+777,pre_switch_example_answer,0.01667573716905382
+777,rule_definition_span,0.8524664766258664
+777,switch_span,0.0004705988284614351

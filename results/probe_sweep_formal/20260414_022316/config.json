@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-04-14 02:23:16",
+  "git_commit": "4a8569a74e607478786c483d28816c2cdcc92067",
+  "model_config": "gemma3_4b_it",
+  "task_version": "v2.2",
+  "prompt_variant": "output",
+  "template_variant": "t1_current",
+  "probe_layers": [
+    0,
+    5,
+    9,
+    14,
+    17,
+    20,
+    22,
+    23,
+    26,
+    29,
+    33
+  ],
+  "seeds": [
+    42,
+    123,
+    777
+  ],
+  "train_samples": 1000,
+  "test_samples": 90,
+  "position": "answer_onset",
+  "probe_spec": "L1-LogReg, C=0.1, saga, max_iter=3000"
+}

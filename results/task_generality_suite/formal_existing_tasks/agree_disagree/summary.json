@@ -1,0 +1,14 @@
+{
+  "task": "agree_disagree",
+  "task_type": "instruction_steering",
+  "provenance": "existing_formal_bundle",
+  "aggregate": {
+    "boundary_layer_mode": 17,
+    "whole_residual_flip_mean": 0.9888888888888889,
+    "rank2_flip_mean": 0.0,
+    "mean_vector_flip_mean": 0.9888888888888889,
+    "probe_at_boundary_minus_2_mean": 1.0,
+    "dissociation_rate": 1.0,
+    "late_family_type": "mean-vector"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "rows": [
+    {
+      "task_version": "v2.2",
+      "task_label": "3x3",
+      "arity": 3,
+      "log2_factorial": 2.584962500721157,
+      "fit_rank_mean": 2.0,
+      "fit_rank_low": 2.0,
+      "fit_rank_high": 2.0,
+      "sub_ceiling_any": true
+    },
+    {
+      "task_version": "v2.2_4x4",
+      "task_label": "4x4",
+      "arity": 4,
+      "log2_factorial": 4.584962500721155,
+      "fit_rank_mean": 3.0,
+      "fit_rank_low": 3.0,
+      "fit_rank_high": 3.0,
+      "sub_ceiling_any": false
+    },
+    {
+      "task_version": "v2.2_5x5",
+      "task_label": "5x5",
+      "arity": 5,
+      "log2_factorial": 6.90689059560852,
+      "fit_rank_mean": 4.0,
+      "fit_rank_low": 4.0,
+      "fit_rank_high": 4.0,
+      "sub_ceiling_any": false
+    },
+    {
+      "task_version": "v2.2_6x6",
+      "task_label": "6x6",
+      "arity": 6,
+      "log2_factorial": 9.491853096329677,
+      "fit_rank_mean": 6.0,
+      "fit_rank_low": 6.0,
+      "fit_rank_high": 6.0,
+      "sub_ceiling_any": false
+    },
+    {
+      "task_version": "v2.2_7x7",
+      "task_label": "7x7",
+      "arity": 7,
+      "log2_factorial": 12.29920801838728,
+      "fit_rank_mean": 8.0,
+      "fit_rank_low": 6.0,
+      "fit_rank_high": 12.0,
+      "sub_ceiling_any": true
+    },
+    {
+      "task_version": "v2.2_8x8",
+      "task_label": "8x8",
+      "arity": 8,
+      "log2_factorial": 15.299208018387278,
+      "fit_rank_mean": 12.0,
+      "fit_rank_low": 8.0,
+      "fit_rank_high": 16.0,
+      "sub_ceiling_any": true
+    }
+  ],
+  "fit_vs_arity": {
+    "slope": 1.914285714285713,
+    "intercept": -4.695238095238086,
+    "r2": 0.9316499481149385,
+    "x": [
+      3.0,
+      4.0,
+      5.0,
+      6.0,
+      7.0,
+      8.0
+    ],
+    "y": [
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      8.0,
+      12.0
+    ],
+    "prediction": [
+      1.0476190476190537,
+      2.9619047619047665,
+      4.87619047619048,
+      6.790476190476193,
+      8.704761904761906,
+      10.619047619047619
+    ]
+  },
+  "fit_vs_log2_factorial": {
+    "slope": 0.7599685659775272,
+    "intercept": -0.6475626679377607,
+    "r2": 0.9606848344806144,
+    "x": [
+      2.584962500721157,
+      4.584962500721155,
+      6.90689059560852,
+      9.491853096329677,
+      12.29920801838728,
+      15.299208018387278
+    ],
+    "y": [
+      2.0,
+      3.0,
+      4.0,
+      6.0,
+      8.0,
+      12.0
+    ],
+    "prediction": [
+      1.3169275768409796,
+      2.8368647087960324,
+      4.601457073370514,
+      6.565947318149255,
+      8.699448812455323,
+      10.979354510387903
+    ]
+  }
+}

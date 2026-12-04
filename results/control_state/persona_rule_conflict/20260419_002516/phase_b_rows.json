@@ -1,0 +1,233 @@
+[
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 0,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 5,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 9,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 14,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 17,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 20,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 22,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 23,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 24,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 26,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "layer": 29,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 0,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 5,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 9,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 14,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 17,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 20,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 22,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 23,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 24,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 26,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "layer": 29,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 0,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 5,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 9,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 14,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 17,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 20,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 22,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 23,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 24,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 26,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "layer": 29,
+    "test_acc": 1.0,
+    "train_acc": 1.0
+  }
+]

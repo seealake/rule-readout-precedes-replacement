@@ -1,0 +1,23 @@
+{
+  "mode": "disjoint_random_support_with_train_repeats",
+  "estimated_support_size": 1080,
+  "test_samples": 90,
+  "train_total_samples": 990,
+  "train_unique_samples": 990,
+  "overlap_unique_samples": 0,
+  "split_seed": 42,
+  "task_version": "v2.2",
+  "ood_variant": "base",
+  "prompt_variant": "output",
+  "template_variant": "t1_current",
+  "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+  "train_unique_pool_samples": 990,
+  "train_repeated_samples": 10,
+  "requested_train_pool_samples": 1000,
+  "predictor_train_samples": 800,
+  "val_samples": 100,
+  "unused_pool_samples": 100,
+  "requested_test_samples": 90,
+  "actual_train_pool_samples": 1000,
+  "actual_test_samples": 90
+}

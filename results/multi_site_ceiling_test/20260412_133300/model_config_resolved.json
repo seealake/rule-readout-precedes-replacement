@@ -1,0 +1,68 @@
+{
+  "hf_model_id": "google/gemma-3-4b-it",
+  "num_layers": 34,
+  "d_model": 2560,
+  "num_heads": 8,
+  "num_kv_heads": 4,
+  "intermediate_size": 10240,
+  "loading": {
+    "dtype": "bfloat16",
+    "device_map": "auto",
+    "load_in_8bit": false
+  },
+  "generation": {
+    "temperature": 0.0,
+    "max_new_tokens": 8,
+    "do_sample": false
+  },
+  "core_replication": {
+    "phase_a_layers": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      18,
+      20,
+      22,
+      24,
+      28,
+      32,
+      33
+    ],
+    "phase_a_relative_depths": [
+      0.0,
+      0.1,
+      0.2,
+      0.35,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.75,
+      0.9,
+      0.97
+    ],
+    "probe_layers": [
+      9,
+      17,
+      20,
+      22,
+      24,
+      26,
+      29
+    ],
+    "probe_relative_depths": [
+      0.25,
+      0.5,
+      0.6,
+      0.66,
+      0.72,
+      0.78,
+      0.88
+    ]
+  },
+  "config_path": "configs/model/gemma3_4b_it.yaml",
+  "model_name": "gemma3_4b_it"
+}

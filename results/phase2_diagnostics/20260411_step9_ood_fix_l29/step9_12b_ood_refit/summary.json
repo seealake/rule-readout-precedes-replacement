@@ -1,0 +1,150 @@
+{
+  "target_layer": 29,
+  "target_rank": 7,
+  "variants": {
+    "paraphrase": {
+      "target_layer": 29,
+      "target_rank": 7,
+      "id_direct": {
+        "flip_to_cf_rate": 0.4222222222222222,
+        "cf_preferred_rate": 0.4222222222222222,
+        "mean_delta_logp": 0.7430555192997266,
+        "std_delta_logp": 7.904494210623849,
+        "n_valid": 90,
+        "n_total": 90,
+        "layer": 29,
+        "hook_point": "resid_post"
+      },
+      "ood_refit": {
+        "flip_to_cf_rate": 0.43333333333333335,
+        "cf_preferred_rate": 0.4222222222222222,
+        "mean_delta_logp": 0.7347221657943869,
+        "std_delta_logp": 7.8019279320107335,
+        "n_valid": 90,
+        "n_total": 90,
+        "layer": 29,
+        "hook_point": "resid_post"
+      },
+      "subspace_overlap": {
+        "rank": 7,
+        "principal_angles_deg": [
+          34.77894592285156,
+          27.76460075378418,
+          23.282670974731445,
+          18.07907485961914,
+          13.695663452148438,
+          6.404080867767334,
+          4.882006645202637
+        ],
+        "canonical_cosines": [
+          0.821358859539032,
+          0.8848689794540405,
+          0.9185659885406494,
+          0.9506291151046753,
+          0.9715670347213745,
+          0.9937599897384644,
+          0.9963720440864563
+        ],
+        "mean_cosine_sq": 0.8756201863288879
+      },
+      "refit_gain": 0.011111111111111127,
+      "basis_mismatch_like": false
+    },
+    "symbol": {
+      "target_layer": 29,
+      "target_rank": 7,
+      "id_direct": {
+        "flip_to_cf_rate": 0.0,
+        "cf_preferred_rate": 0.0,
+        "mean_delta_logp": -10.854166640262862,
+        "std_delta_logp": 5.961370110650767,
+        "n_valid": 90,
+        "n_total": 90,
+        "layer": 29,
+        "hook_point": "resid_post"
+      },
+      "ood_refit": {
+        "flip_to_cf_rate": 0.5,
+        "cf_preferred_rate": 0.5111111111111111,
+        "mean_delta_logp": 1.7402777495009307,
+        "std_delta_logp": 7.966274940670607,
+        "n_valid": 90,
+        "n_total": 90,
+        "layer": 29,
+        "hook_point": "resid_post"
+      },
+      "subspace_overlap": {
+        "rank": 7,
+        "principal_angles_deg": [
+          84.21578216552734,
+          76.76248931884766,
+          51.58896255493164,
+          36.17911911010742,
+          35.59260177612305,
+          25.170543670654297,
+          18.048437118530273
+        ],
+        "canonical_cosines": [
+          0.10078226029872894,
+          0.22898823022842407,
+          0.6212987303733826,
+          0.8071755170822144,
+          0.8131759166717529,
+          0.9050458073616028,
+          0.9507949352264404
+        ],
+        "mean_cosine_sq": 0.4977872967720032
+      },
+      "refit_gain": 0.5,
+      "basis_mismatch_like": true
+    },
+    "prompt_format": {
+      "target_layer": 29,
+      "target_rank": 7,
+      "id_direct": {
+        "flip_to_cf_rate": 0.0,
+        "cf_preferred_rate": 0.0,
+        "mean_delta_logp": -13.318055606214573,
+        "std_delta_logp": 7.100913528235991,
+        "n_valid": 90,
+        "n_total": 90,
+        "layer": 29,
+        "hook_point": "resid_post"
+      },
+      "ood_refit": {
+        "flip_to_cf_rate": 0.0,
+        "cf_preferred_rate": 0.0,
+        "mean_delta_logp": -13.35416666411123,
+        "std_delta_logp": 7.1171313784393035,
+        "n_valid": 90,
+        "n_total": 90,
+        "layer": 29,
+        "hook_point": "resid_post"
+      },
+      "subspace_overlap": {
+        "rank": 7,
+        "principal_angles_deg": [
+          87.15104675292969,
+          79.17610931396484,
+          77.30717468261719,
+          61.595584869384766,
+          28.54970359802246,
+          24.949037551879883,
+          21.82198715209961
+        ],
+        "canonical_cosines": [
+          0.049703095108270645,
+          0.18779094517230988,
+          0.21972402930259705,
+          0.4756920635700226,
+          0.878402829170227,
+          0.9066833257675171,
+          0.9283432364463806
+        ],
+        "mean_cosine_sq": 0.3953978419303894
+      },
+      "refit_gain": 0.0,
+      "basis_mismatch_like": false
+    }
+  }
+}

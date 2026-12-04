@@ -1,0 +1,10 @@
+seed,category,masked_accuracy,accuracy_drop
+42,pre_switch_example_answer,1.0,0.0
+42,rule_definition_span,1.0,0.0
+42,switch_span,1.0,0.0
+123,pre_switch_example_answer,1.0,0.0
+123,rule_definition_span,1.0,0.0
+123,switch_span,1.0,0.0
+777,pre_switch_example_answer,1.0,0.0
+777,rule_definition_span,1.0,0.0
+777,switch_span,1.0,0.0

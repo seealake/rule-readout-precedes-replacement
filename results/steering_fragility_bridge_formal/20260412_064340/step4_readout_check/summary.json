@@ -1,0 +1,28 @@
+{
+  "triggered": true,
+  "candidate_layer": 5,
+  "candidate_probe_test_acc": 1.0,
+  "candidate_probe_mean_margin_test": 1.8719059228897095,
+  "candidate_steering_flip_to_cf_rate": 0.0,
+  "best_layer": 26,
+  "probe_to_best_pc1_overlap": {
+    "projection_ratio": 6.415171520052568e-05,
+    "cosine_to_subspace": 0.008009476587176323,
+    "principal_angle_deg": 89.54108588866886
+  },
+  "probe_to_best_rank2_overlap": {
+    "projection_ratio": 0.0004491320193678351,
+    "cosine_to_subspace": 0.02119273506104946,
+    "principal_angle_deg": 88.78565481287517
+  },
+  "probe_direction_on_best_layer": {
+    "flip_to_cf_rate": 0.0,
+    "cf_preferred_rate": 0.011111111111111112,
+    "mean_delta_logp": -20.088888877713025,
+    "std_delta_logp": 3.3593383937303845,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 26,
+    "hook_point": "resid_post"
+  }
+}

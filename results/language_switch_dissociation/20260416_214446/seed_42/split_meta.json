@@ -1,0 +1,11 @@
+{
+  "mode": "question_disjoint",
+  "n_questions": 40,
+  "n_test_questions": 10,
+  "n_train_questions": 30,
+  "n_lang_pairs": 6,
+  "train_pool_size": 5220,
+  "train_total_samples": 128,
+  "test_samples": 24,
+  "split_seed": 42
+}

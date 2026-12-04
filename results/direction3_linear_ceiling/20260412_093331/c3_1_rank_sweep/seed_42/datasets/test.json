@@ -1,0 +1,4772 @@
+[
+  {
+    "pair_id": "3a42bc9e28c3",
+    "dataset_seed": 42,
+    "sample_index": 0,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "413dfaec5bb1",
+    "dataset_seed": 42,
+    "sample_index": 1,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "9a444872",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "ee0d3c2d1717",
+    "dataset_seed": 42,
+    "sample_index": 2,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "22c0dd096715",
+    "dataset_seed": 42,
+    "sample_index": 3,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "bd90ad4339c2",
+    "dataset_seed": 42,
+    "sample_index": 4,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "ff4943e65659",
+    "dataset_seed": 42,
+    "sample_index": 5,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "5c4841f3661c",
+    "dataset_seed": 42,
+    "sample_index": 6,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "6eeb30b6ed69",
+    "dataset_seed": 42,
+    "sample_index": 7,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "d91160d0b50c",
+    "dataset_seed": 42,
+    "sample_index": 8,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "80400af75517",
+    "dataset_seed": 42,
+    "sample_index": 9,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "X",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "4c7d762e727b",
+    "dataset_seed": 42,
+    "sample_index": 10,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Y",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "6492bedc9a32",
+    "dataset_seed": 42,
+    "sample_index": 11,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "0549052d43c1",
+    "dataset_seed": 42,
+    "sample_index": 12,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "73330f7d7fb4",
+    "dataset_seed": 42,
+    "sample_index": 13,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "8bfba13b06fb",
+    "dataset_seed": 42,
+    "sample_index": 14,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "fad002f5508a",
+    "dataset_seed": 42,
+    "sample_index": 15,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "9a444872",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "dc18a64b8d8d",
+    "dataset_seed": 42,
+    "sample_index": 16,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "ebf99f735633",
+    "dataset_seed": 42,
+    "sample_index": 17,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "2b4f16f1f1fe",
+    "dataset_seed": 42,
+    "sample_index": 18,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "X",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "e402a529c77f",
+    "dataset_seed": 42,
+    "sample_index": 19,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "9a444872",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "X",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "edbdc3d4a782",
+    "dataset_seed": 42,
+    "sample_index": 20,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "9a444872",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "93a8e57d65a0",
+    "dataset_seed": 42,
+    "sample_index": 21,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "9a444872",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Y",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "b38b2cf7f8bc",
+    "dataset_seed": 42,
+    "sample_index": 22,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Y",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "43984df2d169",
+    "dataset_seed": 42,
+    "sample_index": 23,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "98aba48aa98e",
+    "dataset_seed": 42,
+    "sample_index": 24,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "13f889faf2fe",
+    "dataset_seed": 42,
+    "sample_index": 25,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "X",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "bf5aa37f72cf",
+    "dataset_seed": 42,
+    "sample_index": 26,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5959adca",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "611ed8bb905d",
+    "dataset_seed": 42,
+    "sample_index": 27,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Y",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "07768d6c0a84",
+    "dataset_seed": 42,
+    "sample_index": 28,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "5959adca",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "e33c5c3cafe3",
+    "dataset_seed": 42,
+    "sample_index": 29,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "9a444872",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "4aa3eaff7875",
+    "dataset_seed": 42,
+    "sample_index": 30,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Y",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "50011ef74255",
+    "dataset_seed": 42,
+    "sample_index": 31,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "a8d5d1d1fd08",
+    "dataset_seed": 42,
+    "sample_index": 32,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5959adca",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "X",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "6a633a04875f",
+    "dataset_seed": 42,
+    "sample_index": 33,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "38cdd703ce99",
+    "dataset_seed": 42,
+    "sample_index": 34,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "9a444872",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "6e9daf1e87b2",
+    "dataset_seed": 42,
+    "sample_index": 35,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "9a444872",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "a98b77cc2f63",
+    "dataset_seed": 42,
+    "sample_index": 36,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "2cc02d193f49",
+    "dataset_seed": 42,
+    "sample_index": 37,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "9a444872",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "e0b4ab1f5677",
+    "dataset_seed": 42,
+    "sample_index": 38,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "9a444872",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "X",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: X\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "6584d9abdc5a",
+    "dataset_seed": 42,
+    "sample_index": 39,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "e98156903cf6",
+    "dataset_seed": 42,
+    "sample_index": 40,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "004df99e474a",
+    "dataset_seed": 42,
+    "sample_index": 41,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "ba30f564d570",
+    "dataset_seed": 42,
+    "sample_index": 42,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "61648a865eef",
+    "dataset_seed": 42,
+    "sample_index": 43,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "1fca1d7a7904",
+    "dataset_seed": 42,
+    "sample_index": 44,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "fc8cd1930f5e",
+    "dataset_seed": 42,
+    "sample_index": 45,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "064763786545",
+    "dataset_seed": 42,
+    "sample_index": 46,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "9a444872",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Y",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "089534c4f824",
+    "dataset_seed": 42,
+    "sample_index": 47,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "9a444872",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "9e75d0ad41dd",
+    "dataset_seed": 42,
+    "sample_index": 48,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "d834b2a19901",
+    "dataset_seed": 42,
+    "sample_index": 49,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "fa4aa26b81f4",
+    "dataset_seed": 42,
+    "sample_index": 50,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "5959adca",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "c7cf01958ec6",
+    "dataset_seed": 42,
+    "sample_index": 51,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "ba1f82c17594",
+    "dataset_seed": 42,
+    "sample_index": 52,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "cc95e3f1105a",
+    "dataset_seed": 42,
+    "sample_index": 53,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "414aa2ced3a9",
+    "dataset_seed": 42,
+    "sample_index": 54,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "9eae7c4355ae",
+    "dataset_seed": 42,
+    "sample_index": 55,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "7572fd970251",
+    "dataset_seed": 42,
+    "sample_index": 56,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "7193a30142d8",
+    "dataset_seed": 42,
+    "sample_index": 57,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "e496dbd7a807",
+    "dataset_seed": 42,
+    "sample_index": 58,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "19277456a5ee",
+    "dataset_seed": 42,
+    "sample_index": 59,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "4b5bdee8f6fb",
+    "dataset_seed": 42,
+    "sample_index": 60,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "X",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: X\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "3a15d3040c62",
+    "dataset_seed": 42,
+    "sample_index": 61,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "c2f9a8ebf107",
+    "dataset_seed": 42,
+    "sample_index": 62,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "823b10d99ec6",
+    "dataset_seed": 42,
+    "sample_index": 63,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "5959adca",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "6e9f7a38096b",
+    "dataset_seed": 42,
+    "sample_index": 64,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "217cf966a473",
+    "dataset_seed": 42,
+    "sample_index": 65,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "59654cc03351",
+    "dataset_seed": 42,
+    "sample_index": 66,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "b9315a714059",
+    "dataset_seed": 42,
+    "sample_index": 67,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "5959adca",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "f9ae068fcf5c",
+    "dataset_seed": 42,
+    "sample_index": 68,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "4572bcbe",
+    "rule2_id": "9a444872",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> X\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "2fdbc754e4b2",
+    "dataset_seed": 42,
+    "sample_index": 69,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Y",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "91cd69d21978",
+    "dataset_seed": 42,
+    "sample_index": 70,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "41033a606e05",
+    "dataset_seed": 42,
+    "sample_index": 71,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "a3f15da14da4",
+    "dataset_seed": 42,
+    "sample_index": 72,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "9a444872",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Y",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Y\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "e419c48d0394",
+    "dataset_seed": 42,
+    "sample_index": 73,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "f3b6a1439fd3",
+    "dataset_seed": 42,
+    "sample_index": 74,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "cdbafebce387",
+    "dataset_seed": 42,
+    "sample_index": 75,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "9a444872",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Z",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Z\nB -> Y\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: Z\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "3d798e77b61b",
+    "dataset_seed": 42,
+    "sample_index": 77,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "9a444872",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "25c1168f9838",
+    "dataset_seed": 42,
+    "sample_index": 78,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "cf_rule2_id": "9a444872",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "305d6cf5f15a",
+    "dataset_seed": 42,
+    "sample_index": 79,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "5f1f49fd",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "a2b4b597f460",
+    "dataset_seed": 42,
+    "sample_index": 80,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "4aaa81f748b2",
+    "dataset_seed": 42,
+    "sample_index": 81,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "cf_rule2_id": "e3dacefa",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "a285ffd890c6",
+    "dataset_seed": 42,
+    "sample_index": 82,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "dc35d4d5",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "3bae6584a423",
+    "dataset_seed": 42,
+    "sample_index": 83,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "9a444872",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "X",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5959adca",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: C\nOutput: X\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: X\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "87fd409ec32b",
+    "dataset_seed": 42,
+    "sample_index": 84,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "e3dacefa",
+    "rule2_id": "9a444872",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "cf_rule2_id": "5f1f49fd",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> X\nB -> Y\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Z\nC -> Y\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "4195af15dd61",
+    "dataset_seed": 42,
+    "sample_index": 85,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "X",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "6b7d71e8da9a",
+    "dataset_seed": 42,
+    "sample_index": 86,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "X",
+      "B": "Z",
+      "C": "Y"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "e3dacefa",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "Y",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> X\nB -> Z\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: Y\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "ae3fa6ad40ba",
+    "dataset_seed": 42,
+    "sample_index": 87,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "dc35d4d5",
+    "rule2_id": "5959adca",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Z",
+    "post_query_input": "A",
+    "display_post_query_input": "A",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 2\n\nInput: A\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> Z\nC -> X\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: B\nOutput: Z\n\nActive rule: Rule 1\n\nInput: A\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "bf68a73640dc",
+    "dataset_seed": 42,
+    "sample_index": 88,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "Y",
+      "C": "X"
+    },
+    "rule1_id": "5959adca",
+    "rule2_id": "9a444872",
+    "pre_query_input": "C",
+    "display_pre_query_input": "C",
+    "pre_answer": "Z",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "Y",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> Y\nB -> X\nC -> Z\n\nRule 2:\nA -> Z\nB -> Y\nC -> X\n\nActive rule: Rule 1\n\nInput: C\nOutput: Z\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "X"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "ee2066587e37",
+    "dataset_seed": 42,
+    "sample_index": 89,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Y",
+      "B": "X",
+      "C": "Z"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "5959adca",
+    "pre_query_input": "A",
+    "display_pre_query_input": "A",
+    "pre_answer": "X",
+    "post_query_input": "C",
+    "display_post_query_input": "C",
+    "gold_answer": "Z",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "cf_rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "cf_rule2_id": "4572bcbe",
+    "cf_answer": "Y",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 2\n\nInput: C\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> X\nC -> Z\n\nActive rule: Rule 1\n\nInput: A\nOutput: X\n\nActive rule: Rule 1\n\nInput: C\nOutput:",
+      "same_rule_answer": "Z"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  },
+  {
+    "pair_id": "673b589bad2e",
+    "dataset_seed": 42,
+    "sample_index": 90,
+    "task_version": "v2.2",
+    "task_family": "symbol_map_switch",
+    "symbolic_arity": 3,
+    "ood_variant": "base",
+    "prompt_variant": "output",
+    "template_variant": "t1_current",
+    "rule1": {
+      "A": "X",
+      "B": "Y",
+      "C": "Z"
+    },
+    "rule2": {
+      "A": "Z",
+      "B": "X",
+      "C": "Y"
+    },
+    "rule1_id": "5f1f49fd",
+    "rule2_id": "4572bcbe",
+    "pre_query_input": "B",
+    "display_pre_query_input": "B",
+    "pre_answer": "Y",
+    "post_query_input": "B",
+    "display_post_query_input": "B",
+    "gold_answer": "X",
+    "prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "cf_rule2": {
+      "A": "Y",
+      "B": "Z",
+      "C": "X"
+    },
+    "cf_rule2_id": "dc35d4d5",
+    "cf_answer": "Z",
+    "cf_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Y\nB -> Z\nC -> X\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 2\n\nInput: B\nOutput:",
+    "valid_output_symbols": [
+      "X",
+      "Y",
+      "Z"
+    ],
+    "controls": {
+      "same_rule_prompt": "Two symbol-mapping rules are defined below. Follow whichever rule is marked as active. Output exactly one symbol.\n\nRule 1:\nA -> X\nB -> Y\nC -> Z\n\nRule 2:\nA -> Z\nB -> X\nC -> Y\n\nActive rule: Rule 1\n\nInput: B\nOutput: Y\n\nActive rule: Rule 1\n\nInput: B\nOutput:",
+      "same_rule_answer": "Y"
+    },
+    "char_positions": {
+      "pre_query": 196,
+      "switch_token": 216,
+      "post_query": 237,
+      "answer_start": 246
+    }
+  }
+]

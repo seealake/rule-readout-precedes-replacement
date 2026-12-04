@@ -1,0 +1,327 @@
+{
+  "config": {
+    "model_config": "phi3_mini_4k_instruct",
+    "boundary_layers": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      31
+    ],
+    "probe_layers": [
+      8,
+      16,
+      20,
+      24,
+      28,
+      31
+    ],
+    "direction3_bundle": "results/direction3_linear_ceiling/20260412_093331",
+    "direction3_subdir": "c3_1_rank_sweep",
+    "seeds": [
+      42,
+      123,
+      777
+    ],
+    "rank_grid": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "git_commit": "1b288515f8ff0bb8b2be2e6be06f31a6a5f92b6b",
+    "timestamp": "2026-04-15 07:08:59"
+  },
+  "baseline": {
+    "per_seed": {
+      "42": {
+        "base_exact_match": 1.0,
+        "cf_exact_match": 0.9777777777777777
+      },
+      "123": {
+        "base_exact_match": 0.9777777777777777,
+        "cf_exact_match": 0.9666666666666667
+      },
+      "777": {
+        "base_exact_match": 1.0,
+        "cf_exact_match": 0.9888888888888889
+      }
+    },
+    "mean_base_exact_match": 0.9925925925925926,
+    "mean_cf_exact_match": 0.9777777777777779,
+    "gate_passed": true
+  },
+  "whole_residual": {
+    "pooled_flip_rate": 0.774074074074074,
+    "pooled_flip_count": 209,
+    "pooled_n": 270,
+    "pooled_wilson95_low": 0.7205498475960366,
+    "pooled_wilson95_high": 0.8199088566387644,
+    "seed_mean_flip_rate": 0.7740740740740741,
+    "seed_bootstrap95": {
+      "mean": 0.7740740740740741,
+      "low": 0.7666666666666667,
+      "high": 0.7777777777777778,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.7777777777777778,
+        "cf_preferred_rate": 0.7777777777777778,
+        "mean_delta_logp": 3.433333337120712,
+        "std_delta_logp": 2.6041633285485197,
+        "flip_count": 70,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6815268960895451,
+        "wilson95_high": 0.8512866452636068
+      },
+      {
+        "seed": 123,
+        "flip_to_cf_rate": 0.7666666666666667,
+        "cf_preferred_rate": 0.7666666666666667,
+        "mean_delta_logp": 3.8111111330075396,
+        "std_delta_logp": 2.9045728357715945,
+        "flip_count": 69,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6694829435426721,
+        "wilson95_high": 0.8420180561563537
+      },
+      {
+        "seed": 777,
+        "flip_to_cf_rate": 0.7777777777777778,
+        "cf_preferred_rate": 0.7777777777777778,
+        "mean_delta_logp": 4.416666682023141,
+        "std_delta_logp": 3.0864848748190763,
+        "flip_count": 70,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6815268960895451,
+        "wilson95_high": 0.8512866452636068
+      }
+    ],
+    "n_seeds": 3
+  },
+  "rank2": {
+    "pooled_flip_rate": 0.018518518518518517,
+    "pooled_flip_count": 5,
+    "pooled_n": 270,
+    "pooled_wilson95_low": 0.007935298254327178,
+    "pooled_wilson95_high": 0.042610221333184345,
+    "seed_mean_flip_rate": 0.018518518518518517,
+    "seed_bootstrap95": {
+      "mean": 0.018518518518518517,
+      "low": 0.011111111111111112,
+      "high": 0.022222222222222223,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.011111111111111112,
+        "cf_preferred_rate": 0.0,
+        "mean_delta_logp": -3.3277777870082192,
+        "std_delta_logp": 2.7066390784669623,
+        "flip_count": 1,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.001964084100918341,
+        "wilson95_high": 0.06028408311753452
+      },
+      {
+        "seed": 123,
+        "flip_to_cf_rate": 0.022222222222222223,
+        "cf_preferred_rate": 0.011111111111111112,
+        "mean_delta_logp": -3.1861111080894866,
+        "std_delta_logp": 2.6059656714721284,
+        "flip_count": 2,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.006115441986325208,
+        "wilson95_high": 0.07744526688625372
+      },
+      {
+        "seed": 777,
+        "flip_to_cf_rate": 0.022222222222222223,
+        "cf_preferred_rate": 0.011111111111111112,
+        "mean_delta_logp": -2.7999999906453823,
+        "std_delta_logp": 2.3741080004170243,
+        "flip_count": 2,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.006115441986325208,
+        "wilson95_high": 0.07744526688625372
+      }
+    ],
+    "n_seeds": 3
+  },
+  "readout": {
+    "per_seed": {
+      "42": {
+        "best_probe_layer": 8,
+        "best_probe_acc": 0.13333333333333333,
+        "earliest_readable_layer": null
+      },
+      "123": {
+        "best_probe_layer": 16,
+        "best_probe_acc": 0.16666666666666666,
+        "earliest_readable_layer": null
+      },
+      "777": {
+        "best_probe_layer": 20,
+        "best_probe_acc": 0.16111111111111112,
+        "earliest_readable_layer": null
+      }
+    },
+    "mean_best_probe_acc": 0.1537037037037037
+  },
+  "per_seed": {
+    "42": {
+      "split_meta": {
+        "mode": "disjoint_random_support_with_train_repeats",
+        "estimated_support_size": 1080,
+        "test_samples": 90,
+        "train_total_samples": 990,
+        "train_unique_samples": 990,
+        "overlap_unique_samples": 0,
+        "split_seed": 42,
+        "task_version": "v2.2",
+        "ood_variant": "base",
+        "prompt_variant": "output",
+        "template_variant": "t1_current",
+        "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+        "train_unique_pool_samples": 990,
+        "train_repeated_samples": 10,
+        "requested_train_pool_samples": 1000,
+        "predictor_train_samples": 800,
+        "val_samples": 100,
+        "unused_pool_samples": 100,
+        "requested_test_samples": 90,
+        "actual_train_pool_samples": 1000,
+        "actual_test_samples": 90
+      },
+      "baseline": {
+        "base_exact_match": 1.0,
+        "cf_exact_match": 0.9777777777777777
+      },
+      "best_layer": 31,
+      "boundary_layer": 20,
+      "whole_residual_at_best_layer": {
+        "flip_to_cf_rate": 0.7777777777777778,
+        "cf_preferred_rate": 0.7777777777777778,
+        "mean_delta_logp": 3.433333337120712,
+        "std_delta_logp": 2.6041633285485197,
+        "flip_count": 70,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6815268960895451,
+        "wilson95_high": 0.8512866452636068
+      },
+      "best_probe_layer": 8,
+      "best_probe_acc": 0.13333333333333333,
+      "earliest_readable_layer": null
+    },
+    "123": {
+      "split_meta": {
+        "mode": "disjoint_random_support_with_train_repeats",
+        "estimated_support_size": 1080,
+        "test_samples": 90,
+        "train_total_samples": 990,
+        "train_unique_samples": 990,
+        "overlap_unique_samples": 0,
+        "split_seed": 123,
+        "task_version": "v2.2",
+        "ood_variant": "base",
+        "prompt_variant": "output",
+        "template_variant": "t1_current",
+        "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+        "train_unique_pool_samples": 990,
+        "train_repeated_samples": 10,
+        "requested_train_pool_samples": 1000,
+        "predictor_train_samples": 800,
+        "val_samples": 100,
+        "unused_pool_samples": 100,
+        "requested_test_samples": 90,
+        "actual_train_pool_samples": 1000,
+        "actual_test_samples": 90
+      },
+      "baseline": {
+        "base_exact_match": 0.9777777777777777,
+        "cf_exact_match": 0.9666666666666667
+      },
+      "best_layer": 28,
+      "boundary_layer": 20,
+      "whole_residual_at_best_layer": {
+        "flip_to_cf_rate": 0.7666666666666667,
+        "cf_preferred_rate": 0.7666666666666667,
+        "mean_delta_logp": 3.8111111330075396,
+        "std_delta_logp": 2.9045728357715945,
+        "flip_count": 69,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6694829435426721,
+        "wilson95_high": 0.8420180561563537
+      },
+      "best_probe_layer": 16,
+      "best_probe_acc": 0.16666666666666666,
+      "earliest_readable_layer": null
+    },
+    "777": {
+      "split_meta": {
+        "mode": "disjoint_random_support_with_train_repeats",
+        "estimated_support_size": 1080,
+        "test_samples": 90,
+        "train_total_samples": 990,
+        "train_unique_samples": 990,
+        "overlap_unique_samples": 0,
+        "split_seed": 777,
+        "task_version": "v2.2",
+        "ood_variant": "base",
+        "prompt_variant": "output",
+        "template_variant": "t1_current",
+        "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+        "train_unique_pool_samples": 990,
+        "train_repeated_samples": 10,
+        "requested_train_pool_samples": 1000,
+        "predictor_train_samples": 800,
+        "val_samples": 100,
+        "unused_pool_samples": 100,
+        "requested_test_samples": 90,
+        "actual_train_pool_samples": 1000,
+        "actual_test_samples": 90
+      },
+      "baseline": {
+        "base_exact_match": 1.0,
+        "cf_exact_match": 0.9888888888888889
+      },
+      "best_layer": 28,
+      "boundary_layer": 20,
+      "whole_residual_at_best_layer": {
+        "flip_to_cf_rate": 0.7777777777777778,
+        "cf_preferred_rate": 0.7777777777777778,
+        "mean_delta_logp": 4.416666682023141,
+        "std_delta_logp": 3.0864848748190763,
+        "flip_count": 70,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6815268960895451,
+        "wilson95_high": 0.8512866452636068
+      },
+      "best_probe_layer": 20,
+      "best_probe_acc": 0.16111111111111112,
+      "earliest_readable_layer": null
+    }
+  }
+}

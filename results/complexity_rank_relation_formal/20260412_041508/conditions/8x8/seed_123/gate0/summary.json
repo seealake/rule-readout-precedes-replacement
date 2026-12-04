@@ -1,0 +1,11 @@
+{
+  "n_test": 90,
+  "rule1_acc": 1.0,
+  "rule2_acc": 0.9,
+  "collision_rate": 0.08888888888888889,
+  "cf_output_changed_ratio": 0.8111111111111111,
+  "gate_rule_acc_threshold": 0.9,
+  "gate_change_threshold": 0.5,
+  "gate_pass": true,
+  "gate_status": "pass"
+}

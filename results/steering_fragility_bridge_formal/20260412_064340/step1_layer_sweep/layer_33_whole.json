@@ -1,0 +1,12 @@
+{
+  "flip_to_cf_rate": 0.9888888888888889,
+  "cf_preferred_rate": 1.0,
+  "mean_delta_logp": 22.94722215864394,
+  "std_delta_logp": 1.6437992056394797,
+  "n_valid": 90,
+  "n_total": 90,
+  "layer": 33,
+  "hook_point": "resid_post",
+  "source_prompt_key": "cf_prompt",
+  "window_type": "answer_onset"
+}

@@ -1,0 +1,51 @@
+{
+  "target_layer": 29,
+  "target_rank": 7,
+  "candidate_results": {
+    "L27_attn_out": {
+      "mean_rank_erasure": 0.07511141896247864,
+      "mean_rank_norm_ratio": 0.9248884320259094
+    },
+    "L27_mlp_out": {
+      "mean_rank_erasure": 0.03984914347529411,
+      "mean_rank_norm_ratio": 0.9601508975028992
+    },
+    "L28_attn_out": {
+      "mean_rank_erasure": 0.06333725899457932,
+      "mean_rank_norm_ratio": 0.9366627931594849
+    },
+    "L28_mlp_out": {
+      "mean_rank_erasure": 0.002229164121672511,
+      "mean_rank_norm_ratio": 0.9977707862854004
+    },
+    "L29_attn_out": {
+      "mean_rank_erasure": 0.5117038488388062,
+      "mean_rank_norm_ratio": 0.48829612135887146
+    },
+    "L29_mlp_out": {
+      "mean_rank_erasure": 0.019834483042359352,
+      "mean_rank_norm_ratio": 0.980165421962738
+    },
+    "L30_attn_out": {
+      "mean_rank_erasure": 0.0,
+      "mean_rank_norm_ratio": 1.0
+    },
+    "L30_mlp_out": {
+      "mean_rank_erasure": 0.0,
+      "mean_rank_norm_ratio": 1.0
+    },
+    "L31_attn_out": {
+      "mean_rank_erasure": 0.0,
+      "mean_rank_norm_ratio": 1.0
+    },
+    "L31_mlp_out": {
+      "mean_rank_erasure": 0.0,
+      "mean_rank_norm_ratio": 1.0
+    }
+  },
+  "best_candidate": {
+    "label": "L29_attn_out",
+    "mean_rank_erasure": 0.5117038488388062,
+    "mean_rank_norm_ratio": 0.48829612135887146
+  }
+}

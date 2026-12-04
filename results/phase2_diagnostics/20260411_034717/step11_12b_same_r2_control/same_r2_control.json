@@ -1,0 +1,49 @@
+{
+  "layers": [
+    17,
+    24,
+    27,
+    28,
+    29,
+    30
+  ],
+  "matched_pairs": 90,
+  "per_layer": {
+    "layer_17": {
+      "changed_from_baseline_rate": 0.0,
+      "n_changed": 0,
+      "n_tested": 90,
+      "layer": 17
+    },
+    "layer_24": {
+      "changed_from_baseline_rate": 0.23333333333333334,
+      "n_changed": 21,
+      "n_tested": 90,
+      "layer": 24
+    },
+    "layer_27": {
+      "changed_from_baseline_rate": 0.7222222222222222,
+      "n_changed": 65,
+      "n_tested": 90,
+      "layer": 27
+    },
+    "layer_28": {
+      "changed_from_baseline_rate": 0.7222222222222222,
+      "n_changed": 65,
+      "n_tested": 90,
+      "layer": 28
+    },
+    "layer_29": {
+      "changed_from_baseline_rate": 0.7222222222222222,
+      "n_changed": 65,
+      "n_tested": 90,
+      "layer": 29
+    },
+    "layer_30": {
+      "changed_from_baseline_rate": 0.7222222222222222,
+      "n_changed": 65,
+      "n_tested": 90,
+      "layer": 30
+    }
+  }
+}

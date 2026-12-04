@@ -1,0 +1,21 @@
+model_name: qwen25_3b_instruct
+hf_model_id: "Qwen/Qwen2.5-3B-Instruct"
+
+architecture:
+  num_layers: 36
+
+loading:
+  dtype: bfloat16
+  device_map: auto
+  load_in_8bit: false
+
+generation:
+  temperature: 0.0
+  max_new_tokens: 8
+  do_sample: false
+
+core_replication:
+  phase_a_layers: [0, 4, 8, 12, 16, 20, 24, 28, 32, 35]
+  phase_a_relative_depths: [0.0, 0.10, 0.20, 0.35, 0.45, 0.55, 0.65, 0.75, 0.90, 0.98]
+  probe_layers: [8, 16, 20, 24, 28, 32]
+  probe_relative_depths: [0.20, 0.45, 0.55, 0.65, 0.75, 0.90]

@@ -1,0 +1,10 @@
+{
+  "model_config": "gemma3_4b_it",
+  "direction3_subdir": "results/direction3_linear_ceiling/20260412_093331/c3_1_rank_sweep",
+  "seed_list": "42,123,777",
+  "batch_size": 4,
+  "output_root": "results/per_head_interchange",
+  "output_dir": null,
+  "bootstrap_samples": 5000,
+  "smoke": false
+}

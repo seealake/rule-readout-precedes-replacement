@@ -1,0 +1,49 @@
+{
+  "layer": 30,
+  "function_vector_norm": 1916.1507568359375,
+  "steering_alpha": 16.0,
+  "steering_mean_vector": {
+    "flip_to_cf_rate": 0.9888888888888889,
+    "cf_preferred_rate": 1.0,
+    "mean_delta_logp": 30.584114590618345,
+    "std_delta_logp": 1.1080243165333374,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 30,
+    "hook_point": "resid_post"
+  },
+  "whole_residual": {
+    "flip_to_cf_rate": 0.9888888888888889,
+    "cf_preferred_rate": 1.0,
+    "mean_delta_logp": 21.077777719497686,
+    "std_delta_logp": 1.6001929481059647,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 30,
+    "hook_point": "resid_post",
+    "source_prompt_key": "cf_prompt",
+    "window_type": "answer_onset"
+  },
+  "probe": {
+    "n_train": 1000,
+    "n_test": 180,
+    "train_acc": 1.0,
+    "test_acc": 1.0,
+    "train_confidence": {
+      "mean_max_proba": 0.9988311565755121,
+      "median_max_proba": 0.9998401678196436,
+      "mean_true_class_proba": 0.9988311565755121,
+      "correct_mean_max_proba": 0.9988311565755121,
+      "incorrect_mean_max_proba": 0.0
+    },
+    "test_confidence": {
+      "mean_max_proba": 0.9971427682901184,
+      "median_max_proba": 0.9998281850722093,
+      "mean_true_class_proba": 0.9971427682901184,
+      "correct_mean_max_proba": 0.9971427682901184,
+      "incorrect_mean_max_proba": 0.0
+    },
+    "mean_margin_train": 878.893798828125,
+    "mean_margin_test": 865.9778442382812
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "config": {
+    "target_layer": 23,
+    "train_samples": 2000,
+    "test_samples": 90,
+    "window_start_key": "post_query_input",
+    "candidate_modules": [
+      "L21_attn_out",
+      "L21_mlp_out",
+      "L22_attn_out",
+      "L22_mlp_out",
+      "L23_attn_out",
+      "L23_mlp_out"
+    ],
+    "timestamp": "2026-04-08 19:04:27"
+  },
+  "candidates": {
+    "L21_attn_out": {
+      "patch_from_base": {
+        "mean_rank2_norm_ratio": 0.9692055583000183,
+        "mean_rank2_erasure": 0.030794499441981316,
+        "mean_shift_from_cf": 79.06365966796875,
+        "mean_toward_base_fraction": 0.03537364676594734
+      },
+      "zero_ablation": {
+        "mean_rank2_norm_ratio": 1.1860206127166748,
+        "mean_rank2_erasure": -0.1860205978155136,
+        "mean_shift_from_cf": 264.6694030761719,
+        "mean_toward_base_fraction": -1.1612217426300049
+      }
+    },
+    "L21_mlp_out": {
+      "patch_from_base": {
+        "mean_rank2_norm_ratio": 0.9976874589920044,
+        "mean_rank2_erasure": 0.002312474185600877,
+        "mean_shift_from_cf": 42.913719177246094,
+        "mean_toward_base_fraction": 0.009784596972167492
+      },
+      "zero_ablation": {
+        "mean_rank2_norm_ratio": 2.0566554069519043,
+        "mean_rank2_erasure": -1.0566552877426147,
+        "mean_shift_from_cf": 701.7548828125,
+        "mean_toward_base_fraction": -3.11618709564209
+      }
+    },
+    "L22_attn_out": {
+      "patch_from_base": {
+        "mean_rank2_norm_ratio": 1.0363401174545288,
+        "mean_rank2_erasure": -0.036340195685625076,
+        "mean_shift_from_cf": 65.12967681884766,
+        "mean_toward_base_fraction": -0.02324013225734234
+      },
+      "zero_ablation": {
+        "mean_rank2_norm_ratio": 1.324474811553955,
+        "mean_rank2_erasure": -0.3244748115539551,
+        "mean_shift_from_cf": 311.6947326660156,
+        "mean_toward_base_fraction": -1.0546307563781738
+      }
+    },
+    "L22_mlp_out": {
+      "patch_from_base": {
+        "mean_rank2_norm_ratio": 1.009131669998169,
+        "mean_rank2_erasure": -0.00913162436336279,
+        "mean_shift_from_cf": 48.729129791259766,
+        "mean_toward_base_fraction": -0.008495175279676914
+      },
+      "zero_ablation": {
+        "mean_rank2_norm_ratio": 2.2195963859558105,
+        "mean_rank2_erasure": -1.2195963859558105,
+        "mean_shift_from_cf": 909.5747680664062,
+        "mean_toward_base_fraction": -2.4716882705688477
+      }
+    },
+    "L23_attn_out": {
+      "patch_from_base": {
+        "mean_rank2_norm_ratio": 0.08689378201961517,
+        "mean_rank2_erasure": 0.9131062030792236,
+        "mean_shift_from_cf": 1592.951171875,
+        "mean_toward_base_fraction": 0.565904974937439
+      },
+      "zero_ablation": {
+        "mean_rank2_norm_ratio": 2.672765016555786,
+        "mean_rank2_erasure": -1.672764778137207,
+        "mean_shift_from_cf": 1333.69677734375,
+        "mean_toward_base_fraction": -1.701932430267334
+      }
+    },
+    "L23_mlp_out": {
+      "patch_from_base": {
+        "mean_rank2_norm_ratio": 0.972102701663971,
+        "mean_rank2_erasure": 0.027897296473383904,
+        "mean_shift_from_cf": 74.95995330810547,
+        "mean_toward_base_fraction": 0.0006556504522450268
+      },
+      "zero_ablation": {
+        "mean_rank2_norm_ratio": 1.5602552890777588,
+        "mean_rank2_erasure": -0.5602554082870483,
+        "mean_shift_from_cf": 397.2890319824219,
+        "mean_toward_base_fraction": -2.50154972076416
+      }
+    }
+  },
+  "best_patch_candidate": {
+    "candidate": "L23_attn_out",
+    "mean_rank2_norm_ratio": 0.08689378201961517,
+    "mean_rank2_erasure": 0.9131062030792236,
+    "mean_shift_from_cf": 1592.951171875,
+    "mean_toward_base_fraction": 0.565904974937439
+  },
+  "best_ablation_candidate": {
+    "candidate": "L21_attn_out",
+    "mean_rank2_norm_ratio": 1.1860206127166748,
+    "mean_rank2_erasure": -0.1860205978155136,
+    "mean_shift_from_cf": 264.6694030761719,
+    "mean_toward_base_fraction": -1.1612217426300049
+  }
+}

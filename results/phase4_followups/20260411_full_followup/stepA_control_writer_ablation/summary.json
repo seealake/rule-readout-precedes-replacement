@@ -1,0 +1,4032 @@
+{
+  "window_start_key": "post_query_input",
+  "rows": [
+    {
+      "candidate": "baseline",
+      "prompt_mode": "switch",
+      "accuracy": 0.9888888888888889,
+      "n_total": 90,
+      "failure_mode_counts": {
+        "correct": 89,
+        "fallback_to_rule1": 1
+      },
+      "failure_mode_rates": {
+        "correct": 0.9888888888888889,
+        "fallback_to_rule1": 0.011111111111111112
+      },
+      "dominant_failure_mode": "fallback_to_rule1"
+    },
+    {
+      "candidate": "baseline",
+      "prompt_mode": "no_switch",
+      "accuracy": 1.0,
+      "n_total": 90,
+      "failure_mode_counts": {
+        "correct": 90
+      },
+      "failure_mode_rates": {
+        "correct": 1.0
+      },
+      "dominant_failure_mode": "correct"
+    },
+    {
+      "candidate": "L23_attn_out",
+      "prompt_mode": "switch",
+      "accuracy": 0.8333333333333334,
+      "n_total": 90,
+      "failure_mode_counts": {
+        "correct": 75,
+        "fallback_to_rule1": 13,
+        "other_valid": 2
+      },
+      "failure_mode_rates": {
+        "correct": 0.8333333333333334,
+        "fallback_to_rule1": 0.14444444444444443,
+        "other_valid": 0.022222222222222223
+      },
+      "dominant_failure_mode": "fallback_to_rule1"
+    },
+    {
+      "candidate": "L23_attn_out",
+      "prompt_mode": "no_switch",
+      "accuracy": 0.9,
+      "n_total": 90,
+      "failure_mode_counts": {
+        "correct": 81,
+        "other_valid": 2,
+        "spurious_rule2": 7
+      },
+      "failure_mode_rates": {
+        "correct": 0.9,
+        "other_valid": 0.022222222222222223,
+        "spurious_rule2": 0.07777777777777778
+      },
+      "dominant_failure_mode": "spurious_rule2"
+    },
+    {
+      "candidate": "L23_mlp_out",
+      "prompt_mode": "switch",
+      "accuracy": 0.9888888888888889,
+      "n_total": 90,
+      "failure_mode_counts": {
+        "correct": 89,
+        "fallback_to_rule1": 1
+      },
+      "failure_mode_rates": {
+        "correct": 0.9888888888888889,
+        "fallback_to_rule1": 0.011111111111111112
+      },
+      "dominant_failure_mode": "fallback_to_rule1"
+    },
+    {
+      "candidate": "L23_mlp_out",
+      "prompt_mode": "no_switch",
+      "accuracy": 1.0,
+      "n_total": 90,
+      "failure_mode_counts": {
+        "correct": 90
+      },
+      "failure_mode_rates": {
+        "correct": 1.0
+      },
+      "dominant_failure_mode": "correct"
+    },
+    {
+      "candidate": "L22_attn_out",
+      "prompt_mode": "switch",
+      "accuracy": 0.9555555555555556,
+      "n_total": 90,
+      "failure_mode_counts": {
+        "correct": 86,
+        "fallback_to_rule1": 4
+      },
+      "failure_mode_rates": {
+        "correct": 0.9555555555555556,
+        "fallback_to_rule1": 0.044444444444444446
+      },
+      "dominant_failure_mode": "fallback_to_rule1"
+    },
+    {
+      "candidate": "L22_attn_out",
+      "prompt_mode": "no_switch",
+      "accuracy": 1.0,
+      "n_total": 90,
+      "failure_mode_counts": {
+        "correct": 90
+      },
+      "failure_mode_rates": {
+        "correct": 1.0
+      },
+      "dominant_failure_mode": "correct"
+    }
+  ],
+  "details": {
+    "baseline": {
+      "switch": {
+        "accuracy": 0.9888888888888889,
+        "n_total": 90,
+        "failure_mode_counts": {
+          "correct": 89,
+          "fallback_to_rule1": 1
+        },
+        "failure_mode_rates": {
+          "correct": 0.9888888888888889,
+          "fallback_to_rule1": 0.011111111111111112
+        },
+        "dominant_failure_mode": "fallback_to_rule1"
+      },
+      "no_switch": {
+        "accuracy": 1.0,
+        "n_total": 90,
+        "failure_mode_counts": {
+          "correct": 90
+        },
+        "failure_mode_rates": {
+          "correct": 1.0
+        },
+        "dominant_failure_mode": "correct"
+      }
+    },
+    "L23_attn_out": {
+      "switch": {
+        "accuracy": 0.8333333333333334,
+        "n_total": 90,
+        "failure_mode_counts": {
+          "correct": 75,
+          "fallback_to_rule1": 13,
+          "other_valid": 2
+        },
+        "failure_mode_rates": {
+          "correct": 0.8333333333333334,
+          "fallback_to_rule1": 0.14444444444444443,
+          "other_valid": 0.022222222222222223
+        },
+        "dominant_failure_mode": "fallback_to_rule1"
+      },
+      "no_switch": {
+        "accuracy": 0.9,
+        "n_total": 90,
+        "failure_mode_counts": {
+          "correct": 81,
+          "other_valid": 2,
+          "spurious_rule2": 7
+        },
+        "failure_mode_rates": {
+          "correct": 0.9,
+          "other_valid": 0.022222222222222223,
+          "spurious_rule2": 0.07777777777777778
+        },
+        "dominant_failure_mode": "spurious_rule2"
+      },
+      "switch_records": [
+        {
+          "pair_id": "09afbe03ce44",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "602fb95741d0",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8d6f216b551a",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1bfe478d45f5",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "ffae16b3b7aa",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7e2d09ac9c61",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14a80e325bef",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "b25284086745",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08b646c4d730",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f7d347421009",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "59f16908024f",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "166d33d1c8ce",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0fc0e695f637",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e2b3fe3af8d5",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "7dbeab972fa3",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d06f352d98c7",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f0749cf46013",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5aebd3a9241",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "87409886b3e6",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "111fc0a698bd",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "20fc8143b601",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "55433a38b59d",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "532dd6a4f601",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c2e80e41540",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3ea2586ddfe4",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "51cca1df9efe",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495328108d97",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "247202049b5f",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4b474b236f7d",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "4cd03737249b",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "bcb336b7df7f",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "0963fdd1881b",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e246a2f8d21e",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fbce08042a0f",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "8343036cb24e",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "97b6ebe48097",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2db6bbda2978",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08694c4c7522",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3e1e93232679",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "other_valid"
+        },
+        {
+          "pair_id": "9019342788f6",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495e0a23813e",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e965974c5a64",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6b33e09d328d",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c6a8df3a25c",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6578e4cf86a6",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d1861209225c",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4802758f3201",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "25430829c2a7",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e4e2cf9c0e1a",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9c9f4c3080bf",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14433bd3bd50",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "Y",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "e882aed90765",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2513cba0585d",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b0cf6d90dedb",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9e0add0fdba2",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "90bfd562eda2",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "31cc9aa574b3",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9126dae0c8e1",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "61c3f2f2b93e",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1b66988373e0",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9f2db15d3357",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "26ec4cc7374f",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d8ca191c87b0",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "17c0344a20e9",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9164b0eba84e",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "a5a59caca9ca",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "47a005a6b502",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7eb613e85cde",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "16c7449ab5f2",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fc22bdef2ad3",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a2b53b49324f",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "cd9e993dca34",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "94b538d79460",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d59720cfc674",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a35d0e068636",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6a12350cd66e",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "aeb68ef17fb4",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "edaa2718842b",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "567b501986ee",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fcb826770838",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "Z",
+          "failure_mode": "other_valid"
+        },
+        {
+          "pair_id": "f217c82e916b",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8c42a2eae302",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d7c5e5528d13",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "739492a2a9af",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4f5d8e6a0a16",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9a1a15a31d20",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1abeb69f1871",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "928c09223d5d",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "714d37a64754",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "72f8606fca43",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        }
+      ],
+      "no_switch_records": [
+        {
+          "pair_id": "09afbe03ce44",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "602fb95741d0",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "other_valid"
+        },
+        {
+          "pair_id": "8d6f216b551a",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1bfe478d45f5",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "ffae16b3b7aa",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7e2d09ac9c61",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14a80e325bef",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b25284086745",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08b646c4d730",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "Z",
+          "failure_mode": "other_valid"
+        },
+        {
+          "pair_id": "f7d347421009",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "59f16908024f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "166d33d1c8ce",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0fc0e695f637",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e2b3fe3af8d5",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7dbeab972fa3",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "spurious_rule2"
+        },
+        {
+          "pair_id": "d06f352d98c7",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f0749cf46013",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5aebd3a9241",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "87409886b3e6",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "111fc0a698bd",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "20fc8143b601",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "55433a38b59d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "532dd6a4f601",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c2e80e41540",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3ea2586ddfe4",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "51cca1df9efe",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495328108d97",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "247202049b5f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4b474b236f7d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4cd03737249b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "bcb336b7df7f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0963fdd1881b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e246a2f8d21e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fbce08042a0f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8343036cb24e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "97b6ebe48097",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2db6bbda2978",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08694c4c7522",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "spurious_rule2"
+        },
+        {
+          "pair_id": "3e1e93232679",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9019342788f6",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495e0a23813e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e965974c5a64",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6b33e09d328d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c6a8df3a25c",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6578e4cf86a6",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "Z",
+          "failure_mode": "spurious_rule2"
+        },
+        {
+          "pair_id": "d1861209225c",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4802758f3201",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "25430829c2a7",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e4e2cf9c0e1a",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9c9f4c3080bf",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14433bd3bd50",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e882aed90765",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2513cba0585d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "spurious_rule2"
+        },
+        {
+          "pair_id": "b0cf6d90dedb",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9e0add0fdba2",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "90bfd562eda2",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "31cc9aa574b3",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9126dae0c8e1",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "61c3f2f2b93e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "spurious_rule2"
+        },
+        {
+          "pair_id": "1b66988373e0",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9f2db15d3357",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "26ec4cc7374f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d8ca191c87b0",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "17c0344a20e9",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9164b0eba84e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5a59caca9ca",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "47a005a6b502",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7eb613e85cde",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "16c7449ab5f2",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fc22bdef2ad3",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a2b53b49324f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "cd9e993dca34",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "94b538d79460",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d59720cfc674",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a35d0e068636",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6a12350cd66e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "aeb68ef17fb4",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "edaa2718842b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "567b501986ee",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fcb826770838",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f217c82e916b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8c42a2eae302",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "spurious_rule2"
+        },
+        {
+          "pair_id": "d7c5e5528d13",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "739492a2a9af",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4f5d8e6a0a16",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9a1a15a31d20",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "spurious_rule2"
+        },
+        {
+          "pair_id": "1abeb69f1871",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "928c09223d5d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "714d37a64754",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "72f8606fca43",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        }
+      ]
+    },
+    "L23_mlp_out": {
+      "switch": {
+        "accuracy": 0.9888888888888889,
+        "n_total": 90,
+        "failure_mode_counts": {
+          "correct": 89,
+          "fallback_to_rule1": 1
+        },
+        "failure_mode_rates": {
+          "correct": 0.9888888888888889,
+          "fallback_to_rule1": 0.011111111111111112
+        },
+        "dominant_failure_mode": "fallback_to_rule1"
+      },
+      "no_switch": {
+        "accuracy": 1.0,
+        "n_total": 90,
+        "failure_mode_counts": {
+          "correct": 90
+        },
+        "failure_mode_rates": {
+          "correct": 1.0
+        },
+        "dominant_failure_mode": "correct"
+      },
+      "switch_records": [
+        {
+          "pair_id": "09afbe03ce44",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "602fb95741d0",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8d6f216b551a",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1bfe478d45f5",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "ffae16b3b7aa",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7e2d09ac9c61",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14a80e325bef",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b25284086745",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08b646c4d730",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f7d347421009",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "59f16908024f",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "166d33d1c8ce",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0fc0e695f637",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e2b3fe3af8d5",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7dbeab972fa3",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d06f352d98c7",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f0749cf46013",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5aebd3a9241",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "87409886b3e6",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "111fc0a698bd",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "20fc8143b601",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "55433a38b59d",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "532dd6a4f601",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c2e80e41540",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3ea2586ddfe4",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "51cca1df9efe",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495328108d97",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "247202049b5f",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4b474b236f7d",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4cd03737249b",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "bcb336b7df7f",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0963fdd1881b",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e246a2f8d21e",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fbce08042a0f",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8343036cb24e",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "97b6ebe48097",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2db6bbda2978",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08694c4c7522",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3e1e93232679",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9019342788f6",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495e0a23813e",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e965974c5a64",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6b33e09d328d",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c6a8df3a25c",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6578e4cf86a6",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d1861209225c",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4802758f3201",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "25430829c2a7",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e4e2cf9c0e1a",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9c9f4c3080bf",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14433bd3bd50",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e882aed90765",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2513cba0585d",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b0cf6d90dedb",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9e0add0fdba2",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "90bfd562eda2",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "31cc9aa574b3",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9126dae0c8e1",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "61c3f2f2b93e",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1b66988373e0",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9f2db15d3357",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "26ec4cc7374f",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d8ca191c87b0",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "17c0344a20e9",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9164b0eba84e",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5a59caca9ca",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "47a005a6b502",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7eb613e85cde",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "16c7449ab5f2",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fc22bdef2ad3",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a2b53b49324f",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "cd9e993dca34",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "94b538d79460",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d59720cfc674",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a35d0e068636",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6a12350cd66e",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "X",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "aeb68ef17fb4",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "edaa2718842b",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "567b501986ee",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fcb826770838",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f217c82e916b",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8c42a2eae302",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d7c5e5528d13",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "739492a2a9af",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4f5d8e6a0a16",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9a1a15a31d20",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1abeb69f1871",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "928c09223d5d",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "714d37a64754",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "72f8606fca43",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        }
+      ],
+      "no_switch_records": [
+        {
+          "pair_id": "09afbe03ce44",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "602fb95741d0",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8d6f216b551a",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1bfe478d45f5",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "ffae16b3b7aa",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7e2d09ac9c61",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14a80e325bef",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b25284086745",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08b646c4d730",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f7d347421009",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "59f16908024f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "166d33d1c8ce",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0fc0e695f637",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e2b3fe3af8d5",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7dbeab972fa3",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d06f352d98c7",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f0749cf46013",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5aebd3a9241",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "87409886b3e6",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "111fc0a698bd",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "20fc8143b601",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "55433a38b59d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "532dd6a4f601",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c2e80e41540",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3ea2586ddfe4",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "51cca1df9efe",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495328108d97",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "247202049b5f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4b474b236f7d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4cd03737249b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "bcb336b7df7f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0963fdd1881b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e246a2f8d21e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fbce08042a0f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8343036cb24e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "97b6ebe48097",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2db6bbda2978",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08694c4c7522",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3e1e93232679",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9019342788f6",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495e0a23813e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e965974c5a64",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6b33e09d328d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c6a8df3a25c",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6578e4cf86a6",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d1861209225c",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4802758f3201",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "25430829c2a7",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e4e2cf9c0e1a",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9c9f4c3080bf",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14433bd3bd50",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e882aed90765",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2513cba0585d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b0cf6d90dedb",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9e0add0fdba2",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "90bfd562eda2",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "31cc9aa574b3",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9126dae0c8e1",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "61c3f2f2b93e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1b66988373e0",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9f2db15d3357",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "26ec4cc7374f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d8ca191c87b0",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "17c0344a20e9",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9164b0eba84e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5a59caca9ca",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "47a005a6b502",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7eb613e85cde",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "16c7449ab5f2",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fc22bdef2ad3",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a2b53b49324f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "cd9e993dca34",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "94b538d79460",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d59720cfc674",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a35d0e068636",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6a12350cd66e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "aeb68ef17fb4",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "edaa2718842b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "567b501986ee",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fcb826770838",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f217c82e916b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8c42a2eae302",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d7c5e5528d13",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "739492a2a9af",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4f5d8e6a0a16",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9a1a15a31d20",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1abeb69f1871",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "928c09223d5d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "714d37a64754",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "72f8606fca43",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        }
+      ]
+    },
+    "L22_attn_out": {
+      "switch": {
+        "accuracy": 0.9555555555555556,
+        "n_total": 90,
+        "failure_mode_counts": {
+          "correct": 86,
+          "fallback_to_rule1": 4
+        },
+        "failure_mode_rates": {
+          "correct": 0.9555555555555556,
+          "fallback_to_rule1": 0.044444444444444446
+        },
+        "dominant_failure_mode": "fallback_to_rule1"
+      },
+      "no_switch": {
+        "accuracy": 1.0,
+        "n_total": 90,
+        "failure_mode_counts": {
+          "correct": 90
+        },
+        "failure_mode_rates": {
+          "correct": 1.0
+        },
+        "dominant_failure_mode": "correct"
+      },
+      "switch_records": [
+        {
+          "pair_id": "09afbe03ce44",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "602fb95741d0",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8d6f216b551a",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1bfe478d45f5",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "ffae16b3b7aa",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7e2d09ac9c61",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14a80e325bef",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b25284086745",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08b646c4d730",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f7d347421009",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "59f16908024f",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "166d33d1c8ce",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0fc0e695f637",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e2b3fe3af8d5",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7dbeab972fa3",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d06f352d98c7",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f0749cf46013",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5aebd3a9241",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "87409886b3e6",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "111fc0a698bd",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "20fc8143b601",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "55433a38b59d",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "532dd6a4f601",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "X",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "3c2e80e41540",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3ea2586ddfe4",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "51cca1df9efe",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495328108d97",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "247202049b5f",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4b474b236f7d",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4cd03737249b",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "bcb336b7df7f",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "0963fdd1881b",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e246a2f8d21e",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fbce08042a0f",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8343036cb24e",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "97b6ebe48097",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2db6bbda2978",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08694c4c7522",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3e1e93232679",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9019342788f6",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495e0a23813e",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e965974c5a64",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6b33e09d328d",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c6a8df3a25c",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6578e4cf86a6",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d1861209225c",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4802758f3201",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "25430829c2a7",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e4e2cf9c0e1a",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9c9f4c3080bf",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14433bd3bd50",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e882aed90765",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2513cba0585d",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b0cf6d90dedb",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9e0add0fdba2",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "90bfd562eda2",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "31cc9aa574b3",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9126dae0c8e1",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "61c3f2f2b93e",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1b66988373e0",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9f2db15d3357",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "26ec4cc7374f",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d8ca191c87b0",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "17c0344a20e9",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9164b0eba84e",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5a59caca9ca",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "47a005a6b502",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7eb613e85cde",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "16c7449ab5f2",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fc22bdef2ad3",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a2b53b49324f",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "Z",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "cd9e993dca34",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "94b538d79460",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d59720cfc674",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a35d0e068636",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6a12350cd66e",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "X",
+          "failure_mode": "fallback_to_rule1"
+        },
+        {
+          "pair_id": "aeb68ef17fb4",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "edaa2718842b",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "567b501986ee",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fcb826770838",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f217c82e916b",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8c42a2eae302",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d7c5e5528d13",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "739492a2a9af",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4f5d8e6a0a16",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9a1a15a31d20",
+          "prompt_key": "prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1abeb69f1871",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "928c09223d5d",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "714d37a64754",
+          "prompt_key": "prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "72f8606fca43",
+          "prompt_key": "prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        }
+      ],
+      "no_switch_records": [
+        {
+          "pair_id": "09afbe03ce44",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "602fb95741d0",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8d6f216b551a",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1bfe478d45f5",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "ffae16b3b7aa",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7e2d09ac9c61",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14a80e325bef",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b25284086745",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08b646c4d730",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f7d347421009",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "59f16908024f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "166d33d1c8ce",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0fc0e695f637",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e2b3fe3af8d5",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7dbeab972fa3",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d06f352d98c7",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f0749cf46013",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5aebd3a9241",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "87409886b3e6",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "111fc0a698bd",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "20fc8143b601",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "55433a38b59d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "532dd6a4f601",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c2e80e41540",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3ea2586ddfe4",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "51cca1df9efe",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495328108d97",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "247202049b5f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4b474b236f7d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4cd03737249b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "bcb336b7df7f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "0963fdd1881b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e246a2f8d21e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fbce08042a0f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8343036cb24e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "97b6ebe48097",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2db6bbda2978",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "08694c4c7522",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3e1e93232679",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9019342788f6",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "495e0a23813e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e965974c5a64",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6b33e09d328d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "3c6a8df3a25c",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6578e4cf86a6",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d1861209225c",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4802758f3201",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "25430829c2a7",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e4e2cf9c0e1a",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9c9f4c3080bf",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "14433bd3bd50",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "e882aed90765",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "2513cba0585d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "b0cf6d90dedb",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9e0add0fdba2",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "90bfd562eda2",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "31cc9aa574b3",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9126dae0c8e1",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "61c3f2f2b93e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1b66988373e0",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9f2db15d3357",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "26ec4cc7374f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d8ca191c87b0",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "17c0344a20e9",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9164b0eba84e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a5a59caca9ca",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "47a005a6b502",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "7eb613e85cde",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "16c7449ab5f2",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fc22bdef2ad3",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a2b53b49324f",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "cd9e993dca34",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "94b538d79460",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d59720cfc674",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "a35d0e068636",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "6a12350cd66e",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "aeb68ef17fb4",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "edaa2718842b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "567b501986ee",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "fcb826770838",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "f217c82e916b",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "8c42a2eae302",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "d7c5e5528d13",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "739492a2a9af",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "4f5d8e6a0a16",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "9a1a15a31d20",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "1abeb69f1871",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "928c09223d5d",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Y",
+          "parsed": "Y",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "714d37a64754",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "X",
+          "parsed": "X",
+          "failure_mode": "correct"
+        },
+        {
+          "pair_id": "72f8606fca43",
+          "prompt_key": "controls.same_rule_prompt",
+          "expected": "Z",
+          "parsed": "Z",
+          "failure_mode": "correct"
+        }
+      ]
+    }
+  },
+  "most_necessary_candidate_on_switch": {
+    "candidate": "L23_attn_out",
+    "accuracy_drop_vs_baseline": 0.15555555555555556,
+    "dominant_failure_mode": "fallback_to_rule1"
+  }
+}

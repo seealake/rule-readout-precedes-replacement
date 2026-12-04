@@ -1,0 +1,18 @@
+{
+  "writer_layer": 23,
+  "heads": [
+    3,
+    0
+  ],
+  "num_attention_heads": 8,
+  "head_dim": 256,
+  "projection_input_dim": 2048,
+  "projection_output_dim": 2560,
+  "hook": "self_attn.o_proj.forward_pre_hook",
+  "receiver_window": "answer_start_through_prompt_end",
+  "head_cache_space": "selected_pre_o_proj_head_inputs",
+  "trajectory_positions": [
+    "marker",
+    "final_prompt"
+  ]
+}

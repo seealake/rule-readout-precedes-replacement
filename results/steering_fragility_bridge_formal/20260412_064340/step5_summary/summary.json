@@ -1,0 +1,40 @@
+{
+  "synthetic_reference": {
+    "sources": {
+      "step18": "results/phase4_related_work/20260411_full/step18_function_vector_vs_pca/gemma3_4b_it_summary.json",
+      "followup": "results/phase4_followups/20260411_full_followup/summary.json"
+    },
+    "best_method": {
+      "layer": 24,
+      "pca_rank2_flip_to_cf_rate": 0.362962962962963,
+      "whole_residual_flip_to_cf_rate": 0.7962962962962963
+    },
+    "wrong_layer": {
+      "source_layer": 23,
+      "layer_24": 0.2222222222222222,
+      "layer_26": 0.1111111111111111,
+      "layer_29": 0.03333333333333333
+    },
+    "wrong_direction": {
+      "fv_constant_flip_to_cf_rate": 0.0,
+      "best_scan_angle_deg": 90.0,
+      "best_scan_flip_to_cf_rate": 0.15555555555555556,
+      "fv_overlap_projection_ratio": 0.9503643625835743
+    },
+    "wrong_subspace": {
+      "probe_layer": 9,
+      "probe_flip_to_cf_rate": 0.0,
+      "projection_ratio": 6.3196671221434075e-06
+    }
+  },
+  "baseline_gate_pass": true,
+  "best_steering_layer": 26,
+  "best_mean_vector_flip_to_cf_rate": 0.9888888888888889,
+  "best_whole_residual_flip_to_cf_rate": 0.9888888888888889,
+  "best_pca_rank2_flip_to_cf_rate": 0.0,
+  "fv_constant_flip_to_cf_rate": 0.9888888888888889,
+  "best_scan_angle_deg": 0.0,
+  "best_scan_flip_to_cf_rate": 0.0,
+  "readout_check_triggered": true,
+  "claim": "Steering on the naturalistic agree/disagree task is concentrated in a late-layer window, drops for early readable-but-ineffective probe directions, and can favor the raw mean-difference vector over the PCA plane recovered from paired deltas."
+}

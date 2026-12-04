@@ -1,0 +1,56 @@
+{
+  "identity": "a7e14fa21cd954a47bdb6a677022ad58ef060362ab9d67c4636982c2b93127f2",
+  "config": {
+    "base_config": "configs/experiment/rebuttal.yaml",
+    "model": "gemma3_4b_it",
+    "output_dir": "results/rebuttal_v1/gemma3_4b_it/bridge",
+    "cache_dir": "../SAE_results/rebuttal_v1/gemma3_4b_it/bridge",
+    "early_layers": [
+      17,
+      22
+    ],
+    "source_positions": [
+      "marker",
+      "answer_window"
+    ],
+    "writer_layer": 23,
+    "target_head": 3,
+    "control_head": 0,
+    "trajectory_layers": [
+      17,
+      20,
+      22,
+      23,
+      29,
+      33
+    ],
+    "batch_size": 8,
+    "bootstrap_samples": 5000,
+    "bootstrap_seed": 2026,
+    "baseline_logprob_atol": 0.125,
+    "identity_logprob_atol": 1e-05,
+    "projection_relative_tolerance": 0.01,
+    "validation_indices": [
+      0,
+      135,
+      269
+    ],
+    "seeds": [
+      42,
+      123,
+      777
+    ]
+  },
+  "execution": {
+    "max_new_tokens": 8,
+    "dtype": "bfloat16",
+    "attention": "sdpa"
+  },
+  "source_cache": "/root/autodl-tmp/SAE_results/rebuttal_v1/gemma3_4b_it",
+  "cache_identity": "302c9e31cabf00770e993ddc07669add674021af386033f2a832fea8b8cd4482",
+  "source_sha256": {
+    "/root/autodl-tmp/SAE/scripts/run_rebuttal_bridge.py": "c7ca4cc44b930e138730b959ce5b9129a583a74eb76e52083118e2cede181581",
+    "scripts/run_rebuttal.py": "5c6fa536314e1d16e62983fe3bf19b66b9455d02e4e81e1563fb865d0d46a103",
+    "src/models/hf_wrapper.py": "6bfd9c6f7c77d48373248fba836a0a0f5e6abe884cfc2f263d90e382b7fbce37"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "identity": "930f6ea3ca77917b649a3e4fa2c9e536dd67e3cbec961b718be1221c73775204",
+  "source": {
+    "source": "tied_embeddings",
+    "tensor_key": "language_model.model.embed_tokens.weight",
+    "shard": "model-00001-of-00002.safetensors",
+    "matrix_shape": [
+      262208,
+      2560
+    ],
+    "token_ids": [
+      236917,
+      236874,
+      236953
+    ],
+    "tie_word_embeddings": true,
+    "rows_sha256": "85d7bff0defdea5fc2b1ead4dd4a544bcb28b9de50b52a8be968c00495a43f9d"
+  },
+  "rank": 2,
+  "overlap": {
+    "paired_svd": {
+      "mean_squared_overlap": 0.1235475018620491,
+      "principal_angles_degrees": [
+        67.89640808105469,
+        71.04546356201172
+      ]
+    },
+    "answer_centroids": {
+      "mean_squared_overlap": 0.12237919121980667,
+      "principal_angles_degrees": [
+        68.02970123291016,
+        71.112548828125
+      ]
+    }
+  }
+}

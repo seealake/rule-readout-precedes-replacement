@@ -1,0 +1,38 @@
+[
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "direction": "ruleswitch_rank2_to_task",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 42,
+    "direction": "task_mean-vector_to_ruleswitch",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "direction": "ruleswitch_rank2_to_task",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 123,
+    "direction": "task_mean-vector_to_ruleswitch",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "direction": "ruleswitch_rank2_to_task",
+    "flip_to_cf_rate": 0.0
+  },
+  {
+    "task": "persona_rule_conflict",
+    "seed": 777,
+    "direction": "task_mean-vector_to_ruleswitch",
+    "flip_to_cf_rate": 0.0
+  }
+]

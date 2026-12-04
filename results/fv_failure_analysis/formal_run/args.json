@@ -1,0 +1,13 @@
+{
+  "direction3_bundle": "results/direction3_linear_ceiling/20260412_093331",
+  "direction3_subdir": "c3_1_rank_sweep",
+  "output_root": "results/fv_failure_analysis",
+  "output_dir": "results/fv_failure_analysis/formal_run",
+  "model_config": "gemma3_4b_it",
+  "target_layer": 23,
+  "seed_list": "42,123,777",
+  "batch_size": 8,
+  "angles": "0,15,30,45,60,75,90,105,120,135,150,165,180",
+  "bootstrap_samples": 5000,
+  "smoke": false
+}

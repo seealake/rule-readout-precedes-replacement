@@ -1,0 +1,14 @@
+{
+  "model_config": "phi3_mini_4k_instruct",
+  "direction3_bundle": "results/direction3_linear_ceiling/20260412_093331",
+  "direction3_subdir": "c3_1_rank_sweep",
+  "output_root": "results/mistral_minimal_replication",
+  "output_dir": "results/olmo2_replication/formal_gate_first_local_retry/phi3_mini_4k_instruct/full_replication",
+  "seed_list": "42,123,777",
+  "batch_size": 2,
+  "rank_grid": "1,2,4,8,16,32",
+  "readout_threshold": 0.95,
+  "behavior_threshold": 0.75,
+  "bootstrap_samples": 5000,
+  "smoke": false
+}

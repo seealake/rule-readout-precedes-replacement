@@ -1,0 +1,7 @@
+source_family,target_task,flip_to_cf_rate,n_seeds,pooled_n
+ruleswitch_rank2,ruleswitch,0.5666666666666667,3,270
+ruleswitch_rank2,agree_disagree,0.0,1,90
+ruleswitch_rank2,ioi,0.007407407407407408,3,270
+agree_mean_vector,ruleswitch,0.007407407407407408,3,270
+agree_mean_vector,agree_disagree,0.9888888888888889,1,90
+agree_mean_vector,ioi,0.16666666666666666,3,270

@@ -1,0 +1,21 @@
+model_name: phi3_mini_4k_instruct
+hf_model_id: "microsoft/Phi-3-mini-4k-instruct"
+
+architecture:
+  num_layers: 32
+
+loading:
+  dtype: bfloat16
+  device_map: auto
+  load_in_8bit: false
+
+generation:
+  temperature: 0.0
+  max_new_tokens: 8
+  do_sample: false
+
+core_replication:
+  phase_a_layers: [0, 4, 8, 12, 16, 20, 24, 28, 31]
+  phase_a_relative_depths: [0.0, 0.12, 0.25, 0.38, 0.50, 0.62, 0.75, 0.88, 0.97]
+  probe_layers: [8, 16, 20, 24, 28, 31]
+  probe_relative_depths: [0.25, 0.50, 0.62, 0.75, 0.88, 0.97]

@@ -1,0 +1,3 @@
+| arity | gate_status | fit_note | rule1_acc | rule2_acc | cf_output_changed_ratio | boundary_layer | effective_rank | fit_rank | flip_at_effective_rank | whole_residual_flip | same_r2_flip_rate | sub_ceiling_any |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 9x9 | pass | included | 1.000 [1.000, 1.000] | 0.967 [0.944, 0.978] | 0.867 [0.811, 0.900] | 23.00 [23.00, 23.00] | 8.00 [8.00, 8.00] | 8.00 [8.00, 8.00] | 0.659 [0.600, 0.722] | 0.811 [0.811, 0.811] | NA | True |

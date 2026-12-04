@@ -1,0 +1,25 @@
+{
+  "fv_norm": 14.248318672180176,
+  "mean_sample_norm": 1774.2371826171875,
+  "fv_norm_over_mean_sample_norm": 0.008030673019196955,
+  "mean_pairwise_cosine": 0.0023102634586393833,
+  "pc1_coefficients": {
+    "mean": -28.616954888237846,
+    "std": 1120.9867548478544,
+    "mean_abs": 896.2499904208713,
+    "cv": 39.17211873960087,
+    "positive_fraction": 0.5111111111111111,
+    "negative_fraction": 0.4888888888888889
+  },
+  "pc2_coefficients": {
+    "mean": -145.59698056379955,
+    "std": 1380.9070196450425,
+    "mean_abs": 1088.684003827307,
+    "cv": 9.484448195956501,
+    "positive_fraction": 0.4222222222222222,
+    "negative_fraction": 0.5777777777777777
+  },
+  "test_plane_norm_mean": 1544.3463134765625,
+  "test_full_norm_mean": 1774.2371826171875,
+  "whole_residual_flip_to_cf_rate": 0.7666666666666667
+}

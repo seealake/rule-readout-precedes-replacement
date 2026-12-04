@@ -1,0 +1,12 @@
+{
+  "models": "qwen25_3b_instruct",
+  "seed_list": "42,123,777",
+  "train_pool": 990,
+  "test_samples": 90,
+  "batch_size": 4,
+  "bootstrap_samples": 5000,
+  "output_root": "results/interface_invariance",
+  "output_dir": "results/qwen_mechanism/20260418_stageb_formal/qwen_interface_mini_sweep",
+  "smoke": false,
+  "variants": "output,switch_natural,blank_line,multi_switch"
+}

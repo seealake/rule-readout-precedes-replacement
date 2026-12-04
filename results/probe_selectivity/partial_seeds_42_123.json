@@ -1,0 +1,226 @@
+{
+  "note": "Experiment A partial results. Seeds 42+123 complete (4B). Seed 777 and 12B pending.",
+  "model": "gemma3_4b_it",
+  "seed_42": {
+    "selectivity": {
+      "0": {
+        "rule_acc": 0.478,
+        "random_acc": 0.189,
+        "surface_acc": 0.589,
+        "input_acc": 1.0
+      },
+      "5": {
+        "rule_acc": 0.944,
+        "random_acc": 0.167,
+        "surface_acc": 0.689,
+        "input_acc": 1.0
+      },
+      "9": {
+        "rule_acc": 1.0,
+        "random_acc": 0.144,
+        "surface_acc": 0.589,
+        "input_acc": 1.0
+      },
+      "14": {
+        "rule_acc": 0.956,
+        "random_acc": 0.211,
+        "surface_acc": 0.822,
+        "input_acc": 1.0
+      },
+      "17": {
+        "rule_acc": 1.0,
+        "random_acc": 0.178,
+        "surface_acc": 0.811,
+        "input_acc": 1.0
+      },
+      "20": {
+        "rule_acc": 1.0,
+        "random_acc": 0.189,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      },
+      "22": {
+        "rule_acc": 1.0,
+        "random_acc": 0.133,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      },
+      "23": {
+        "rule_acc": 1.0,
+        "random_acc": 0.189,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      },
+      "24": {
+        "rule_acc": 1.0,
+        "random_acc": 0.167,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      },
+      "26": {
+        "rule_acc": 1.0,
+        "random_acc": 0.178,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      }
+    },
+    "conditional": {
+      "5": {
+        "base": 0.944,
+        "aug": 1.0,
+        "uplift": 0.056
+      },
+      "9": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "14": {
+        "base": 0.956,
+        "aug": 1.0,
+        "uplift": 0.044
+      },
+      "17": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "20": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "22": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "23": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "24": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "26": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      }
+    }
+  },
+  "seed_123": {
+    "selectivity": {
+      "0": {
+        "rule_acc": 0.511,
+        "random_acc": 0.156,
+        "surface_acc": 0.622,
+        "input_acc": 1.0
+      },
+      "5": {
+        "rule_acc": 0.944,
+        "random_acc": 0.089,
+        "surface_acc": 0.511,
+        "input_acc": 1.0
+      },
+      "9": {
+        "rule_acc": 1.0,
+        "random_acc": 0.133,
+        "surface_acc": 0.511,
+        "input_acc": 1.0
+      },
+      "14": {
+        "rule_acc": 1.0,
+        "random_acc": 0.167,
+        "surface_acc": 0.767,
+        "input_acc": 1.0
+      },
+      "17": {
+        "rule_acc": 1.0,
+        "random_acc": 0.1,
+        "surface_acc": 0.811,
+        "input_acc": 1.0
+      },
+      "20": {
+        "rule_acc": 1.0,
+        "random_acc": 0.111,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      },
+      "22": {
+        "rule_acc": 1.0,
+        "random_acc": 0.133,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      },
+      "23": {
+        "rule_acc": 1.0,
+        "random_acc": 0.111,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      },
+      "24": {
+        "rule_acc": 0.989,
+        "random_acc": 0.144,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      },
+      "26": {
+        "rule_acc": 0.978,
+        "random_acc": 0.144,
+        "surface_acc": 1.0,
+        "input_acc": 1.0
+      }
+    },
+    "conditional": {
+      "5": {
+        "base": 0.944,
+        "aug": 1.0,
+        "uplift": 0.056
+      },
+      "9": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "14": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "17": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "20": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "22": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "23": {
+        "base": 1.0,
+        "aug": 1.0,
+        "uplift": 0.0
+      },
+      "24": {
+        "base": 0.989,
+        "aug": 1.0,
+        "uplift": 0.011
+      },
+      "26": {
+        "base": 0.978,
+        "aug": 0.978,
+        "uplift": 0.0
+      }
+    }
+  }
+}

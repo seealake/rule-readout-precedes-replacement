@@ -1,0 +1,7 @@
+{
+  "name": "gemma3_4b_it",
+  "repo": "google/gemma-3-4b-it",
+  "revision": "093f9f388b31de276ce2de164bdc2081324b9767",
+  "snapshot": "/root/autodl-tmp/huggingface/hub/models--google--gemma-3-4b-it/snapshots/093f9f388b31de276ce2de164bdc2081324b9767",
+  "seconds": 740.4783960562199
+}

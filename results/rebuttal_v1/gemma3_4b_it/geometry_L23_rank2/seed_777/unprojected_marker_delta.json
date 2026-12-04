@@ -1,0 +1,3293 @@
+{
+  "identity": "2ca0ecbd8f2ccaab7c2d64ec1c7f788ab2ebd1c24b30ed34dceec09d95a2b455",
+  "records": {
+    "1:28": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -7.426462980220094e-05,
+        -11.75007438659668,
+        -9.62507438659668
+      ],
+      "base_index": 1,
+      "cf_index": 28,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.625000121966877,
+      "margin_change": 29.124999168293016,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2859.281982421875,
+      "pca_projected_delta_norm": 2704.70458984375,
+      "delta_norm": 2859.281982421875,
+      "norm_scale": 1.0
+    },
+    "5:23": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -9.536738616588991e-07,
+        -14.750000953674316,
+        -14.250000953674316
+      ],
+      "base_index": 5,
+      "cf_index": 23,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 14.750000000000455,
+      "margin_change": 41.250000000000455,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2250.4892578125,
+      "pca_projected_delta_norm": 1994.3948974609375,
+      "delta_norm": 2250.4892578125,
+      "norm_scale": 1.0
+    },
+    "6:15": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -9.875051498413086,
+        -5.1973900554003194e-05,
+        -18.000051498413086
+      ],
+      "base_index": 6,
+      "cf_index": 15,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 9.874999524512532,
+      "margin_change": 26.125000001355147,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2609.85546875,
+      "pca_projected_delta_norm": 2463.701171875,
+      "delta_norm": 2609.85546875,
+      "norm_scale": 1.0
+    },
+    "10:1": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.625004768371582,
+        -14.250004768371582,
+        -4.6491513785440475e-06
+      ],
+      "base_index": 10,
+      "cf_index": 1,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.625000119220203,
+      "margin_change": 29.999999642385774,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2953.639892578125,
+      "pca_projected_delta_norm": 2803.7939453125,
+      "delta_norm": 2953.639892578125,
+      "norm_scale": 1.0
+    },
+    "14:23": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0004306104383431375,
+        -21.125431060791016,
+        -7.750430583953857
+      ],
+      "base_index": 14,
+      "cf_index": 23,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 7.749999973515514,
+      "margin_change": 35.249999973515514,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2059.710205078125,
+      "pca_projected_delta_norm": 1890.6053466796875,
+      "delta_norm": 2059.710205078125,
+      "norm_scale": 1.0
+    },
+    "15:6": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -4.768370445162873e-07,
+        -17.125,
+        -15.5
+      ],
+      "base_index": 15,
+      "cf_index": 6,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 17.124999523162955,
+      "margin_change": 29.874999523167048,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2609.85546875,
+      "pca_projected_delta_norm": 2463.701171875,
+      "delta_norm": 2609.85546875,
+      "norm_scale": 1.0
+    },
+    "19:37": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.750003814697266,
+        -3.576272320060525e-06,
+        -13.125003814697266
+      ],
+      "base_index": 19,
+      "cf_index": 37,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 13.125000238424946,
+      "margin_change": 28.625000000006395,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2581.9384765625,
+      "pca_projected_delta_norm": 2319.458740234375,
+      "delta_norm": 2581.9384765625,
+      "norm_scale": 1.0
+    },
+    "23:32": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -14.250000953674316,
+        -17.75,
+        -7.152555099310121e-07
+      ],
+      "base_index": 23,
+      "cf_index": 32,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": -3.4999990463256836,
+      "margin_change": 16.75000178813991,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1947.0029296875,
+      "pca_projected_delta_norm": 1755.9501953125,
+      "delta_norm": 1947.0029296875,
+      "norm_scale": 1.0
+    },
+    "24:6": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -5.960462772236497e-07,
+        -17.875,
+        -15.875000953674316
+      ],
+      "base_index": 24,
+      "cf_index": 6,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 17.874999403953723,
+      "margin_change": 28.874998927256627,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2747.677490234375,
+      "pca_projected_delta_norm": 2626.56640625,
+      "delta_norm": 2747.677490234375,
+      "norm_scale": 1.0
+    },
+    "28:19": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.000019073486328,
+        -12.750019073486328,
+        -1.9550132492440753e-05
+      ],
+      "base_index": 28,
+      "cf_index": 19,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.999999523353836,
+      "margin_change": 27.87499868888915,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2727.712158203125,
+      "pca_projected_delta_norm": 2623.598388671875,
+      "delta_norm": 2727.712158203125,
+      "norm_scale": 1.0
+    },
+    "32:41": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -2.145764938177308e-06,
+        -13.750001907348633,
+        -13.750001907348633
+      ],
+      "base_index": 32,
+      "cf_index": 41,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.749999761583695,
+      "margin_change": 41.24999964237441,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1605.2772216796875,
+      "pca_projected_delta_norm": 1459.28857421875,
+      "delta_norm": 1605.2772216796875,
+      "norm_scale": 1.0
+    },
+    "33:15": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -14.625000953674316,
+        -1.1920922133867862e-06,
+        -15.125000953674316
+      ],
+      "base_index": 33,
+      "cf_index": 15,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 15.124999761582103,
+      "margin_change": 32.1249995231658,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2952.222900390625,
+      "pca_projected_delta_norm": 2852.604248046875,
+      "delta_norm": 2952.222900390625,
+      "norm_scale": 1.0
+    },
+    "37:19": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -23.50007438659668,
+        -9.50007438659668,
+        -7.486063259420916e-05
+      ],
+      "base_index": 37,
+      "cf_index": 19,
+      "group_key": [
+        "5f1f49fd",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 9.499999525964085,
+      "margin_change": 29.874999406754803,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2581.9384765625,
+      "pca_projected_delta_norm": 2319.458740234375,
+      "delta_norm": 2581.9384765625,
+      "norm_scale": 1.0
+    },
+    "41:23": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -2.3841855067985307e-07,
+        -19.5,
+        -15.5
+      ],
+      "base_index": 41,
+      "cf_index": 23,
+      "group_key": [
+        "5f1f49fd",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 640.0372314453125,
+      "pca_projected_delta_norm": 336.5024719238281,
+      "delta_norm": 640.0372314453125,
+      "norm_scale": 1.0
+    },
+    "42:6": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -4.768360213347478e-06,
+        -15.750004768371582,
+        -13.750004768371582
+      ],
+      "base_index": 42,
+      "cf_index": 6,
+      "group_key": [
+        "5f1f49fd",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.750000000011369,
+      "margin_change": 28.25000000001546,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2781.589599609375,
+      "pca_projected_delta_norm": 2617.83251953125,
+      "delta_norm": 2781.589599609375,
+      "norm_scale": 1.0
+    },
+    "46:55": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -2.622600959512056e-06,
+        -13.12500286102295,
+        -14.37500286102295
+      ],
+      "base_index": 46,
+      "cf_index": 55,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.12500023842199,
+      "margin_change": 31.500000953682502,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3151.895751953125,
+      "pca_projected_delta_norm": 3017.27734375,
+      "delta_norm": 3151.895751953125,
+      "norm_scale": 1.0
+    },
+    "52:61": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -8.106198947643861e-06,
+        -11.875007629394531,
+        -13.875007629394531
+      ],
+      "base_index": 52,
+      "cf_index": 61,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.874999523195584,
+      "margin_change": 32.499998927149306,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3463.58251953125,
+      "pca_projected_delta_norm": 3247.93017578125,
+      "delta_norm": 3463.58251953125,
+      "norm_scale": 1.0
+    },
+    "53:71": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.6931549310684204,
+        -11.818155288696289,
+        -0.6931549310684204
+      ],
+      "base_index": 53,
+      "cf_index": 71,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 0.0,
+      "margin_change": 21.124999880790718,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1732.49755859375,
+      "pca_projected_delta_norm": 1586.5003662109375,
+      "delta_norm": 1732.49755859375,
+      "norm_scale": 1.0
+    },
+    "55:64": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -14.125000953674316,
+        -19.0,
+        -9.536738616588991e-07
+      ],
+      "base_index": 55,
+      "cf_index": 64,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 14.125000000000455,
+      "margin_change": 27.750000238420398,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3085.07958984375,
+      "pca_projected_delta_norm": 2816.953125,
+      "delta_norm": 3085.07958984375,
+      "norm_scale": 1.0
+    },
+    "61:88": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -18.25,
+        -1.1920928244535389e-07,
+        -16.5
+      ],
+      "base_index": 61,
+      "cf_index": 88,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 18.249999880790718,
+      "margin_change": 33.62499952316535,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3600.23486328125,
+      "pca_projected_delta_norm": 3438.761474609375,
+      "delta_norm": 3600.23486328125,
+      "norm_scale": 1.0
+    },
+    "62:89": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -5.255234241485596,
+        -14.880233764648438,
+        -0.005234109237790108
+      ],
+      "base_index": 62,
+      "cf_index": 89,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": -5.250000132247806,
+      "margin_change": 16.624999867752194,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1494.3841552734375,
+      "pca_projected_delta_norm": 1359.9080810546875,
+      "delta_norm": 1494.3841552734375,
+      "norm_scale": 1.0
+    },
+    "64:73": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -9.619726915843785e-05,
+        -17.62509536743164,
+        -9.250096321105957
+      ],
+      "base_index": 64,
+      "cf_index": 73,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.250000123836799,
+      "margin_change": 32.1250001238368,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2683.110595703125,
+      "pca_projected_delta_norm": 2386.476806640625,
+      "delta_norm": 2683.110595703125,
+      "norm_scale": 1.0
+    },
+    "70:61": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -2.861018856492592e-06,
+        -15.87500286102295,
+        -13.12500286102295
+      ],
+      "base_index": 70,
+      "cf_index": 61,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 13.125000000004093,
+      "margin_change": 35.99999988079481,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3613.825439453125,
+      "pca_projected_delta_norm": 3443.577392578125,
+      "delta_norm": 3613.825439453125,
+      "norm_scale": 1.0
+    },
+    "71:89": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -2.3841830625315197e-06,
+        -13.375001907348633,
+        -15.375001907348633
+      ],
+      "base_index": 71,
+      "cf_index": 89,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 534.666015625,
+      "pca_projected_delta_norm": 201.14523315429688,
+      "delta_norm": 534.666015625,
+      "norm_scale": 1.0
+    },
+    "73:82": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -15.125,
+        -4.768370445162873e-07,
+        -16.0
+      ],
+      "base_index": 73,
+      "cf_index": 82,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 15.124999523162955,
+      "margin_change": 31.999999403955712,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2917.628662109375,
+      "pca_projected_delta_norm": 2851.53759765625,
+      "delta_norm": 2917.628662109375,
+      "norm_scale": 1.0
+    },
+    "79:88": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.5,
+        0.0,
+        -17.375
+      ],
+      "base_index": 79,
+      "cf_index": 88,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 17.5,
+      "margin_change": 33.62499964237463,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3347.51123046875,
+      "pca_projected_delta_norm": 3209.863037109375,
+      "delta_norm": 3347.51123046875,
+      "norm_scale": 1.0
+    },
+    "80:53": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -15.349077224731445,
+        -0.9740772843360901,
+        -0.4740772843360901
+      ],
+      "base_index": 80,
+      "cf_index": 53,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 0.5,
+      "margin_change": 14.124999523163865,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1645.5504150390625,
+      "pca_projected_delta_norm": 1502.9813232421875,
+      "delta_norm": 1645.5504150390625,
+      "norm_scale": 1.0
+    },
+    "82:55": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -1.7881377516459906e-06,
+        -16.875001907348633,
+        -13.250001907348633
+      ],
+      "base_index": 82,
+      "cf_index": 55,
+      "group_key": [
+        "e3dacefa",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 16.87500011921088,
+      "margin_change": 38.25000059604906,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3169.05908203125,
+      "pca_projected_delta_norm": 3102.625244140625,
+      "delta_norm": 3169.05908203125,
+      "norm_scale": 1.0
+    },
+    "88:52": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -21.5,
+        -1.1920928244535389e-07,
+        -16.25
+      ],
+      "base_index": 88,
+      "cf_index": 52,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 702.7633666992188,
+      "pca_projected_delta_norm": 217.7898406982422,
+      "delta_norm": 702.7633666992188,
+      "norm_scale": 1.0
+    },
+    "89:80": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0040800669230520725,
+        -5.504080295562744,
+        -15.129079818725586
+      ],
+      "base_index": 89,
+      "cf_index": 80,
+      "group_key": [
+        "e3dacefa",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": -5.500000228639692,
+      "margin_change": 8.624999294524173,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1681.9891357421875,
+      "pca_projected_delta_norm": 1545.2119140625,
+      "delta_norm": 1681.9891357421875,
+      "norm_scale": 1.0
+    },
+    "94:130": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -15.25,
+        -3.576278118089249e-07,
+        -16.25
+      ],
+      "base_index": 94,
+      "cf_index": 130,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 438.3265380859375,
+      "pca_projected_delta_norm": 199.00091552734375,
+      "delta_norm": 438.3265380859375,
+      "norm_scale": 1.0
+    },
+    "96:123": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -10.875024795532227,
+        -13.000024795532227,
+        -2.47952248173533e-05
+      ],
+      "base_index": 96,
+      "cf_index": 123,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 10.87500000030741,
+      "margin_change": 25.37499952348935,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2638.07373046875,
+      "pca_projected_delta_norm": 2537.6591796875,
+      "delta_norm": 2638.07373046875,
+      "norm_scale": 1.0
+    },
+    "97:133": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -18.125,
+        0.0,
+        -20.375
+      ],
+      "base_index": 97,
+      "cf_index": 133,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 682.1408081054688,
+      "pca_projected_delta_norm": 402.4156494140625,
+      "delta_norm": 682.1408081054688,
+      "norm_scale": 1.0
+    },
+    "103:112": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.125,
+        -16.125,
+        -2.3841855067985307e-07
+      ],
+      "base_index": 103,
+      "cf_index": 112,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 466.42352294921875,
+      "pca_projected_delta_norm": 48.31526565551758,
+      "delta_norm": 466.42352294921875,
+      "norm_scale": 1.0
+    },
+    "105:132": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -13.500007629394531,
+        -12.000007629394531,
+        -7.748573807475623e-06
+      ],
+      "base_index": 105,
+      "cf_index": 132,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 13.499999880820724,
+      "margin_change": 27.999999523201495,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2605.466064453125,
+      "pca_projected_delta_norm": 2458.525390625,
+      "delta_norm": 2605.466064453125,
+      "norm_scale": 1.0
+    },
+    "106:124": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -9.727005090098828e-05,
+        -15.000097274780273,
+        -9.250097274780273
+      ],
+      "base_index": 106,
+      "cf_index": 124,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 9.250000004729372,
+      "margin_change": 23.999999527892328,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2540.192138671875,
+      "pca_projected_delta_norm": 2168.83642578125,
+      "delta_norm": 2540.192138671875,
+      "norm_scale": 1.0
+    },
+    "112:121": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -10.875019073486328,
+        -16.250019073486328,
+        -1.9430925021879375e-05
+      ],
+      "base_index": 112,
+      "cf_index": 121,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": -10.874999642561306,
+      "margin_change": 5.500000119020143,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1042.123291015625,
+      "pca_projected_delta_norm": 873.1475219726562,
+      "delta_norm": 1042.123291015625,
+      "norm_scale": 1.0
+    },
+    "114:105": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -1.6689286894688848e-06,
+        -14.625001907348633,
+        -15.500001907348633
+      ],
+      "base_index": 114,
+      "cf_index": 105,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 14.625000238419943,
+      "margin_change": 33.00000000000139,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2855.614501953125,
+      "pca_projected_delta_norm": 2748.9951171875,
+      "delta_norm": 2855.614501953125,
+      "norm_scale": 1.0
+    },
+    "115:133": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -15.625000953674316,
+        -5.960462772236497e-07,
+        -14.625000953674316
+      ],
+      "base_index": 115,
+      "cf_index": 133,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 14.62500035762804,
+      "margin_change": 31.50000083510548,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2797.7734375,
+      "pca_projected_delta_norm": 2686.848388671875,
+      "delta_norm": 2797.7734375,
+      "norm_scale": 1.0
+    },
+    "121:94": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -6.961580220377073e-05,
+        -9.625069618225098,
+        -13.125069618225098
+      ],
+      "base_index": 121,
+      "cf_index": 94,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": -9.625000002422894,
+      "margin_change": 4.7500003552145245,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1076.813232421875,
+      "pca_projected_delta_norm": 954.212158203125,
+      "delta_norm": 1076.813232421875,
+      "norm_scale": 1.0
+    },
+    "123:132": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -19.875001907348633,
+        -14.625001907348633,
+        -2.0265558760002023e-06
+      ],
+      "base_index": 123,
+      "cf_index": 132,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 523.68115234375,
+      "pca_projected_delta_norm": 331.24383544921875,
+      "delta_norm": 523.68115234375,
+      "norm_scale": 1.0
+    },
+    "124:106": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -0.9740821719169617,
+        -14.474081993103027,
+        -0.47408217191696167
+      ],
+      "base_index": 124,
+      "cf_index": 106,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 0.5,
+      "margin_change": 16.624999523162955,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2540.192138671875,
+      "pca_projected_delta_norm": 2168.83642578125,
+      "delta_norm": 2540.192138671875,
+      "norm_scale": 1.0
+    },
+    "130:121": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -13.250001907348633,
+        -1.9073468138230965e-06,
+        -16.750001907348633
+      ],
+      "base_index": 130,
+      "cf_index": 121,
+      "group_key": [
+        "5959adca",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": -13.250000000001819,
+      "margin_change": 1.7499999999986358,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1191.3133544921875,
+      "pca_projected_delta_norm": 1086.9603271484375,
+      "delta_norm": 1191.3133544921875,
+      "norm_scale": 1.0
+    },
+    "132:96": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -2.658331868587993e-05,
+        -12.12502670288086,
+        -11.87502670288086
+      ],
+      "base_index": 132,
+      "cf_index": 96,
+      "group_key": [
+        "5959adca",
+        "C",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.875000119562173,
+      "margin_change": 28.999999761936806,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2746.25830078125,
+      "pca_projected_delta_norm": 2621.973876953125,
+      "delta_norm": 2746.25830078125,
+      "norm_scale": 1.0
+    },
+    "133:106": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -0.8259441256523132,
+        -12.325943946838379,
+        -0.5759441256523132
+      ],
+      "base_index": 133,
+      "cf_index": 106,
+      "group_key": [
+        "5959adca",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.749999821186066,
+      "margin_change": 33.499999821186066,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2973.786376953125,
+      "pca_projected_delta_norm": 2913.886962890625,
+      "delta_norm": 2973.786376953125,
+      "norm_scale": 1.0
+    },
+    "137:155": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -14.5,
+        -23.125,
+        -4.768370445162873e-07
+      ],
+      "base_index": 137,
+      "cf_index": 155,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 489.76214599609375,
+      "pca_projected_delta_norm": 153.72549438476562,
+      "delta_norm": 489.76214599609375,
+      "norm_scale": 1.0
+    },
+    "139:157": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -5.5040788650512695,
+        -0.004078642465174198,
+        -15.50407886505127
+      ],
+      "base_index": 139,
+      "cf_index": 157,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": -5.500000222586095,
+      "margin_change": 12.375000373461262,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1902.4254150390625,
+      "pca_projected_delta_norm": 1803.2694091796875,
+      "delta_norm": 1902.4254150390625,
+      "norm_scale": 1.0
+    },
+    "140:167": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -5.515081405639648,
+        -0.015081546269357204,
+        -4.515081405639648
+      ],
+      "base_index": 140,
+      "cf_index": 167,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 4.499999859370291,
+      "margin_change": 28.99999985937029,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1793.541748046875,
+      "pca_projected_delta_norm": 1678.701416015625,
+      "delta_norm": 1793.541748046875,
+      "norm_scale": 1.0
+    },
+    "146:173": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -2.3841855067985307e-07,
+        -16.5,
+        -18.0
+      ],
+      "base_index": 146,
+      "cf_index": 173,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 16.49999976158145,
+      "margin_change": 32.99999964237217,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2181.9521484375,
+      "pca_projected_delta_norm": 1800.946533203125,
+      "delta_norm": 2181.9521484375,
+      "norm_scale": 1.0
+    },
+    "148:175": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -21.876171112060547,
+        -6.7511701583862305,
+        -0.0011701886542141438
+      ],
+      "base_index": 148,
+      "cf_index": 175,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": -6.749999969732016,
+      "margin_change": 12.624999911058701,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1472.7740478515625,
+      "pca_projected_delta_norm": 1281.6329345703125,
+      "delta_norm": 1472.7740478515625,
+      "norm_scale": 1.0
+    },
+    "149:176": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -1.1920928244535389e-07,
+        -16.375,
+        -18.5
+      ],
+      "base_index": 149,
+      "cf_index": 176,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 16.374999880790718,
+      "margin_change": 33.37499988079072,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1889.55029296875,
+      "pca_projected_delta_norm": 1628.5576171875,
+      "delta_norm": 1889.55029296875,
+      "norm_scale": 1.0
+    },
+    "155:137": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.875,
+        -22.125,
+        -1.1920928244535389e-07
+      ],
+      "base_index": 155,
+      "cf_index": 137,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 489.76214599609375,
+      "pca_projected_delta_norm": 153.72549438476562,
+      "delta_norm": 489.76214599609375,
+      "norm_scale": 1.0
+    },
+    "157:139": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0005564333405345678,
+        -7.500556468963623,
+        -12.750555992126465
+      ],
+      "base_index": 157,
+      "cf_index": 139,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": -7.5000000356230885,
+      "margin_change": 6.750000322019332,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1902.4254150390625,
+      "pca_projected_delta_norm": 1803.2694091796875,
+      "delta_norm": 1902.4254150390625,
+      "norm_scale": 1.0
+    },
+    "158:149": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -18.000003814697266,
+        -4.768360213347478e-06,
+        -12.250004768371582
+      ],
+      "base_index": 158,
+      "cf_index": 149,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 12.250000000011369,
+      "margin_change": 37.25000000001137,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1917.90625,
+      "pca_projected_delta_norm": 1784.267578125,
+      "delta_norm": 1917.90625,
+      "norm_scale": 1.0
+    },
+    "164:173": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -1.1920928244535389e-07,
+        -16.75,
+        -18.5
+      ],
+      "base_index": 164,
+      "cf_index": 173,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 16.749999880790718,
+      "margin_change": 11.499999869614847,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1722.5838623046875,
+      "pca_projected_delta_norm": 1310.5224609375,
+      "delta_norm": 1722.5838623046875,
+      "norm_scale": 1.0
+    },
+    "166:139": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0031791406217962503,
+        -5.75317907333374,
+        -13.503179550170898
+      ],
+      "base_index": 166,
+      "cf_index": 139,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": -5.749999932711944,
+      "margin_change": 10.74999982887175,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1673.98046875,
+      "pca_projected_delta_norm": 1609.4183349609375,
+      "delta_norm": 1673.98046875,
+      "norm_scale": 1.0
+    },
+    "167:149": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -16.5,
+        -1.1920928244535389e-07,
+        -24.125
+      ],
+      "base_index": 167,
+      "cf_index": 149,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Y",
+      "parsed_base": "Y",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 701.4658813476562,
+      "pca_projected_delta_norm": 362.9898681640625,
+      "delta_norm": 701.4658813476562,
+      "norm_scale": 1.0
+    },
+    "173:155": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -3.7732460498809814,
+        -17.39824676513672,
+        -0.023246029391884804
+      ],
+      "base_index": 173,
+      "cf_index": 155,
+      "group_key": [
+        "dc35d4d5",
+        "A",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 3.7500000204890966,
+      "margin_change": 21.624999901279814,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2201.61474609375,
+      "pca_projected_delta_norm": 1973.084716796875,
+      "delta_norm": 2201.61474609375,
+      "norm_scale": 1.0
+    },
+    "175:166": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -7.251045227050781,
+        -0.0010450384579598904,
+        -8.001045227050781
+      ],
+      "base_index": 175,
+      "cf_index": 166,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": -7.250000188592821,
+      "margin_change": 14.37499993061806,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1432.9901123046875,
+      "pca_projected_delta_norm": 1388.511474609375,
+      "delta_norm": 1432.9901123046875,
+      "norm_scale": 1.0
+    },
+    "176:149": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -0.0007098776986822486,
+        -7.2507100105285645,
+        -23.750709533691406
+      ],
+      "base_index": 176,
+      "cf_index": 149,
+      "group_key": [
+        "dc35d4d5",
+        "B",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": false,
+      "margin": -7.250000132829882,
+      "margin_change": 12.249999867170118,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1889.55029296875,
+      "pca_projected_delta_norm": 1628.5576171875,
+      "delta_norm": 1889.55029296875,
+      "norm_scale": 1.0
+    },
+    "183:219": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.500011444091797,
+        -14.750011444091797,
+        -1.1324817933200393e-05
+      ],
+      "base_index": 183,
+      "cf_index": 219,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.500000119273864,
+      "margin_change": 26.87500035769267,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2047.3077392578125,
+      "pca_projected_delta_norm": 1955.2728271484375,
+      "delta_norm": 2047.3077392578125,
+      "norm_scale": 1.0
+    },
+    "187:196": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.0,
+        -16.375,
+        -2.3841855067985307e-07
+      ],
+      "base_index": 187,
+      "cf_index": 196,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 16.37499976158145,
+      "margin_change": 33.7499995231629,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3279.002685546875,
+      "pca_projected_delta_norm": 3202.102783203125,
+      "delta_norm": 3279.002685546875,
+      "norm_scale": 1.0
+    },
+    "188:206": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -23.25,
+        -21.375,
+        0.0
+      ],
+      "base_index": 188,
+      "cf_index": 206,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 527.7310180664062,
+      "pca_projected_delta_norm": 187.7433624267578,
+      "delta_norm": 527.7310180664062,
+      "norm_scale": 1.0
+    },
+    "192:219": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -11.750009536743164,
+        -14.500009536743164,
+        -9.65590606938349e-06
+      ],
+      "base_index": 192,
+      "cf_index": 219,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 11.749999880837095,
+      "margin_change": 26.125000000047976,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2156.271484375,
+      "pca_projected_delta_norm": 2034.994384765625,
+      "delta_norm": 2156.271484375,
+      "norm_scale": 1.0
+    },
+    "196:205": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -8.4638240878121e-06,
+        -16.25000762939453,
+        -11.750008583068848
+      ],
+      "base_index": 196,
+      "cf_index": 205,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.75000011924476,
+      "margin_change": 29.750000000035477,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3312.83740234375,
+      "pca_projected_delta_norm": 3027.445068359375,
+      "delta_norm": 3312.83740234375,
+      "norm_scale": 1.0
+    },
+    "197:206": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.923587799072266,
+        -3.0485875606536865,
+        -0.048587556928396225
+      ],
+      "base_index": 197,
+      "cf_index": 206,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 3.0000000037252903,
+      "margin_change": 18.74999976530674,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1798.1348876953125,
+      "pca_projected_delta_norm": 1666.4801025390625,
+      "delta_norm": 1798.1348876953125,
+      "norm_scale": 1.0
+    },
+    "201:219": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -22.25,
+        -17.625,
+        0.0
+      ],
+      "base_index": 201,
+      "cf_index": 219,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 17.625,
+      "margin_change": 32.74999964237219,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2243.54638671875,
+      "pca_projected_delta_norm": 1988.4481201171875,
+      "delta_norm": 2243.54638671875,
+      "norm_scale": 1.0
+    },
+    "205:196": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -13.750001907348633,
+        -17.250001907348633,
+        -1.6689286894688848e-06
+      ],
+      "base_index": 205,
+      "cf_index": 196,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 13.750000238419943,
+      "margin_change": 29.62500047683875,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3312.83740234375,
+      "pca_projected_delta_norm": 3027.445068359375,
+      "delta_norm": 3312.83740234375,
+      "norm_scale": 1.0
+    },
+    "206:224": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -8.000335693359375,
+        -14.500335693359375,
+        -0.0003358753747306764
+      ],
+      "base_index": 206,
+      "cf_index": 224,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": -7.999999817984644,
+      "margin_change": 16.625000182015356,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 1574.6429443359375,
+      "pca_projected_delta_norm": 1447.89306640625,
+      "delta_norm": 1574.6429443359375,
+      "norm_scale": 1.0
+    },
+    "210:183": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -1.1920928244535389e-07,
+        -18.25,
+        -16.125
+      ],
+      "base_index": 210,
+      "cf_index": 183,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 18.249999880790718,
+      "margin_change": 37.74999964237217,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2794.600341796875,
+      "pca_projected_delta_norm": 2578.71875,
+      "delta_norm": 2794.600341796875,
+      "norm_scale": 1.0
+    },
+    "214:196": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.75,
+        -18.875,
+        -4.768370445162873e-07
+      ],
+      "base_index": 214,
+      "cf_index": 196,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 436.0144348144531,
+      "pca_projected_delta_norm": 6.417160511016846,
+      "delta_norm": 436.0144348144531,
+      "norm_scale": 1.0
+    },
+    "215:224": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -1.9073468138230965e-06,
+        -13.500001907348633,
+        -15.625001907348633
+      ],
+      "base_index": 215,
+      "cf_index": 224,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 634.9254150390625,
+      "pca_projected_delta_norm": 422.5194396972656,
+      "delta_norm": 634.9254150390625,
+      "norm_scale": 1.0
+    },
+    "219:201": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -18.380233764648438,
+        -0.0052339909598231316,
+        -5.2552337646484375
+      ],
+      "base_index": 219,
+      "cf_index": 201,
+      "group_key": [
+        "4572bcbe",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 5.249999773688614,
+      "margin_change": 22.999999058433104,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2243.54638671875,
+      "pca_projected_delta_norm": 1988.4481201171875,
+      "delta_norm": 2243.54638671875,
+      "norm_scale": 1.0
+    },
+    "223:196": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -14.625000953674316,
+        -15.875000953674316,
+        -7.152555099310121e-07
+      ],
+      "base_index": 223,
+      "cf_index": 196,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 15.875000238418806,
+      "margin_change": 36.37500023841881,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3237.667724609375,
+      "pca_projected_delta_norm": 3111.044189453125,
+      "delta_norm": 3237.667724609375,
+      "norm_scale": 1.0
+    },
+    "224:215": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -8.344646857949556e-07,
+        -14.625000953674316,
+        -15.375000953674316
+      ],
+      "base_index": 224,
+      "cf_index": 215,
+      "group_key": [
+        "4572bcbe",
+        "C",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 634.9254150390625,
+      "pca_projected_delta_norm": 422.5194396972656,
+      "delta_norm": 634.9254150390625,
+      "norm_scale": 1.0
+    },
+    "226:244": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        0.0,
+        -16.75,
+        -25.875
+      ],
+      "base_index": 226,
+      "cf_index": 244,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 16.75,
+      "margin_change": 40.375,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2789.56201171875,
+      "pca_projected_delta_norm": 2502.200927734375,
+      "delta_norm": 2789.56201171875,
+      "norm_scale": 1.0
+    },
+    "227:245": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.75,
+        -25.25,
+        0.0
+      ],
+      "base_index": 227,
+      "cf_index": 245,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 656.2303466796875,
+      "pca_projected_delta_norm": 444.5569763183594,
+      "delta_norm": 656.2303466796875,
+      "norm_scale": 1.0
+    },
+    "228:264": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -12.625003814697266,
+        -14.875003814697266,
+        -4.172316494077677e-06
+      ],
+      "base_index": 228,
+      "cf_index": 264,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 12.624999642380772,
+      "margin_change": 26.87499952317353,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2362.83251953125,
+      "pca_projected_delta_norm": 2195.07275390625,
+      "delta_norm": 2362.83251953125,
+      "norm_scale": 1.0
+    },
+    "235:226": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -21.750001907348633,
+        -1.9073468138230965e-06,
+        -13.500001907348633
+      ],
+      "base_index": 235,
+      "cf_index": 226,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 13.500000000001819,
+      "margin_change": 30.87499976158327,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2957.486328125,
+      "pca_projected_delta_norm": 2759.178955078125,
+      "delta_norm": 2957.486328125,
+      "norm_scale": 1.0
+    },
+    "236:227": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -15.750000953674316,
+        -15.500000953674316,
+        -7.152555099310121e-07
+      ],
+      "base_index": 236,
+      "cf_index": 227,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 15.500000238418806,
+      "margin_change": 43.12500023841881,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2346.6943359375,
+      "pca_projected_delta_norm": 2249.66357421875,
+      "delta_norm": 2346.6943359375,
+      "norm_scale": 1.0
+    },
+    "237:246": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -17.0,
+        -1.1920928244535389e-07,
+        -15.625
+      ],
+      "base_index": 237,
+      "cf_index": 246,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 16.999999880790718,
+      "margin_change": 32.62500011921271,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3060.39990234375,
+      "pca_projected_delta_norm": 2974.04443359375,
+      "delta_norm": 3060.39990234375,
+      "norm_scale": 1.0
+    },
+    "244:235": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -16.875,
+        -14.250000953674316,
+        -7.152555099310121e-07
+      ],
+      "base_index": 244,
+      "cf_index": 235,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Z",
+      "parsed_base": "X",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 16.87499928474449,
+      "margin_change": 33.74999964237361,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 3148.1806640625,
+      "pca_projected_delta_norm": 3016.577880859375,
+      "delta_norm": 3148.1806640625,
+      "norm_scale": 1.0
+    },
+    "245:254": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -7.033323527139146e-06,
+        -20.75000762939453,
+        -11.875006675720215
+      ],
+      "base_index": 245,
+      "cf_index": 254,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "X",
+      "parsed_base": "Z",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 11.874999642396688,
+      "margin_change": 32.37499964239669,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2007.7279052734375,
+      "pca_projected_delta_norm": 1773.2718505859375,
+      "delta_norm": 2007.7279052734375,
+      "norm_scale": 1.0
+    },
+    "246:264": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -18.75,
+        -16.375,
+        -2.3841855067985307e-07
+      ],
+      "base_index": 246,
+      "cf_index": 264,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 16.37499976158145,
+      "margin_change": 32.87499964237217,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2384.9541015625,
+      "pca_projected_delta_norm": 2278.233154296875,
+      "delta_norm": 2384.9541015625,
+      "norm_scale": 1.0
+    },
+    "253:235": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -22.25,
+        -18.625,
+        -4.768370445162873e-07
+      ],
+      "base_index": 253,
+      "cf_index": 235,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Z",
+      "parsed_base": "Z",
+      "parsed_cf": "Z",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 572.9817504882812,
+      "pca_projected_delta_norm": 315.7530822753906,
+      "delta_norm": 572.9817504882812,
+      "norm_scale": 1.0
+    },
+    "254:236": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -15.75,
+        -1.1920928244535389e-07,
+        -28.0
+      ],
+      "base_index": 254,
+      "cf_index": 236,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "X",
+      "gold_cf": "Y",
+      "parsed_base": "X",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 15.749999880790718,
+      "margin_change": 34.624999761581435,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2322.35595703125,
+      "pca_projected_delta_norm": 2166.924560546875,
+      "delta_norm": 2322.35595703125,
+      "norm_scale": 1.0
+    },
+    "255:237": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -1.6689286894688848e-06,
+        -15.250001907348633,
+        -14.750001907348633
+      ],
+      "base_index": 255,
+      "cf_index": 237,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "X",
+      "parsed_base": "Y",
+      "parsed_cf": "X",
+      "flip_to_cf": true,
+      "margin": 15.250000238419943,
+      "margin_change": 36.37500011921066,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2977.955078125,
+      "pca_projected_delta_norm": 2894.312255859375,
+      "delta_norm": 2977.955078125,
+      "norm_scale": 1.0
+    },
+    "262:244": {
+      "token_ids": [
+        236917
+      ],
+      "token_strings": [
+        "X"
+      ],
+      "text": "X",
+      "parsed": "X",
+      "first_symbol_log_probs": [
+        -5.960462772236497e-07,
+        -14.500000953674316,
+        -16.875
+      ],
+      "base_index": 262,
+      "cf_index": 244,
+      "group_key": [
+        "9a444872",
+        "A",
+        "B"
+      ],
+      "gold_base": "X",
+      "gold_cf": "X",
+      "parsed_base": "X",
+      "parsed_cf": "X",
+      "flip_to_cf": false,
+      "margin": 0.0,
+      "margin_change": 0.0,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 822.1360473632812,
+      "pca_projected_delta_norm": 366.2452087402344,
+      "delta_norm": 822.1360473632812,
+      "norm_scale": 1.0
+    },
+    "263:245": {
+      "token_ids": [
+        236953
+      ],
+      "token_strings": [
+        "Z"
+      ],
+      "text": "Z",
+      "parsed": "Z",
+      "first_symbol_log_probs": [
+        -17.0,
+        -16.75,
+        -1.1920928244535389e-07
+      ],
+      "base_index": 263,
+      "cf_index": 245,
+      "group_key": [
+        "9a444872",
+        "A",
+        "C"
+      ],
+      "gold_base": "Y",
+      "gold_cf": "Z",
+      "parsed_base": "Y",
+      "parsed_cf": "Z",
+      "flip_to_cf": true,
+      "margin": 16.749999880790718,
+      "margin_change": 41.99999988079072,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2315.986083984375,
+      "pca_projected_delta_norm": 2220.827880859375,
+      "delta_norm": 2315.986083984375,
+      "norm_scale": 1.0
+    },
+    "264:246": {
+      "token_ids": [
+        236874
+      ],
+      "token_strings": [
+        "Y"
+      ],
+      "text": "Y",
+      "parsed": "Y",
+      "first_symbol_log_probs": [
+        -22.001171112060547,
+        -0.0011701886542141438,
+        -6.7511701583862305
+      ],
+      "base_index": 264,
+      "cf_index": 246,
+      "group_key": [
+        "9a444872",
+        "B",
+        "A"
+      ],
+      "gold_base": "Z",
+      "gold_cf": "Y",
+      "parsed_base": "Z",
+      "parsed_cf": "Y",
+      "flip_to_cf": true,
+      "margin": 6.749999969732016,
+      "margin_change": 22.99999913526733,
+      "hook_lengths": [
+        95
+      ],
+      "full_marker_delta_norm": 2384.9541015625,
+      "pca_projected_delta_norm": 2278.233154296875,
+      "delta_norm": 2384.9541015625,
+      "norm_scale": 1.0
+    }
+  },
+  "complete": true,
+  "layer": 23,
+  "method": "unprojected_marker_delta",
+  "alpha": 1.0,
+  "operator": "marker paired delta broadcast from answer_start through prompt end during prefill",
+  "delta_norm_precision": "float32 before conversion to model bfloat16",
+  "summary": {
+    "n": 90,
+    "flip_count": 59,
+    "flip_rate": 0.6555555555555556,
+    "flip_wilson95": [
+      0.5528347234071513,
+      0.7455408597506137
+    ],
+    "different_target_n": 73,
+    "different_target_flip_count": 59,
+    "different_target_flip_rate": 0.8082191780821918,
+    "base_accuracy": 0.9888888888888889,
+    "cf_accuracy": 1.0,
+    "base_cf_hit_rate": 0.2,
+    "patched_cf_hit_rate": 0.8555555555555555,
+    "cf_preferred_rate": 0.6555555555555556,
+    "mean_margin": 7.298611064392579,
+    "mean_margin_change": 21.90277765412115,
+    "flip_group_bootstrap95": {
+      "mean": 0.6555555555555556,
+      "low": 0.5,
+      "high": 0.8,
+      "n_samples": 90,
+      "n_groups": 18,
+      "draws": 2000,
+      "seed": 2240412919,
+      "resampling_unit": "rule1_prequery_postquery_group"
+    },
+    "margin_group_bootstrap95": {
+      "mean": 7.298611064392579,
+      "low": 4.084340224479781,
+      "high": 10.184756853921193,
+      "n_samples": 90,
+      "n_groups": 18,
+      "draws": 2000,
+      "seed": 2240412919,
+      "resampling_unit": "rule1_prequery_postquery_group"
+    },
+    "mean_delta_norm": 2076.187772284614,
+    "mean_norm_scale": 1.0,
+    "max_norm_scale": 1.0
+  }
+}

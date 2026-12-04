@@ -1,0 +1,48 @@
+{
+  "target_layer": 29,
+  "target_rank": 7,
+  "id_direct": {
+    "flip_to_cf_rate": 0.4222222222222222,
+    "cf_preferred_rate": 0.4222222222222222,
+    "mean_delta_logp": 0.7430555192997266,
+    "std_delta_logp": 7.904494210623849,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 29,
+    "hook_point": "resid_post"
+  },
+  "ood_refit": {
+    "flip_to_cf_rate": 0.43333333333333335,
+    "cf_preferred_rate": 0.4222222222222222,
+    "mean_delta_logp": 0.7347221657943869,
+    "std_delta_logp": 7.8019279320107335,
+    "n_valid": 90,
+    "n_total": 90,
+    "layer": 29,
+    "hook_point": "resid_post"
+  },
+  "subspace_overlap": {
+    "rank": 7,
+    "principal_angles_deg": [
+      34.77894592285156,
+      27.76460075378418,
+      23.282670974731445,
+      18.07907485961914,
+      13.695663452148438,
+      6.404080867767334,
+      4.882006645202637
+    ],
+    "canonical_cosines": [
+      0.821358859539032,
+      0.8848689794540405,
+      0.9185659885406494,
+      0.9506291151046753,
+      0.9715670347213745,
+      0.9937599897384644,
+      0.9963720440864563
+    ],
+    "mean_cosine_sq": 0.8756201863288879
+  },
+  "refit_gain": 0.011111111111111127,
+  "basis_mismatch_like": false
+}

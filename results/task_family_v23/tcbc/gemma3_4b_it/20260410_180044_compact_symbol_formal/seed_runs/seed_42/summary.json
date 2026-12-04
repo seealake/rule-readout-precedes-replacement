@@ -1,0 +1,2721 @@
+{
+  "seed": 42,
+  "ridge_metrics": {
+    "val_mse": 559761.4375,
+    "val_cosine": 0.14765068888664246
+  },
+  "metadata": {
+    "dataset_paths": {
+      "train": "/root/SAE/results/task_family_v23/tcbc/gemma3_4b_it/20260410_180044_compact_symbol_formal/seed_runs/seed_42/datasets/train_dataset.json",
+      "val": "/root/SAE/results/task_family_v23/tcbc/gemma3_4b_it/20260410_180044_compact_symbol_formal/seed_runs/seed_42/datasets/val_dataset.json",
+      "test_symbol": "/root/SAE/results/task_family_v23/tcbc/gemma3_4b_it/20260410_180044_compact_symbol_formal/seed_runs/seed_42/datasets/test_symbol.json",
+      "test_blank_line": "/root/SAE/results/task_family_v23/tcbc/gemma3_4b_it/20260410_180044_compact_symbol_formal/seed_runs/seed_42/datasets/test_blank_line.json"
+    },
+    "bundle_source": {
+      "kind": "collected",
+      "path": "/root/SAE/results/task_family_v23/tcbc/gemma3_4b_it/20260410_180044_compact_symbol_formal/seed_runs/seed_42/artifacts"
+    },
+    "ridge_metrics": {
+      "val_mse": 559761.4375,
+      "val_cosine": 0.14765068888664246
+    },
+    "target_site": {
+      "layer": 24,
+      "hook_point": "resid_post",
+      "name": "L24_resid_post"
+    },
+    "train_pca_path": "/root/SAE/results/task_family_v23/tcbc/gemma3_4b_it/20260410_180044_compact_symbol_formal/seed_runs/seed_42/artifacts/train_pca_Vt.npy"
+  },
+  "surface_results": {
+    "symbol": {
+      "0": {
+        "replicates": [
+          {
+            "rep": 0,
+            "n_cal": 0,
+            "eval_size": 128,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.328125,
+                "cf_preferred_rate": 0.3359375,
+                "mean_delta_logp": -1.8427734464507333,
+                "std_delta_logp": 8.783060362839551,
+                "n_valid": 128,
+                "n_total": 128,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0078125,
+                "mean_delta_logp": -13.234374890805215,
+                "std_delta_logp": 7.813328014622259,
+                "n_valid": 128,
+                "n_total": 128,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0078125,
+                "mean_delta_logp": -9.64599607183546,
+                "std_delta_logp": 6.457688290158393,
+                "n_valid": 128,
+                "n_total": 128,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          }
+        ],
+        "aggregates": {
+          "whole_residual": {
+            "flip_to_cf_rate": {
+              "mean": 0.328125,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.328125,
+              "ci95_high": 0.328125,
+              "values": [
+                0.328125
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.3359375,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.3359375,
+              "ci95_high": 0.3359375,
+              "values": [
+                0.3359375
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -1.8427734464507333,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": -1.8427734464507333,
+              "ci95_high": -1.8427734464507333,
+              "values": [
+                -1.8427734464507333
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 8.783060362839551,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 8.783060362839551,
+              "ci95_high": 8.783060362839551,
+              "values": [
+                8.783060362839551
+              ]
+            }
+          },
+          "fixed_pca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.0078125,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0078125,
+              "ci95_high": 0.0078125,
+              "values": [
+                0.0078125
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -13.234374890805215,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": -13.234374890805215,
+              "ci95_high": -13.234374890805215,
+              "values": [
+                -13.234374890805215
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 7.813328014622259,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 7.813328014622259,
+              "ci95_high": 7.813328014622259,
+              "values": [
+                7.813328014622259
+              ]
+            }
+          },
+          "ridge_trainpca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.0078125,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0078125,
+              "ci95_high": 0.0078125,
+              "values": [
+                0.0078125
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -9.64599607183546,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": -9.64599607183546,
+              "ci95_high": -9.64599607183546,
+              "values": [
+                -9.64599607183546
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 6.457688290158393,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 6.457688290158393,
+              "ci95_high": 6.457688290158393,
+              "values": [
+                6.457688290158393
+              ]
+            }
+          }
+        }
+      },
+      "16": {
+        "replicates": [
+          {
+            "rep": 0,
+            "n_cal": 16,
+            "eval_size": 112,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.33035714285714285,
+                "cf_preferred_rate": 0.3392857142857143,
+                "mean_delta_logp": -1.829241071950282,
+                "std_delta_logp": 8.63082092777235,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.008928571428571428,
+                "mean_delta_logp": -13.283482038493917,
+                "std_delta_logp": 7.888098140700187,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.008928571428571428,
+                "mean_delta_logp": -9.752790162015655,
+                "std_delta_logp": 6.5149659658221,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.16071428571428573,
+                "cf_preferred_rate": 0.23214285714285715,
+                "mean_delta_logp": -7.76841516408709,
+                "std_delta_logp": 14.208538824666576,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.30357142857142855,
+                "cf_preferred_rate": 0.3125,
+                "mean_delta_logp": -2.666294597467633,
+                "std_delta_logp": 8.906561481708014,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.14285714285714285,
+                "cf_preferred_rate": 0.15178571428571427,
+                "mean_delta_logp": -8.946707612596226,
+                "std_delta_logp": 12.27137151327962,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.008928571428571428,
+                "mean_delta_logp": -13.792968677120163,
+                "std_delta_logp": 8.631487868393375,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          },
+          {
+            "rep": 1,
+            "n_cal": 16,
+            "eval_size": 112,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.3482142857142857,
+                "cf_preferred_rate": 0.36607142857142855,
+                "mean_delta_logp": -1.6049107070055724,
+                "std_delta_logp": 8.611249255540699,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.008928571428571428,
+                "mean_delta_logp": -13.720982019470265,
+                "std_delta_logp": 7.764890261648887,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.008928571428571428,
+                "mean_delta_logp": -10.034040158029766,
+                "std_delta_logp": 6.487280913739942,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.15178571428571427,
+                "cf_preferred_rate": 0.22321428571428573,
+                "mean_delta_logp": -8.150669647350163,
+                "std_delta_logp": 14.456518158661936,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.26785714285714285,
+                "cf_preferred_rate": 0.2857142857142857,
+                "mean_delta_logp": -3.0892856651322504,
+                "std_delta_logp": 8.603888902448986,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.1875,
+                "cf_preferred_rate": 0.20535714285714285,
+                "mean_delta_logp": -7.661830372802547,
+                "std_delta_logp": 12.714047757054628,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.017857142857142856,
+                "mean_delta_logp": -13.400111666752379,
+                "std_delta_logp": 7.840113967406287,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          },
+          {
+            "rep": 2,
+            "n_cal": 16,
+            "eval_size": 112,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.33035714285714285,
+                "cf_preferred_rate": 0.3392857142857143,
+                "mean_delta_logp": -1.9062500102547515,
+                "std_delta_logp": 8.91805291566218,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.008928571428571428,
+                "mean_delta_logp": -13.372767754887162,
+                "std_delta_logp": 7.848328175816318,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.008928571428571428,
+                "mean_delta_logp": -9.760602666015998,
+                "std_delta_logp": 6.524234152589282,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.10714285714285714,
+                "cf_preferred_rate": 0.11607142857142858,
+                "mean_delta_logp": -9.268973240680728,
+                "std_delta_logp": 12.146338576848182,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.30357142857142855,
+                "cf_preferred_rate": 0.32142857142857145,
+                "mean_delta_logp": -2.5156250106562643,
+                "std_delta_logp": 9.145480989299545,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.125,
+                "cf_preferred_rate": 0.20535714285714285,
+                "mean_delta_logp": -8.811383956324713,
+                "std_delta_logp": 17.2602416914292,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.008928571428571428,
+                "mean_delta_logp": -12.690848183370194,
+                "std_delta_logp": 7.849518719302369,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          }
+        ],
+        "aggregates": {
+          "whole_residual": {
+            "flip_to_cf_rate": {
+              "mean": 0.3363095238095238,
+              "std": 0.010309826235529026,
+              "ci95": 0.025613095238095226,
+              "ci95_low": 0.31069642857142854,
+              "ci95_high": 0.361922619047619,
+              "values": [
+                0.33035714285714285,
+                0.3482142857142857,
+                0.33035714285714285
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.34821428571428575,
+              "std": 0.015464739353293525,
+              "ci95": 0.038419642857142805,
+              "ci95_low": 0.309794642857143,
+              "ci95_high": 0.38663392857142853,
+              "values": [
+                0.3392857142857143,
+                0.36607142857142855,
+                0.3392857142857143
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -1.7801339297368688,
+              "std": 0.1565566270809112,
+              "ci95": 0.3889396104232767,
+              "ci95_low": -2.1690735401601455,
+              "ci95_high": -1.391194319313592,
+              "values": [
+                -1.829241071950282,
+                -1.6049107070055724,
+                -1.9062500102547515
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 8.720041032991743,
+              "std": 0.17176231206962742,
+              "ci95": 0.4267156746244673,
+              "ci95_low": 8.293325358367275,
+              "ci95_high": 9.14675670761621,
+              "values": [
+                8.63082092777235,
+                8.611249255540699,
+                8.91805291566218
+              ]
+            }
+          },
+          "fixed_pca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.008928571428571428,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.008928571428571428,
+              "ci95_high": 0.008928571428571428,
+              "values": [
+                0.008928571428571428,
+                0.008928571428571428,
+                0.008928571428571428
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -13.459077270950447,
+              "std": 0.231167812986335,
+              "ci95": 0.5742990303364085,
+              "ci95_low": -14.033376301286856,
+              "ci95_high": -12.884778240614038,
+              "values": [
+                -13.283482038493917,
+                -13.720982019470265,
+                -13.372767754887162
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 7.833772192721798,
+              "std": 0.06288046475628127,
+              "ci95": 0.15621634115113484,
+              "ci95_low": 7.677555851570664,
+              "ci95_high": 7.989988533872933,
+              "values": [
+                7.888098140700187,
+                7.764890261648887,
+                7.848328175816318
+              ]
+            }
+          },
+          "ridge_trainpca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.008928571428571428,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.008928571428571428,
+              "ci95_high": 0.008928571428571428,
+              "values": [
+                0.008928571428571428,
+                0.008928571428571428,
+                0.008928571428571428
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -9.84914432868714,
+              "std": 0.16017212487168933,
+              "ci95": 0.39792172972701406,
+              "ci95_low": -10.247066058414154,
+              "ci95_high": -9.451222598960127,
+              "values": [
+                -9.752790162015655,
+                -10.034040158029766,
+                -9.760602666015998
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 6.508827010717108,
+              "std": 0.01922629820584128,
+              "ci95": 0.047764627237382666,
+              "ci95_low": 6.461062383479725,
+              "ci95_high": 6.556591637954491,
+              "values": [
+                6.5149659658221,
+                6.487280913739942,
+                6.524234152589282
+              ]
+            }
+          },
+          "ridge_calbasis": {
+            "flip_to_cf_rate": {
+              "mean": 0.13988095238095238,
+              "std": 0.028701341550574275,
+              "ci95": 0.07130383944421902,
+              "ci95_low": 0.06857711293673337,
+              "ci95_high": 0.21118479182517141,
+              "values": [
+                0.16071428571428573,
+                0.15178571428571427,
+                0.10714285714285714
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.19047619047619047,
+              "std": 0.06459087623276996,
+              "ci95": 0.16046558173412978,
+              "ci95_low": 0.030010608742060685,
+              "ci95_high": 0.35094177221032025,
+              "values": [
+                0.23214285714285715,
+                0.22321428571428573,
+                0.11607142857142858
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -8.396019350705993,
+              "std": 0.7797858635613978,
+              "ci95": 1.9372518151556948,
+              "ci95_low": -10.333271165861689,
+              "ci95_high": -6.458767535550298,
+              "values": [
+                -7.76841516408709,
+                -8.150669647350163,
+                -9.268973240680728
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 13.603798520058897,
+              "std": 1.2682726647176596,
+              "ci95": 3.1508182395296567,
+              "ci95_low": 10.452980280529239,
+              "ci95_high": 16.754616759588554,
+              "values": [
+                14.208538824666576,
+                14.456518158661936,
+                12.146338576848182
+              ]
+            }
+          },
+          "refit_pca_oracle": {
+            "flip_to_cf_rate": {
+              "mean": 0.2916666666666667,
+              "std": 0.020619652471058052,
+              "ci95": 0.05122619047619045,
+              "ci95_low": 0.24044047619047623,
+              "ci95_high": 0.3428928571428571,
+              "values": [
+                0.30357142857142855,
+                0.26785714285714285,
+                0.30357142857142855
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.30654761904761907,
+              "std": 0.018586303566661917,
+              "ci95": 0.04617466410214751,
+              "ci95_low": 0.2603729549454716,
+              "ci95_high": 0.35272228314976656,
+              "values": [
+                0.3125,
+                0.2857142857142857,
+                0.32142857142857145
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -2.7570684244187156,
+              "std": 0.2974080569990717,
+              "ci95": 0.7388621994658865,
+              "ci95_low": -3.495930623884602,
+              "ci95_high": -2.018206224952829,
+              "values": [
+                -2.666294597467633,
+                -3.0892856651322504,
+                -2.5156250106562643
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 8.885310457818848,
+              "std": 0.27142070968708176,
+              "ci95": 0.6743008396057509,
+              "ci95_low": 8.211009618213097,
+              "ci95_high": 9.559611297424599,
+              "values": [
+                8.906561481708014,
+                8.603888902448986,
+                9.145480989299545
+              ]
+            }
+          },
+          "ridge_shuffled_calbasis": {
+            "flip_to_cf_rate": {
+              "mean": 0.15178571428571427,
+              "std": 0.03219242210235705,
+              "ci95": 0.07997686424734617,
+              "ci95_low": 0.07180885003836811,
+              "ci95_high": 0.23176257853306043,
+              "values": [
+                0.14285714285714285,
+                0.1875,
+                0.125
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.1875,
+              "std": 0.030929478706587094,
+              "ci95": 0.07683928571428572,
+              "ci95_low": 0.11066071428571428,
+              "ci95_high": 0.2643392857142857,
+              "values": [
+                0.15178571428571427,
+                0.20535714285714285,
+                0.20535714285714285
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -8.47330731390783,
+              "std": 0.7060093784404433,
+              "ci95": 1.7539660742939374,
+              "ci95_low": -10.227273388201766,
+              "ci95_high": -6.719341239613892,
+              "values": [
+                -8.946707612596226,
+                -7.661830372802547,
+                -8.811383956324713
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 14.081886987254483,
+              "std": 2.7614207454429787,
+              "ci95": 6.860303067159662,
+              "ci95_low": 7.2215839200948215,
+              "ci95_high": 20.942190054414144,
+              "values": [
+                12.27137151327962,
+                12.714047757054628,
+                17.2602416914292
+              ]
+            }
+          },
+          "ridge_wrong_surface_basis": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.011904761904761904,
+              "std": 0.005154913117764516,
+              "ci95": 0.01280654761904762,
+              "ci95_low": -0.0009017857142857161,
+              "ci95_high": 0.024711309523809524,
+              "values": [
+                0.008928571428571428,
+                0.017857142857142856,
+                0.008928571428571428
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -13.294642842414246,
+              "std": 0.558578687712277,
+              "ci95": 1.3876983762385084,
+              "ci95_low": -14.682341218652756,
+              "ci95_high": -11.906944466175737,
+              "values": [
+                -13.792968677120163,
+                -13.400111666752379,
+                -12.690848183370194
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 8.10704018503401,
+              "std": 0.45420935896930814,
+              "ci95": 1.128409665065331,
+              "ci95_low": 6.97863051996868,
+              "ci95_high": 9.235449850099341,
+              "values": [
+                8.631487868393375,
+                7.840113967406287,
+                7.849518719302369
+              ]
+            }
+          }
+        }
+      },
+      "32": {
+        "replicates": [
+          {
+            "rep": 0,
+            "n_cal": 32,
+            "eval_size": 96,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.3333333333333333,
+                "cf_preferred_rate": 0.3333333333333333,
+                "mean_delta_logp": -2.1145833363505084,
+                "std_delta_logp": 9.024014273318873,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.010416666666666666,
+                "mean_delta_logp": -13.554687388315985,
+                "std_delta_logp": 7.407849900899086,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.010416666666666666,
+                "mean_delta_logp": -9.658854162833158,
+                "std_delta_logp": 6.116130914369213,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.25,
+                "cf_preferred_rate": 0.3020833333333333,
+                "mean_delta_logp": -5.723958317853679,
+                "std_delta_logp": 15.007071959796992,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.3229166666666667,
+                "cf_preferred_rate": 0.3229166666666667,
+                "mean_delta_logp": -2.4036458234886453,
+                "std_delta_logp": 9.002648569838117,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.22916666666666666,
+                "cf_preferred_rate": 0.28125,
+                "mean_delta_logp": -5.916422477836034,
+                "std_delta_logp": 16.97295447288491,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.020833333333333332,
+                "mean_delta_logp": -12.895833240460163,
+                "std_delta_logp": 7.345953010155704,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          },
+          {
+            "rep": 1,
+            "n_cal": 32,
+            "eval_size": 96,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.375,
+                "cf_preferred_rate": 0.375,
+                "mean_delta_logp": -1.4322916519712925,
+                "std_delta_logp": 8.52223872116589,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.010416666666666666,
+                "mean_delta_logp": -13.190104092261722,
+                "std_delta_logp": 7.873655999373862,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.010416666666666666,
+                "mean_delta_logp": -9.550130187614299,
+                "std_delta_logp": 6.5141173925766305,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.125,
+                "cf_preferred_rate": 0.17708333333333334,
+                "mean_delta_logp": -7.502604113509595,
+                "std_delta_logp": 11.454748155634467,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.3333333333333333,
+                "cf_preferred_rate": 0.34375,
+                "mean_delta_logp": -2.0403645605345235,
+                "std_delta_logp": 8.737891390364636,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.11458333333333333,
+                "cf_preferred_rate": 0.13541666666666666,
+                "mean_delta_logp": -8.98697917486406,
+                "std_delta_logp": 10.124276196480919,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.010416666666666666,
+                "mean_delta_logp": -14.278645746811039,
+                "std_delta_logp": 8.967034494393847,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          },
+          {
+            "rep": 2,
+            "n_cal": 32,
+            "eval_size": 96,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.2916666666666667,
+                "cf_preferred_rate": 0.2916666666666667,
+                "mean_delta_logp": -2.8177083302297135,
+                "std_delta_logp": 8.845735864556511,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0,
+                "mean_delta_logp": -13.143229059726147,
+                "std_delta_logp": 7.570587459256433,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0,
+                "mean_delta_logp": -9.74544269665797,
+                "std_delta_logp": 6.4163046366036225,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.11458333333333333,
+                "cf_preferred_rate": 0.16666666666666666,
+                "mean_delta_logp": -8.9339192579181,
+                "std_delta_logp": 12.781980470214203,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.28125,
+                "cf_preferred_rate": 0.2916666666666667,
+                "mean_delta_logp": -3.2109374992235,
+                "std_delta_logp": 9.130319323350342,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.15625,
+                "cf_preferred_rate": 0.21875,
+                "mean_delta_logp": -9.079650843513635,
+                "std_delta_logp": 15.295472547735557,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0,
+                "mean_delta_logp": -12.650390609616695,
+                "std_delta_logp": 7.514978417324772,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          }
+        ],
+        "aggregates": {
+          "whole_residual": {
+            "flip_to_cf_rate": {
+              "mean": 0.3333333333333333,
+              "std": 0.04166666666666666,
+              "ci95": 0.10351409201345664,
+              "ci95_low": 0.2298192413198767,
+              "ci95_high": 0.43684742534678994,
+              "values": [
+                0.3333333333333333,
+                0.375,
+                0.2916666666666667
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.3333333333333333,
+              "std": 0.04166666666666666,
+              "ci95": 0.10351409201345664,
+              "ci95_low": 0.2298192413198767,
+              "ci95_high": 0.43684742534678994,
+              "values": [
+                0.3333333333333333,
+                0.375,
+                0.2916666666666667
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -2.121527772850505,
+              "std": 0.6927344455113201,
+              "ci95": 1.720986651205192,
+              "ci95_low": -3.8425144240556968,
+              "ci95_high": -0.40054112164531297,
+              "values": [
+                -2.1145833363505084,
+                -1.4322916519712925,
+                -2.8177083302297135
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 8.797329619680424,
+              "std": 0.25436597569616215,
+              "ci95": 0.631931112319325,
+              "ci95_low": 8.165398507361099,
+              "ci95_high": 9.429260731999749,
+              "values": [
+                9.024014273318873,
+                8.52223872116589,
+                8.845735864556511
+              ]
+            }
+          },
+          "fixed_pca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.006944444444444444,
+              "std": 0.006014065304058602,
+              "ci95": 0.014940972222222224,
+              "ci95_low": -0.00799652777777778,
+              "ci95_high": 0.021885416666666668,
+              "values": [
+                0.010416666666666666,
+                0.010416666666666666,
+                0.0
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -13.296006846767952,
+              "std": 0.22524660730073334,
+              "ci95": 0.5595887528123292,
+              "ci95_low": -13.855595599580282,
+              "ci95_high": -12.736418093955622,
+              "values": [
+                -13.554687388315985,
+                -13.190104092261722,
+                -13.143229059726147
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 7.61736445317646,
+              "std": 0.236399864031727,
+              "ci95": 0.587297214656372,
+              "ci95_low": 7.030067238520088,
+              "ci95_high": 8.204661667832832,
+              "values": [
+                7.407849900899086,
+                7.873655999373862,
+                7.570587459256433
+              ]
+            }
+          },
+          "ridge_trainpca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.006944444444444444,
+              "std": 0.006014065304058602,
+              "ci95": 0.014940972222222224,
+              "ci95_low": -0.00799652777777778,
+              "ci95_high": 0.021885416666666668,
+              "values": [
+                0.010416666666666666,
+                0.010416666666666666,
+                0.0
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -9.651475682368476,
+              "std": 0.09786508840086575,
+              "ci95": 0.2431299783751749,
+              "ci95_low": -9.89460566074365,
+              "ci95_high": -9.408345703993302,
+              "values": [
+                -9.658854162833158,
+                -9.550130187614299,
+                -9.74544269665797
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 6.348850981183155,
+              "std": 0.20739046731027216,
+              "ci95": 0.5152280619808629,
+              "ci95_low": 5.833622919202292,
+              "ci95_high": 6.8640790431640175,
+              "values": [
+                6.116130914369213,
+                6.5141173925766305,
+                6.4163046366036225
+              ]
+            }
+          },
+          "ridge_calbasis": {
+            "flip_to_cf_rate": {
+              "mean": 0.16319444444444445,
+              "std": 0.07535602227156495,
+              "ci95": 0.1872098453564847,
+              "ci95_low": -0.02401540091204024,
+              "ci95_high": 0.35040428980092914,
+              "values": [
+                0.25,
+                0.125,
+                0.11458333333333333
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.21527777777777776,
+              "std": 0.07535602227156493,
+              "ci95": 0.18720984535648466,
+              "ci95_low": 0.0280679324212931,
+              "ci95_high": 0.40248762313426245,
+              "values": [
+                0.3020833333333333,
+                0.17708333333333334,
+                0.16666666666666666
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -7.386827229760459,
+              "std": 1.608109301102637,
+              "ci95": 3.9950873798888122,
+              "ci95_low": -11.381914609649272,
+              "ci95_high": -3.3917398498716467,
+              "values": [
+                -5.723958317853679,
+                -7.502604113509595,
+                -8.9339192579181
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 13.081266861881886,
+              "std": 1.7949736378518277,
+              "ci95": 4.459321591447755,
+              "ci95_low": 8.621945270434132,
+              "ci95_high": 17.54058845332964,
+              "values": [
+                15.007071959796992,
+                11.454748155634467,
+                12.781980470214203
+              ]
+            }
+          },
+          "refit_pca_oracle": {
+            "flip_to_cf_rate": {
+              "mean": 0.3125,
+              "std": 0.02755990949025615,
+              "ci95": 0.0684681361645659,
+              "ci95_low": 0.2440318638354341,
+              "ci95_high": 0.38096813616456593,
+              "values": [
+                0.3229166666666667,
+                0.3333333333333333,
+                0.28125
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.3194444444444445,
+              "std": 0.026214702900245652,
+              "ci95": 0.06512618803491498,
+              "ci95_low": 0.2543182564095295,
+              "ci95_high": 0.38457063247935946,
+              "values": [
+                0.3229166666666667,
+                0.34375,
+                0.2916666666666667
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -2.551649294415556,
+              "std": 0.5991569258153879,
+              "ci95": 1.4885084435844935,
+              "ci95_low": -4.040157738000049,
+              "ci95_high": -1.0631408508310627,
+              "values": [
+                -2.4036458234886453,
+                -2.0403645605345235,
+                -3.2109374992235
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 8.956953094517699,
+              "std": 0.20016487702748378,
+              "ci95": 0.49727725196364464,
+              "ci95_low": 8.459675842554054,
+              "ci95_high": 9.454230346481344,
+              "values": [
+                9.002648569838117,
+                8.737891390364636,
+                9.130319323350342
+              ]
+            }
+          },
+          "ridge_shuffled_calbasis": {
+            "flip_to_cf_rate": {
+              "mean": 0.16666666666666666,
+              "std": 0.057997545446146055,
+              "ci95": 0.14408551814080792,
+              "ci95_low": 0.02258114852585874,
+              "ci95_high": 0.3107521848074746,
+              "values": [
+                0.22916666666666666,
+                0.11458333333333333,
+                0.15625
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.21180555555555555,
+              "std": 0.07316426217258848,
+              "ci95": 0.18176477199911978,
+              "ci95_low": 0.030040783556435774,
+              "ci95_high": 0.39357032755467536,
+              "values": [
+                0.28125,
+                0.13541666666666666,
+                0.21875
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -7.994350832071244,
+              "std": 1.8001351875744105,
+              "ci95": 4.472144626637726,
+              "ci95_low": -12.46649545870897,
+              "ci95_high": -3.522206205433518,
+              "values": [
+                -5.916422477836034,
+                -8.98697917486406,
+                -9.079650843513635
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 14.130901072367129,
+              "std": 3.5697715017005414,
+              "ci95": 8.868519736657085,
+              "ci95_low": 5.262381335710044,
+              "ci95_high": 22.999420809024215,
+              "values": [
+                16.97295447288491,
+                10.124276196480919,
+                15.295472547735557
+              ]
+            }
+          },
+          "ridge_wrong_surface_basis": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.010416666666666666,
+              "std": 0.010416666666666666,
+              "ci95": 0.025878523003364164,
+              "ci95_low": -0.015461856336697498,
+              "ci95_high": 0.03629518967003083,
+              "values": [
+                0.020833333333333332,
+                0.010416666666666666,
+                0.0
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -13.274956532295965,
+              "std": 0.8778408459164191,
+              "ci95": 2.180853554336708,
+              "ci95_low": -15.455810086632674,
+              "ci95_high": -11.094102977959256,
+              "values": [
+                -12.895833240460163,
+                -14.278645746811039,
+                -12.650390609616695
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 7.942655307291441,
+              "std": 0.8911548329519438,
+              "ci95": 2.2139300010341785,
+              "ci95_low": 5.728725306257263,
+              "ci95_high": 10.15658530832562,
+              "values": [
+                7.345953010155704,
+                8.967034494393847,
+                7.514978417324772
+              ]
+            }
+          }
+        }
+      }
+    },
+    "blank_line": {
+      "0": {
+        "replicates": [
+          {
+            "rep": 0,
+            "n_cal": 0,
+            "eval_size": 128,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0703125,
+                "mean_delta_logp": -5.575683627277613,
+                "std_delta_logp": 5.600323880212482,
+                "n_valid": 128,
+                "n_total": 128,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0546875,
+                "mean_delta_logp": -5.687499998603016,
+                "std_delta_logp": 5.701160756124541,
+                "n_valid": 128,
+                "n_total": 128,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.25,
+                "mean_delta_logp": -3.2846679978829343,
+                "std_delta_logp": 8.060182387905845,
+                "n_valid": 128,
+                "n_total": 128,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          }
+        ],
+        "aggregates": {
+          "whole_residual": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.0703125,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0703125,
+              "ci95_high": 0.0703125,
+              "values": [
+                0.0703125
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -5.575683627277613,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": -5.575683627277613,
+              "ci95_high": -5.575683627277613,
+              "values": [
+                -5.575683627277613
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 5.600323880212482,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 5.600323880212482,
+              "ci95_high": 5.600323880212482,
+              "values": [
+                5.600323880212482
+              ]
+            }
+          },
+          "fixed_pca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.0546875,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0546875,
+              "ci95_high": 0.0546875,
+              "values": [
+                0.0546875
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -5.687499998603016,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": -5.687499998603016,
+              "ci95_high": -5.687499998603016,
+              "values": [
+                -5.687499998603016
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 5.701160756124541,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 5.701160756124541,
+              "ci95_high": 5.701160756124541,
+              "values": [
+                5.701160756124541
+              ]
+            }
+          },
+          "ridge_trainpca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.25,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.25,
+              "ci95_high": 0.25,
+              "values": [
+                0.25
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -3.2846679978829343,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": -3.2846679978829343,
+              "ci95_high": -3.2846679978829343,
+              "values": [
+                -3.2846679978829343
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 8.060182387905845,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 8.060182387905845,
+              "ci95_high": 8.060182387905845,
+              "values": [
+                8.060182387905845
+              ]
+            }
+          }
+        }
+      },
+      "16": {
+        "replicates": [
+          {
+            "rep": 0,
+            "n_cal": 16,
+            "eval_size": 112,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.07142857142857142,
+                "mean_delta_logp": -5.714285740894931,
+                "std_delta_logp": 5.558088708608251,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.05357142857142857,
+                "mean_delta_logp": -5.829241066106728,
+                "std_delta_logp": 5.679061708838757,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.25,
+                "mean_delta_logp": -3.2745536232167587,
+                "std_delta_logp": 7.885061886009253,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.07142857142857142,
+                "mean_delta_logp": -9.369419608797346,
+                "std_delta_logp": 8.25524702798352,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.07142857142857142,
+                "mean_delta_logp": -5.821986717837198,
+                "std_delta_logp": 5.657293272403238,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.07142857142857142,
+                "mean_delta_logp": -11.358816964285714,
+                "std_delta_logp": 10.207824904514675,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.08928571428571429,
+                "mean_delta_logp": -3.2689731972558156,
+                "std_delta_logp": 3.986189586367272,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          },
+          {
+            "rep": 1,
+            "n_cal": 16,
+            "eval_size": 112,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.05357142857142857,
+                "mean_delta_logp": -5.939732212041106,
+                "std_delta_logp": 5.405998033648826,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.03571428571428571,
+                "mean_delta_logp": -6.066964282521179,
+                "std_delta_logp": 5.526491758026816,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.23214285714285715,
+                "mean_delta_logp": -3.8030134305424457,
+                "std_delta_logp": 8.09358276391647,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.125,
+                "mean_delta_logp": -5.355468784725027,
+                "std_delta_logp": 5.863924048754676,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.05357142857142857,
+                "mean_delta_logp": -6.046317044113364,
+                "std_delta_logp": 5.5098946575009595,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.08035714285714286,
+                "mean_delta_logp": -6.145647321960756,
+                "std_delta_logp": 5.7818193792014485,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.09821428571428571,
+                "mean_delta_logp": -4.185825933303152,
+                "std_delta_logp": 4.263097425484009,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          },
+          {
+            "rep": 2,
+            "n_cal": 16,
+            "eval_size": 112,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.08035714285714286,
+                "mean_delta_logp": -5.583705408232553,
+                "std_delta_logp": 5.672201372632674,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0625,
+                "mean_delta_logp": -5.686941974397216,
+                "std_delta_logp": 5.762829491081243,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.26785714285714285,
+                "mean_delta_logp": -2.9910714845505675,
+                "std_delta_logp": 7.960394108796856,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.08928571428571429,
+                "mean_delta_logp": -7.865513401372092,
+                "std_delta_logp": 7.6106248515518224,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.07142857142857142,
+                "mean_delta_logp": -5.673549177391188,
+                "std_delta_logp": 5.735823647368337,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.09821428571428571,
+                "mean_delta_logp": -6.453125016281514,
+                "std_delta_logp": 6.86789656486793,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.08928571428571429,
+                "mean_delta_logp": -4.994977665799005,
+                "std_delta_logp": 6.053196941911346,
+                "n_valid": 112,
+                "n_total": 112,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          }
+        ],
+        "aggregates": {
+          "whole_residual": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.06845238095238095,
+              "std": 0.013638618139749528,
+              "ci95": 0.03388294015330636,
+              "ci95_low": 0.034569440799074584,
+              "ci95_high": 0.1023353211056873,
+              "values": [
+                0.07142857142857142,
+                0.05357142857142857,
+                0.08035714285714286
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -5.745907787056197,
+              "std": 0.1801075695524827,
+              "ci95": 0.44744811664741774,
+              "ci95_low": -6.1933559037036146,
+              "ci95_high": -5.298459670408779,
+              "values": [
+                -5.714285740894931,
+                -5.939732212041106,
+                -5.583705408232553
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 5.5454293716299174,
+              "std": 0.13355241866430437,
+              "ci95": 0.3317893765016757,
+              "ci95_low": 5.213639995128242,
+              "ci95_high": 5.877218748131593,
+              "values": [
+                5.558088708608251,
+                5.405998033648826,
+                5.672201372632674
+              ]
+            }
+          },
+          "fixed_pca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.05059523809523809,
+              "std": 0.013638618139749524,
+              "ci95": 0.033882940153306354,
+              "ci95_low": 0.016712297941931735,
+              "ci95_high": 0.08447817824854445,
+              "values": [
+                0.05357142857142857,
+                0.03571428571428571,
+                0.0625
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -5.861049107675041,
+              "std": 0.19199753201349945,
+              "ci95": 0.47698680468484733,
+              "ci95_low": -6.338035912359889,
+              "ci95_high": -5.384062302990193,
+              "values": [
+                -5.829241066106728,
+                -6.066964282521179,
+                -5.686941974397216
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 5.656127652648938,
+              "std": 0.11982637112219828,
+              "ci95": 0.29768923214356413,
+              "ci95_low": 5.358438420505374,
+              "ci95_high": 5.953816884792502,
+              "values": [
+                5.679061708838757,
+                5.526491758026816,
+                5.762829491081243
+              ]
+            }
+          },
+          "ridge_trainpca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.25,
+              "std": 0.01785714285714285,
+              "ci95": 0.0443631822914814,
+              "ci95_low": 0.2056368177085186,
+              "ci95_high": 0.2943631822914814,
+              "values": [
+                0.25,
+                0.23214285714285715,
+                0.26785714285714285
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -3.3562128461032574,
+              "std": 0.4120844603077015,
+              "ci95": 1.023757169798569,
+              "ci95_low": -4.379970015901827,
+              "ci95_high": -2.332455676304688,
+              "values": [
+                -3.2745536232167587,
+                -3.8030134305424457,
+                -2.9910714845505675
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 7.979679586240859,
+              "std": 0.10558970764701181,
+              "ci95": 0.2623205451131224,
+              "ci95_low": 7.717359041127737,
+              "ci95_high": 8.242000131353981,
+              "values": [
+                7.885061886009253,
+                8.09358276391647,
+                7.960394108796856
+              ]
+            }
+          },
+          "ridge_calbasis": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.09523809523809523,
+              "std": 0.02727723627949905,
+              "ci95": 0.06776588030661271,
+              "ci95_low": 0.027472214931482525,
+              "ci95_high": 0.16300397554470794,
+              "values": [
+                0.07142857142857142,
+                0.125,
+                0.08928571428571429
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -7.530133931631489,
+              "std": 2.0278830947715716,
+              "ci95": 5.037947454353225,
+              "ci95_low": -12.568081385984714,
+              "ci95_high": -2.4921864772782634,
+              "values": [
+                -9.369419608797346,
+                -5.355468784725027,
+                -7.865513401372092
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 7.243265309430005,
+              "std": 1.2372635825231186,
+              "ci95": 3.073781191828731,
+              "ci95_low": 4.169484117601274,
+              "ci95_high": 10.317046501258737,
+              "values": [
+                8.25524702798352,
+                5.863924048754676,
+                7.6106248515518224
+              ]
+            }
+          },
+          "refit_pca_oracle": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.06547619047619048,
+              "std": 0.010309826235529031,
+              "ci95": 0.02561309523809524,
+              "ci95_low": 0.03986309523809524,
+              "ci95_high": 0.09108928571428572,
+              "values": [
+                0.07142857142857142,
+                0.05357142857142857,
+                0.07142857142857142
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -5.847284313113917,
+              "std": 0.18766711715225684,
+              "ci95": 0.4662285895871728,
+              "ci95_low": -6.31351290270109,
+              "ci95_high": -5.381055723526744,
+              "values": [
+                -5.821986717837198,
+                -6.046317044113364,
+                -5.673549177391188
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 5.634337192424177,
+              "std": 0.11470053758211898,
+              "ci95": 0.28495492803044176,
+              "ci95_low": 5.349382264393736,
+              "ci95_high": 5.919292120454619,
+              "values": [
+                5.657293272403238,
+                5.5098946575009595,
+                5.735823647368337
+              ]
+            }
+          },
+          "ridge_shuffled_calbasis": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.08333333333333333,
+              "std": 0.013638618139749523,
+              "ci95": 0.03388294015330635,
+              "ci95_low": 0.04945039318002698,
+              "ci95_high": 0.11721627348663968,
+              "values": [
+                0.07142857142857142,
+                0.08035714285714286,
+                0.09821428571428571
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -7.9858631008426615,
+              "std": 2.925106657339654,
+              "ci95": 7.266954232248757,
+              "ci95_low": -15.252817333091418,
+              "ci95_high": -0.7189088685939042,
+              "values": [
+                -11.358816964285714,
+                -6.145647321960756,
+                -6.453125016281514
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 7.619180282861351,
+              "std": 2.306664615026926,
+              "ci95": 5.730535036897963,
+              "ci95_low": 1.8886452459633887,
+              "ci95_high": 13.349715319759314,
+              "values": [
+                10.207824904514675,
+                5.7818193792014485,
+                6.86789656486793
+              ]
+            }
+          },
+          "ridge_wrong_surface_basis": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.09226190476190477,
+              "std": 0.005154913117764513,
+              "ci95": 0.012806547619047613,
+              "ci95_low": 0.07945535714285715,
+              "ci95_high": 0.10506845238095239,
+              "values": [
+                0.08928571428571429,
+                0.09821428571428571,
+                0.08928571428571429
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -4.14992559878599,
+              "std": 0.8635620891815465,
+              "ci95": 2.145380293412915,
+              "ci95_low": -6.295305892198906,
+              "ci95_high": -2.004545305373075,
+              "values": [
+                -3.2689731972558156,
+                -4.185825933303152,
+                -4.994977665799005
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 4.767494651254209,
+              "std": 1.1220259680559235,
+              "ci95": 2.787491983171887,
+              "ci95_low": 1.9800026680823217,
+              "ci95_high": 7.554986634426096,
+              "values": [
+                3.986189586367272,
+                4.263097425484009,
+                6.053196941911346
+              ]
+            }
+          }
+        }
+      },
+      "32": {
+        "replicates": [
+          {
+            "rep": 0,
+            "n_cal": 32,
+            "eval_size": 96,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.07291666666666667,
+                "mean_delta_logp": -5.820963591337204,
+                "std_delta_logp": 5.493749665473694,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.052083333333333336,
+                "mean_delta_logp": -5.945963542287548,
+                "std_delta_logp": 5.594190890832502,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.2708333333333333,
+                "mean_delta_logp": -3.1640625428796434,
+                "std_delta_logp": 8.084037560398137,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.08333333333333333,
+                "mean_delta_logp": -9.128906259934107,
+                "std_delta_logp": 7.776195932065915,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.07291666666666667,
+                "mean_delta_logp": -5.912760478754838,
+                "std_delta_logp": 5.5736551943773875,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.10416666666666667,
+                "mean_delta_logp": -5.945312486495823,
+                "std_delta_logp": 5.843201569359539,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.10416666666666667,
+                "mean_delta_logp": -4.859375059604645,
+                "std_delta_logp": 4.931315385083751,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          },
+          {
+            "rep": 1,
+            "n_cal": 32,
+            "eval_size": 96,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.08333333333333333,
+                "mean_delta_logp": -5.214192744344473,
+                "std_delta_logp": 5.480112887330741,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0625,
+                "mean_delta_logp": -5.333984370653828,
+                "std_delta_logp": 5.617332865429306,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.22916666666666666,
+                "mean_delta_logp": -3.4726563052196675,
+                "std_delta_logp": 8.281779619720377,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.11458333333333333,
+                "mean_delta_logp": -8.70442709326744,
+                "std_delta_logp": 8.590929847094722,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.07291666666666667,
+                "mean_delta_logp": -5.313802054772775,
+                "std_delta_logp": 5.581173109938231,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.08333333333333333,
+                "mean_delta_logp": -9.671223978201548,
+                "std_delta_logp": 9.408772734976777,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.10416666666666667,
+                "mean_delta_logp": -2.8138020584980645,
+                "std_delta_logp": 3.4462008715338786,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          },
+          {
+            "rep": 2,
+            "n_cal": 32,
+            "eval_size": 96,
+            "methods": {
+              "whole_residual": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.07291666666666667,
+                "mean_delta_logp": -5.705078190813462,
+                "std_delta_logp": 5.600189187366435,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "fixed_pca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.052083333333333336,
+                "mean_delta_logp": -5.818359386175871,
+                "std_delta_logp": 5.720870485830366,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_trainpca": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.2708333333333333,
+                "mean_delta_logp": -2.6881510434128963,
+                "std_delta_logp": 7.790899776625335,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.11458333333333333,
+                "mean_delta_logp": -8.19010423620542,
+                "std_delta_logp": 8.11536857284199,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "refit_pca_oracle": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.0625,
+                "mean_delta_logp": -5.7721353595455485,
+                "std_delta_logp": 5.6920552629535335,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_shuffled_calbasis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.10416666666666667,
+                "mean_delta_logp": -11.886067698399225,
+                "std_delta_logp": 12.136508537572102,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              },
+              "ridge_wrong_surface_basis": {
+                "flip_to_cf_rate": 0.0,
+                "cf_preferred_rate": 0.08333333333333333,
+                "mean_delta_logp": -4.4654947717984514,
+                "std_delta_logp": 4.8480480485013935,
+                "n_valid": 96,
+                "n_total": 96,
+                "layer": 24,
+                "hook_point": "resid_post"
+              }
+            }
+          }
+        ],
+        "aggregates": {
+          "whole_residual": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.0763888888888889,
+              "std": 0.006014065304058597,
+              "ci95": 0.014940972222222211,
+              "ci95_low": 0.061447916666666685,
+              "ci95_high": 0.0913298611111111,
+              "values": [
+                0.07291666666666667,
+                0.08333333333333333,
+                0.07291666666666667
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -5.58007817549838,
+              "std": 0.3221202695603728,
+              "ci95": 0.8002556933441254,
+              "ci95_low": -6.380333868842505,
+              "ci95_high": -4.7798224821542545,
+              "values": [
+                -5.820963591337204,
+                -5.214192744344473,
+                -5.705078190813462
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 5.52468391339029,
+              "std": 0.06574401286953453,
+              "ci95": 0.16333036314026103,
+              "ci95_low": 5.361353550250029,
+              "ci95_high": 5.688014276530551,
+              "values": [
+                5.493749665473694,
+                5.480112887330741,
+                5.600189187366435
+              ]
+            }
+          },
+          "fixed_pca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.05555555555555556,
+              "std": 0.0060140653040586,
+              "ci95": 0.01494097222222222,
+              "ci95_low": 0.04061458333333334,
+              "ci95_high": 0.07049652777777778,
+              "values": [
+                0.052083333333333336,
+                0.0625,
+                0.052083333333333336
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -5.699435766372415,
+              "std": 0.32285716213016125,
+              "ci95": 0.8020863837106802,
+              "ci95_low": -6.501522150083095,
+              "ci95_high": -4.8973493826617345,
+              "values": [
+                -5.945963542287548,
+                -5.333984370653828,
+                -5.818359386175871
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 5.644131414030724,
+              "std": 0.06745777644247276,
+              "ci95": 0.16758793146454357,
+              "ci95_low": 5.47654348256618,
+              "ci95_high": 5.811719345495268,
+              "values": [
+                5.594190890832502,
+                5.617332865429306,
+                5.720870485830366
+              ]
+            }
+          },
+          "ridge_trainpca": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.2569444444444444,
+              "std": 0.0240562612162344,
+              "ci95": 0.05976388888888888,
+              "ci95_low": 0.19718055555555553,
+              "ci95_high": 0.3167083333333333,
+              "values": [
+                0.2708333333333333,
+                0.22916666666666666,
+                0.2708333333333333
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -3.1082899638374024,
+              "std": 0.39521520957624456,
+              "ci95": 0.9818482456606304,
+              "ci95_low": -4.090138209498033,
+              "ci95_high": -2.126441718176772,
+              "values": [
+                -3.1640625428796434,
+                -3.4726563052196675,
+                -2.6881510434128963
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 8.052238985581283,
+              "std": 0.24697999333861118,
+              "ci95": 0.6135818341424618,
+              "ci95_low": 7.438657151438822,
+              "ci95_high": 8.665820819723745,
+              "values": [
+                8.084037560398137,
+                8.281779619720377,
+                7.790899776625335
+              ]
+            }
+          },
+          "ridge_calbasis": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.10416666666666667,
+              "std": 0.018042195912175808,
+              "ci95": 0.04482291666666667,
+              "ci95_low": 0.05934375,
+              "ci95_high": 0.14898958333333334,
+              "values": [
+                0.08333333333333333,
+                0.11458333333333333,
+                0.11458333333333333
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -8.674479196468988,
+              "std": 0.47011697196682634,
+              "ci95": 1.1679295558382803,
+              "ci95_low": -9.842408752307268,
+              "ci95_high": -7.506549640630708,
+              "values": [
+                -9.128906259934107,
+                -8.70442709326744,
+                -8.19010423620542
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 8.160831450667542,
+              "std": 0.4092651866695699,
+              "ci95": 1.016753140579641,
+              "ci95_low": 7.1440783100879015,
+              "ci95_high": 9.177584591247184,
+              "values": [
+                7.776195932065915,
+                8.590929847094722,
+                8.11536857284199
+              ]
+            }
+          },
+          "refit_pca_oracle": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.06944444444444445,
+              "std": 0.0060140653040586045,
+              "ci95": 0.014940972222222229,
+              "ci95_low": 0.05450347222222222,
+              "ci95_high": 0.08438541666666667,
+              "values": [
+                0.07291666666666667,
+                0.07291666666666667,
+                0.0625
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -5.6662326310243865,
+              "std": 0.31320814061249974,
+              "ci95": 0.7781149508814232,
+              "ci95_low": -6.444347581905809,
+              "ci95_high": -4.8881176801429636,
+              "values": [
+                -5.912760478754838,
+                -5.313802054772775,
+                -5.7721353595455485
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 5.615627855756384,
+              "std": 0.06629472974342814,
+              "ci95": 0.16469853011204308,
+              "ci95_low": 5.450929325644341,
+              "ci95_high": 5.780326385868427,
+              "values": [
+                5.5736551943773875,
+                5.581173109938231,
+                5.6920552629535335
+              ]
+            }
+          },
+          "ridge_shuffled_calbasis": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.09722222222222222,
+              "std": 0.012028130608117209,
+              "ci95": 0.029881944444444457,
+              "ci95_low": 0.06734027777777776,
+              "ci95_high": 0.12710416666666668,
+              "values": [
+                0.10416666666666667,
+                0.08333333333333333,
+                0.10416666666666667
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -9.1675347210322,
+              "std": 3.002235878937599,
+              "ci95": 7.458569304442741,
+              "ci95_low": -16.62610402547494,
+              "ci95_high": -1.708965416589458,
+              "values": [
+                -5.945312486495823,
+                -9.671223978201548,
+                -11.886067698399225
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 9.12949428063614,
+              "std": 3.155934962944004,
+              "ci95": 7.840409811424093,
+              "ci95_low": 1.289084469212046,
+              "ci95_high": 16.969904092060233,
+              "values": [
+                5.843201569359539,
+                9.408772734976777,
+                12.136508537572102
+              ]
+            }
+          },
+          "ridge_wrong_surface_basis": {
+            "flip_to_cf_rate": {
+              "mean": 0.0,
+              "std": 0.0,
+              "ci95": 0.0,
+              "ci95_low": 0.0,
+              "ci95_high": 0.0,
+              "values": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "cf_preferred_rate": {
+              "mean": 0.09722222222222222,
+              "std": 0.012028130608117209,
+              "ci95": 0.029881944444444457,
+              "ci95_low": 0.06734027777777776,
+              "ci95_high": 0.12710416666666668,
+              "values": [
+                0.10416666666666667,
+                0.10416666666666667,
+                0.08333333333333333
+              ]
+            },
+            "mean_delta_logp": {
+              "mean": -4.046223963300387,
+              "std": 1.0853263259766672,
+              "ci95": 2.696317660122614,
+              "ci95_low": -6.742541623423001,
+              "ci95_high": -1.3499063031777734,
+              "values": [
+                -4.859375059604645,
+                -2.8138020584980645,
+                -4.4654947717984514
+              ]
+            },
+            "std_delta_logp": {
+              "mean": 4.408521435039675,
+              "std": 0.8344333481740553,
+              "ci95": 2.073014649167661,
+              "ci95_low": 2.3355067858720138,
+              "ci95_high": 6.481536084207336,
+              "values": [
+                4.931315385083751,
+                3.4462008715338786,
+                4.8480480485013935
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

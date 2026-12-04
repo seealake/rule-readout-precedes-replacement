@@ -1,0 +1,186 @@
+New grouped-split rebuttal results (not a restatement of the original paper's sample counts).
+Model precision, grouped splits and seed-specific prompt counts are recorded below.
+Primary normalized onsets use probe chance and zero flip as baselines. Observed-L0 normalization is reported separately.
+Confidence intervals below resample original rule/query groups across seeds, retaining repeated observations together.
+Pooled Wilson intervals in the JSON are descriptive and do not model cross-seed dependence.
+
+gemma3_12b_it:
+Precision: bfloat16, quantized=False; train/validation/test prompt counts: [(150, 30, 90)]; seeds [42, 123, 777].
+Natural base/CF correct: 270/270 and 270/270; unedited CF-target hits: 50/270. The 270 test observations cover 210 unique base prompts, 248 unique pairs and 42 original groups.
+Actual-flip scan, answer_window: L0=0/270; L9=0/270; L17=0/270; L24=0/270; L27=2/270; L28=7/270; L29=212/270; L30=213/270; L32=215/270; L47=220/270.
+L29 answer_window: actual flips \(212/270=0.7852\), group-bootstrap 95% CI [0.7192, 0.8449]; different-target flips 212/220.
+Per-seed onset pairs below are ordered as seeds [42, 123, 777]. NR means no onset under that criterion; flat@L0 means no additional range above the initial value, not absence of readable information.
+marker_readout_answer_window_replacement, raw_l1_fixed: primary half-range (27,29), (27,29), (27,29); observed-L0 sensitivity (27,29), (27,29), (27,29).
+marker_readout_answer_window_replacement, scaled_l1_fixed: primary half-range (24,29), (24,29), (24,29); observed-L0 sensitivity (24,29), (24,29), (24,29).
+marker_readout_answer_window_replacement, scaled_l1_tuned: primary half-range (5,29), (5,29), (5,29); observed-L0 sensitivity (5,29), (5,29), (5,29).
+marker_readout_answer_window_replacement, scaled_l2_tuned: primary half-range (5,29), (5,29), (5,29); observed-L0 sensitivity (5,29), (5,29), (5,29).
+Fit diagnostics, marker raw_l1_fixed: train accuracy range 0.1667–0.9867; 6/42 jobs at/below chance on training; 0/42 nonconverged; selected C counts {'0.1': 42}.
+Fit diagnostics, marker scaled_l1_fixed: train accuracy range 0.1600–0.9067; 3/42 jobs at/below chance on training; 0/42 nonconverged; selected C counts {'0.1': 42}.
+Fit diagnostics, marker scaled_l1_tuned: train accuracy range 1.0000–1.0000; 0/42 jobs at/below chance on training; 0/42 nonconverged; selected C counts {'1.0': 15, '10.0': 27}.
+Fit diagnostics, marker scaled_l2_tuned: train accuracy range 1.0000–1.0000; 0/42 jobs at/below chance on training; 0/42 nonconverged; selected C counts {'0.01': 12, '0.1': 27, '1.0': 3}.
+
+gemma3_4b_it:
+Precision: bfloat16, quantized=False; train/validation/test prompt counts: [(150, 30, 90)]; seeds [42, 123, 777].
+Natural base/CF correct: 269/270 and 270/270; unedited CF-target hits: 51/270. The 270 test observations cover 210 unique base prompts, 248 unique pairs and 42 original groups.
+Actual-flip scan, answer_window: L0=0/270; L5=0/270; L9=0/270; L14=0/270; L17=6/270; L20=7/270; L22=6/270; L23=219/270; L24=219/270; L29=219/270; L33=219/270.
+Actual-flip scan, final_prompt: L0=0/270; L5=0/270; L9=0/270; L14=0/270; L17=0/270; L20=0/270; L22=1/270; L23=121/270; L24=123/270; L29=219/270; L33=219/270.
+Actual-flip scan, marker: L22=0/270; L23=0/270.
+L23 answer_window: actual flips \(219/270=0.8111\), group-bootstrap 95% CI [0.7481, 0.8667]; different-target flips 219/220.
+L23 final_prompt: actual flips \(121/270=0.4481\), group-bootstrap 95% CI [0.3585, 0.5439]; different-target flips 121/220.
+L23 marker: actual flips \(0/270=0.0000\), group-bootstrap 95% CI [0.0000, 0.0000]; different-target flips 0/220.
+Per-seed onset pairs below are ordered as seeds [42, 123, 777]. NR means no onset under that criterion; flat@L0 means no additional range above the initial value, not absence of readable information.
+exact_same_final_prompt_token, raw_l1_fixed: primary half-range (20,23), (20,23), (20,29); observed-L0 sensitivity (20,23), (20,23), (20,29).
+exact_same_final_prompt_token, scaled_l1_fixed: primary half-range (9,23), (5,23), (9,29); observed-L0 sensitivity (9,23), (5,23), (9,29).
+exact_same_final_prompt_token, scaled_l1_tuned: primary half-range (5,23), (5,23), (5,29); observed-L0 sensitivity (9,23), (5,23), (9,29).
+exact_same_final_prompt_token, scaled_l2_tuned: primary half-range (5,23), (5,23), (5,29); observed-L0 sensitivity (9,23), (5,23), (9,29).
+exact_same_marker_token, raw_l1_fixed: primary half-range (22,NR), (22,NR), (17,NR); observed-L0 sensitivity (22,NR), (22,NR), (17,NR).
+exact_same_marker_token, scaled_l1_fixed: primary half-range (14,NR), (14,NR), (17,NR); observed-L0 sensitivity (17,NR), (14,NR), (17,NR).
+exact_same_marker_token, scaled_l1_tuned: primary half-range (5,NR), (5,NR), (5,NR); observed-L0 sensitivity (5,NR), (5,NR), (5,NR).
+exact_same_marker_token, scaled_l2_tuned: primary half-range (5,NR), (5,NR), (5,NR); observed-L0 sensitivity (5,NR), (5,NR), (5,NR).
+marker_readout_answer_window_replacement, raw_l1_fixed: primary half-range (22,23), (22,23), (17,23); observed-L0 sensitivity (22,23), (22,23), (17,23).
+marker_readout_answer_window_replacement, scaled_l1_fixed: primary half-range (14,23), (14,23), (17,23); observed-L0 sensitivity (17,23), (14,23), (17,23).
+marker_readout_answer_window_replacement, scaled_l1_tuned: primary half-range (5,23), (5,23), (5,23); observed-L0 sensitivity (5,23), (5,23), (5,23).
+marker_readout_answer_window_replacement, scaled_l2_tuned: primary half-range (5,23), (5,23), (5,23); observed-L0 sensitivity (5,23), (5,23), (5,23).
+Fit diagnostics, final_prompt raw_l1_fixed: train accuracy range 0.1600–0.9533; 5/33 jobs at/below chance on training; 0/33 nonconverged; selected C counts {'0.1': 33}.
+Fit diagnostics, final_prompt scaled_l1_fixed: train accuracy range 0.4000–0.8133; 0/33 jobs at/below chance on training; 0/33 nonconverged; selected C counts {'0.1': 33}.
+Fit diagnostics, final_prompt scaled_l1_tuned: train accuracy range 0.9933–1.0000; 0/33 jobs at/below chance on training; 0/33 nonconverged; selected C counts {'1.0': 8, '10.0': 25}.
+Fit diagnostics, final_prompt scaled_l2_tuned: train accuracy range 0.9800–1.0000; 0/33 jobs at/below chance on training; 0/33 nonconverged; selected C counts {'0.01': 12, '0.1': 17, '1.0': 2, '10.0': 2}.
+Fit diagnostics, marker raw_l1_fixed: train accuracy range 0.1667–0.8067; 4/33 jobs at/below chance on training; 0/33 nonconverged; selected C counts {'0.1': 33}.
+Fit diagnostics, marker scaled_l1_fixed: train accuracy range 0.1667–0.6533; 2/33 jobs at/below chance on training; 0/33 nonconverged; selected C counts {'0.1': 33}.
+Fit diagnostics, marker scaled_l1_tuned: train accuracy range 0.1667–1.0000; 1/33 jobs at/below chance on training; 0/33 nonconverged; selected C counts {'0.01': 1, '1.0': 6, '10.0': 26}.
+Fit diagnostics, marker scaled_l2_tuned: train accuracy range 0.9200–1.0000; 0/33 jobs at/below chance on training; 0/33 nonconverged; selected C counts {'0.01': 6, '0.1': 24, '1.0': 2, '10.0': 1}.
+Conditional true-rule probe, seed 123, L23 final_prompt: accuracy 0.8056, group-bootstrap 95% CI [0.7222, 0.8889], shuffled-label accuracy 0.4306, n=72.
+Conditional true-rule probe, seed 123, L23 marker: accuracy 0.7222, group-bootstrap 95% CI [0.6389, 0.8056], shuffled-label accuracy 0.5139, n=72.
+Conditional true-rule probe, seed 42, L23 final_prompt: accuracy 0.8056, group-bootstrap 95% CI [0.6944, 0.9028], shuffled-label accuracy 0.5000, n=72.
+Conditional true-rule probe, seed 42, L23 marker: accuracy 0.7917, group-bootstrap 95% CI [0.6944, 0.8750], shuffled-label accuracy 0.5139, n=72.
+Conditional true-rule probe, seed 777, L23 final_prompt: accuracy 0.8889, group-bootstrap 95% CI [0.8194, 0.9583], shuffled-label accuracy 0.4167, n=72.
+Conditional true-rule probe, seed 777, L23 marker: accuracy 0.7778, group-bootstrap 95% CI [0.6806, 0.8611], shuffled-label accuracy 0.4861, n=72.
+Full-residual conditional rule probe, pooled L23 final_prompt: 180/216=0.8333, group-bootstrap 95% CI [0.7794, 0.8846]; shuffle=0.4491, chance=0.5000.
+Full-residual conditional rule probe, pooled L23 marker: 165/216=0.7639, group-bootstrap 95% CI [0.7115, 0.8170]; shuffle=0.5046, chance=0.5000.
+Geometry comparison at L23, rank 2, coordinates=marker, edit window=answer_window:
+paired_svd: flips 138/270=0.5111, group-bootstrap 95% CI [0.4038, 0.6189].
+answer_centroids: flips 140/270=0.5185, group-bootstrap 95% CI [0.4143, 0.6231].
+random: flips 0/270=0.0000, group-bootstrap 95% CI [0.0000, 0.0000].
+answer_centroids_normmatched: flips 139/270=0.5148, group-bootstrap 95% CI [0.4095, 0.6208].
+random_normmatched: flips 0/270=0.0000, group-bootstrap 95% CI [0.0000, 0.0000].
+unprojected_marker_delta: flips 144/270=0.5333, group-bootstrap 95% CI [0.4308, 0.6364].
+Paired flip-rate difference, answer_centroids minus paired SVD: 0.0074, group-bootstrap 95% CI [0.0000, 0.0196].
+Paired flip-rate difference, random minus paired SVD: -0.5111, group-bootstrap 95% CI [-0.6189, -0.4038].
+Paired flip-rate difference, answer_centroids_normmatched minus paired SVD: 0.0037, group-bootstrap 95% CI [0.0000, 0.0120].
+Paired flip-rate difference, random_normmatched minus paired SVD: -0.5111, group-bootstrap 95% CI [-0.6189, -0.4038].
+Paired flip-rate difference, unprojected_marker_delta minus paired SVD: 0.0222, group-bootstrap 95% CI [0.0000, 0.0500].
+Seed 42, answer_centroids/paired-SVD plane overlap: 0.997579; principal angles (2.481, 3.123) degrees.
+Seed 42, random/paired-SVD plane overlap: 0.001380; principal angles (86.988, 89.960) degrees.
+Seed 123, answer_centroids/paired-SVD plane overlap: 0.998295; principal angles (2.032, 2.659) degrees.
+Seed 123, random/paired-SVD plane overlap: 0.001281; principal angles (87.100, 89.924) degrees.
+Seed 777, answer_centroids/paired-SVD plane overlap: 0.998192; principal angles (2.256, 2.606) degrees.
+Seed 777, random/paired-SVD plane overlap: 0.001301; principal angles (87.077, 89.961) degrees.
+The following conditional probes use projected plane coordinates; full-residual results are reported separately above.
+paired_svd plane conditional rule accuracy by seed: 0.5139, 0.5139, 0.5417; pooled 113/216=0.5231, group-bootstrap 95% CI [0.4858, 0.5637]; shuffle=0.5231, chance=0.5000.
+answer_centroids plane conditional rule accuracy by seed: 0.5139, 0.5417, 0.5417; pooled 115/216=0.5324, group-bootstrap 95% CI [0.4953, 0.5714]; shuffle=0.5185, chance=0.5000.
+random plane conditional rule accuracy by seed: 0.5139, 0.5833, 0.5139; pooled 116/216=0.5370, group-bootstrap 95% CI [0.5000, 0.5714]; shuffle=0.5000, chance=0.5000.
+
+qwen25_3b_instruct:
+Precision: bfloat16, quantized=False; train/validation/test prompt counts: [(150, 30, 90)]; seeds [42, 123, 777].
+Natural base/CF correct: 270/270 and 270/270; unedited CF-target hits: 50/270. The 270 test observations cover 210 unique base prompts, 248 unique pairs and 42 original groups.
+Actual-flip scan, answer_window: L0=0/270; L16=0/270; L24=0/270; L28=0/270; L29=0/270; L30=1/270; L31=178/270; L32=220/270; L35=220/270.
+L32 answer_window: actual flips \(220/270=0.8148\), group-bootstrap 95% CI [0.7547, 0.8680]; different-target flips 220/220.
+Per-seed onset pairs below are ordered as seeds [42, 123, 777]. NR means no onset under that criterion; flat@L0 means no additional range above the initial value, not absence of readable information.
+marker_readout_answer_window_replacement, raw_l1_fixed: primary half-range (32,31), (33,31), (31,31); observed-L0 sensitivity (32,31), (33,31), (31,31).
+marker_readout_answer_window_replacement, scaled_l1_fixed: primary half-range (0,31), (0,31), (0,31); observed-L0 sensitivity (flat@L0,31), (flat@L0,31), (flat@L0,31).
+marker_readout_answer_window_replacement, scaled_l1_tuned: primary half-range (0,31), (0,31), (0,31); observed-L0 sensitivity (flat@L0,31), (4,31), (20,31).
+marker_readout_answer_window_replacement, scaled_l2_tuned: primary half-range (0,31), (0,31), (0,31); observed-L0 sensitivity (flat@L0,31), (4,31), (24,31).
+Fit diagnostics, marker raw_l1_fixed: train accuracy range 0.1667–0.2867; 27/39 jobs at/below chance on training; 0/39 nonconverged; selected C counts {'0.1': 39}.
+Fit diagnostics, marker scaled_l1_fixed: train accuracy range 0.2200–0.4533; 0/39 jobs at/below chance on training; 0/39 nonconverged; selected C counts {'0.1': 39}.
+Fit diagnostics, marker scaled_l1_tuned: train accuracy range 1.0000–1.0000; 0/39 jobs at/below chance on training; 0/39 nonconverged; selected C counts {'1.0': 2, '10.0': 37}.
+Fit diagnostics, marker scaled_l2_tuned: train accuracy range 1.0000–1.0000; 0/39 jobs at/below chance on training; 0/39 nonconverged; selected C counts {'0.01': 2, '0.1': 24, '1.0': 11, '10.0': 2}.
+
+Explicit-score-condition followups:
+Legacy probe factor check using the existing local bf16 activation cache.
+Model: google/gemma-3-4b-it; revision: 093f9f388b31de276ce2de164bdc2081324b9767.
+S7 inputs are archived files. S3-style inputs reconstruct the current formal-probe split recipe; they are not an archived S3 dataset.
+All cells use marker activations, L1/SAGA, C=0.1 and optimization seed 0.
+S3 stopping: max_iter=3000, tol=0.001. S7 stopping: max_iter=5000, tol=0.0001.
+The original S3 optimization RNG was unspecified; seed 0 is held fixed here to isolate the compared factors.
+Ordered prompt/label lists agree between the two sources by seed: {'42': True, '123': True, '777': True}.
+Unique fits: 24; source-labeled cells: 48. Identical fitting inputs are computed once.
+Seed 42: train=1000, test=90, unique base prompts train/test=269/79; test rows seen in train=86/90.
+Seed 123: train=1000, test=90, unique base prompts train/test=270/77; test rows seen in train=90/90.
+Seed 777: train=1000, test=90, unique base prompts train/test=270/75; test rows seen in train=90/90.
+L5 test accuracies, seed order [42, 123, 777]:
+raw, s3_stopping: 0.1333/0.1444/0.1111; mean=0.1296; converged=True/True/True.
+raw, s7_stopping: 0.1778/0.1778/0.2111; mean=0.1889; converged=False/False/False.
+scaled, s3_stopping: 0.8778/0.9333/0.9667; mean=0.9259; converged=True/True/True.
+scaled, s7_stopping: 0.9111/0.9111/0.9556; mean=0.9259; converged=True/True/True.
+L23 test accuracies, seed order [42, 123, 777]:
+raw, s3_stopping: 0.9889/0.9556/0.9556; mean=0.9667; converged=True/True/True.
+raw, s7_stopping: 1.0000/1.0000/1.0000; mean=1.0000; converged=True/True/True.
+scaled, s3_stopping: 1.0000/1.0000/0.9778; mean=0.9926; converged=True/True/True.
+scaled, s7_stopping: 1.0000/1.0000/0.9778; mean=0.9926; converged=True/True/True.
+Independent grouped-split results are retained separately: results/rebuttal_v1/gemma3_4b_it/probe_analysis/summary.json.
+Early-to-writer tests: m=log p(CF answer)-log p(base answer); all differences below are paired changes in nats.
+natural_cf_h3_answer_window: flips 219/270; margin change 26.1431 [24.0496,28.1195].
+natural_cf_h3_marker: flips 0/270; margin change 0.6861 [0.5986,0.7763].
+natural_cf_h0_answer_window: flips 0/270; margin change 0.0431 [0.0131,0.0750].
+L17_marker_early: flips 0/270; margin change 0.0093 [-0.0192,0.0382].
+L17_marker_block_h3: flips 0/270; margin change -0.0046 [-0.0335,0.0236].
+L17_marker_transfer_h3: flips 0/270; margin change 0.0056 [-0.0224,0.0364].
+L17_marker_block_h0: flips 0/270; margin change -0.0083 [-0.0393,0.0232].
+L17_marker_transfer_h0: flips 0/270; margin change -0.0014 [-0.0279,0.0259].
+L17_answer_window_early: flips 6/270; margin change 1.8870 [1.2774,2.5213].
+L17_answer_window_block_h3: flips 0/270; margin change 0.6870 [0.4245,0.9514].
+L17_answer_window_transfer_h3: flips 1/270; margin change 0.8037 [0.3668,1.2827].
+L17_answer_window_block_h0: flips 7/270; margin change 1.9282 [1.3136,2.5670].
+L17_answer_window_transfer_h0: flips 0/270; margin change -0.0083 [-0.0335,0.0180].
+L22_marker_early: flips 0/270; margin change 0.0356 [0.0054,0.0668].
+L22_marker_block_h3: flips 0/270; margin change 0.0116 [-0.0123,0.0365].
+L22_marker_transfer_h3: flips 0/270; margin change 0.0250 [-0.0056,0.0579].
+L22_marker_block_h0: flips 0/270; margin change 0.0324 [0.0036,0.0603].
+L22_marker_transfer_h0: flips 0/270; margin change -0.0023 [-0.0271,0.0214].
+L22_answer_window_early: flips 6/270; margin change 1.7398 [1.1625,2.3458].
+L22_answer_window_block_h3: flips 0/270; margin change 0.7296 [0.4837,0.9819].
+L22_answer_window_transfer_h3: flips 0/270; margin change 0.5389 [0.1755,0.9103].
+L22_answer_window_block_h0: flips 6/270; margin change 1.7231 [1.1454,2.3399].
+L22_answer_window_transfer_h0: flips 0/270; margin change 0.0134 [-0.0173,0.0473].
+L17_marker, total_early_effect: 0.0093 [-0.0192,0.0382] nats.
+L17_marker, blocked_by_h3: 0.0139 [-0.0101,0.0373] nats.
+L17_marker, transferred_by_h3: 0.0056 [-0.0224,0.0364] nats.
+L17_marker, blocked_by_h0: 0.0176 [-0.0096,0.0447] nats.
+L17_marker, transferred_by_h0: -0.0014 [-0.0279,0.0259] nats.
+L17_marker, h3_vs_h0_blocking: -0.0037 [-0.0187,0.0111] nats.
+L17_marker, h3_vs_h0_transfer: 0.0069 [-0.0102,0.0237] nats.
+L17_answer_window, total_early_effect: 1.8870 [1.2774,2.5213] nats.
+L17_answer_window, blocked_by_h3: 1.2000 [0.6861,1.7715] nats.
+L17_answer_window, transferred_by_h3: 0.8037 [0.3668,1.2827] nats.
+L17_answer_window, blocked_by_h0: -0.0412 [-0.0750,-0.0064] nats.
+L17_answer_window, transferred_by_h0: -0.0083 [-0.0335,0.0180] nats.
+L17_answer_window, h3_vs_h0_blocking: 1.2412 [0.7255,1.8132] nats.
+L17_answer_window, h3_vs_h0_transfer: 0.8120 [0.3696,1.2868] nats.
+L22_marker, total_early_effect: 0.0356 [0.0054,0.0668] nats.
+L22_marker, blocked_by_h3: 0.0241 [-0.0005,0.0481] nats.
+L22_marker, transferred_by_h3: 0.0250 [-0.0056,0.0579] nats.
+L22_marker, blocked_by_h0: 0.0032 [-0.0171,0.0236] nats.
+L22_marker, transferred_by_h0: -0.0023 [-0.0271,0.0214] nats.
+L22_marker, h3_vs_h0_blocking: 0.0208 [-0.0095,0.0510] nats.
+L22_marker, h3_vs_h0_transfer: 0.0273 [-0.0000,0.0553] nats.
+L22_answer_window, total_early_effect: 1.7398 [1.1625,2.3458] nats.
+L22_answer_window, blocked_by_h3: 1.0102 [0.5433,1.5133] nats.
+L22_answer_window, transferred_by_h3: 0.5389 [0.1755,0.9103] nats.
+L22_answer_window, blocked_by_h0: 0.0167 [-0.0151,0.0454] nats.
+L22_answer_window, transferred_by_h0: 0.0134 [-0.0173,0.0473] nats.
+L22_answer_window, h3_vs_h0_blocking: 0.9935 [0.5307,1.4934] nats.
+L22_answer_window, h3_vs_h0_transfer: 0.5255 [0.1669,0.8912] nats.
+Frozen layer-specific probes reuse previously selected C; their original test predictions are reproduced exactly.
+CF-rule readout after L17_answer_window_early, at final_prompt: L17:0.9222, L20:0.8111, L22:0.6556, L23:0.3889, L29:0.2037, L33:0.1704.
+CF-rule readout after L17_answer_window_early, at marker: L17:0.9815, L20:0.5407, L22:0.3074, L23:0.1111, L29:0.0778, L33:0.0444.
+CF-rule readout after L17_marker_early, at final_prompt: L17:0.0037, L20:0.0259, L22:0.0407, L23:0.0370, L29:0.0222, L33:0.0296.
+CF-rule readout after L17_marker_early, at marker: L17:0.9815, L20:0.5407, L22:0.3074, L23:0.1111, L29:0.0778, L33:0.0444.
+CF-rule readout after L22_answer_window_early, at final_prompt: L22:0.8889, L23:0.4778, L29:0.2370, L33:0.1778.
+CF-rule readout after L22_answer_window_early, at marker: L22:0.8667, L23:0.5222, L29:0.2815, L33:0.1778.
+CF-rule readout after L22_marker_early, at final_prompt: L22:0.0407, L23:0.0370, L29:0.0185, L33:0.0407.
+CF-rule readout after L22_marker_early, at marker: L22:0.8667, L23:0.5222, L29:0.2815, L33:0.1778.
+Direct output-row control, output_rows: 6/270, group-bootstrap 95% CI [0.0037,0.0519].
+Paired-SVD minus output_rows: 0.4889 [0.3889,0.5887].
+Direct output-row control, output_rows_normmatched: 101/270, group-bootstrap 95% CI [0.2778,0.4725].
+Paired-SVD minus output_rows_normmatched: 0.1370 [0.0949,0.1811].
+The output-row controls and the previously reported learned answer-centroid comparison are distinct comparisons; both remain in the report.

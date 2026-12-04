@@ -1,0 +1,327 @@
+{
+  "config": {
+    "model_config": "mistral_7b_instruct",
+    "boundary_layers": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28,
+      31
+    ],
+    "probe_layers": [
+      8,
+      16,
+      20,
+      24,
+      28,
+      31
+    ],
+    "direction3_bundle": "results/direction3_linear_ceiling/20260412_093331",
+    "direction3_subdir": "c3_1_rank_sweep",
+    "seeds": [
+      42,
+      123,
+      777
+    ],
+    "rank_grid": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "git_commit": "2bc5df1cd99ae15e10e1cf1ba1b256f8b6854aeb",
+    "timestamp": "2026-04-13 23:44:14"
+  },
+  "baseline": {
+    "per_seed": {
+      "42": {
+        "base_exact_match": 0.9888888888888889,
+        "cf_exact_match": 0.9666666666666667
+      },
+      "123": {
+        "base_exact_match": 0.9777777777777777,
+        "cf_exact_match": 0.9666666666666667
+      },
+      "777": {
+        "base_exact_match": 0.9777777777777777,
+        "cf_exact_match": 0.9777777777777777
+      }
+    },
+    "mean_base_exact_match": 0.9814814814814815,
+    "mean_cf_exact_match": 0.9703703703703703,
+    "gate_passed": true
+  },
+  "whole_residual": {
+    "pooled_flip_rate": 0.7444444444444445,
+    "pooled_flip_count": 201,
+    "pooled_n": 270,
+    "pooled_wilson95_low": 0.6892413418306098,
+    "pooled_wilson95_high": 0.7927893943788074,
+    "seed_mean_flip_rate": 0.7444444444444445,
+    "seed_bootstrap95": {
+      "mean": 0.7444444444444445,
+      "low": 0.7222222222222222,
+      "high": 0.7666666666666667,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.7444444444444445,
+        "cf_preferred_rate": 0.7666666666666667,
+        "mean_delta_logp": 7.928819432985943,
+        "std_delta_logp": 5.240417881074297,
+        "flip_count": 67,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6456235101244654,
+        "wilson95_high": 0.8232524062663082
+      },
+      {
+        "seed": 123,
+        "flip_to_cf_rate": 0.7222222222222222,
+        "cf_preferred_rate": 0.7333333333333333,
+        "mean_delta_logp": 4.797916665287792,
+        "std_delta_logp": 4.119704631570758,
+        "flip_count": 65,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6220477250293879,
+        "wilson95_high": 0.8042031080531336
+      },
+      {
+        "seed": 777,
+        "flip_to_cf_rate": 0.7666666666666667,
+        "cf_preferred_rate": 0.7777777777777778,
+        "mean_delta_logp": 7.968402809719231,
+        "std_delta_logp": 4.962245706808749,
+        "flip_count": 69,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6694829435426721,
+        "wilson95_high": 0.8420180561563537
+      }
+    ],
+    "n_seeds": 3
+  },
+  "rank2": {
+    "pooled_flip_rate": 0.27037037037037037,
+    "pooled_flip_count": 73,
+    "pooled_n": 270,
+    "pooled_wilson95_low": 0.2208878184233195,
+    "pooled_wilson95_high": 0.32629542937995526,
+    "seed_mean_flip_rate": 0.27037037037037037,
+    "seed_bootstrap95": {
+      "mean": 0.27037037037037037,
+      "low": 0.2222222222222222,
+      "high": 0.3333333333333333,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.3333333333333333,
+        "cf_preferred_rate": 0.36666666666666664,
+        "mean_delta_logp": -0.8048611031751433,
+        "std_delta_logp": 3.5289579221390626,
+        "flip_count": 30,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.24453505279444637,
+        "wilson95_high": 0.4357768223936625
+      },
+      {
+        "seed": 123,
+        "flip_to_cf_rate": 0.2222222222222222,
+        "cf_preferred_rate": 0.2222222222222222,
+        "mean_delta_logp": -2.403472200314152,
+        "std_delta_logp": 4.448159721443426,
+        "flip_count": 20,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.14871335473639324,
+        "wilson95_high": 0.31847310391045497
+      },
+      {
+        "seed": 777,
+        "flip_to_cf_rate": 0.25555555555555554,
+        "cf_preferred_rate": 0.3,
+        "mean_delta_logp": -1.5562499977224635,
+        "std_delta_logp": 3.7970777473350097,
+        "flip_count": 23,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.17674759373369173,
+        "wilson95_high": 0.3543764898755346
+      }
+    ],
+    "n_seeds": 3
+  },
+  "readout": {
+    "per_seed": {
+      "42": {
+        "best_probe_layer": 8,
+        "best_probe_acc": 0.13333333333333333,
+        "earliest_readable_layer": null
+      },
+      "123": {
+        "best_probe_layer": 24,
+        "best_probe_acc": 0.16111111111111112,
+        "earliest_readable_layer": null
+      },
+      "777": {
+        "best_probe_layer": 8,
+        "best_probe_acc": 0.16666666666666666,
+        "earliest_readable_layer": null
+      }
+    },
+    "mean_best_probe_acc": 0.1537037037037037
+  },
+  "per_seed": {
+    "42": {
+      "split_meta": {
+        "mode": "disjoint_random_support_with_train_repeats",
+        "estimated_support_size": 1080,
+        "test_samples": 90,
+        "train_total_samples": 990,
+        "train_unique_samples": 990,
+        "overlap_unique_samples": 0,
+        "split_seed": 42,
+        "task_version": "v2.2",
+        "ood_variant": "base",
+        "prompt_variant": "output",
+        "template_variant": "t1_current",
+        "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+        "train_unique_pool_samples": 990,
+        "train_repeated_samples": 10,
+        "requested_train_pool_samples": 1000,
+        "predictor_train_samples": 800,
+        "val_samples": 100,
+        "unused_pool_samples": 100,
+        "requested_test_samples": 90,
+        "actual_train_pool_samples": 1000,
+        "actual_test_samples": 90
+      },
+      "baseline": {
+        "base_exact_match": 0.9888888888888889,
+        "cf_exact_match": 0.9666666666666667
+      },
+      "best_layer": 28,
+      "boundary_layer": 20,
+      "whole_residual_at_best_layer": {
+        "flip_to_cf_rate": 0.7444444444444445,
+        "cf_preferred_rate": 0.7666666666666667,
+        "mean_delta_logp": 7.928819432985943,
+        "std_delta_logp": 5.240417881074297,
+        "flip_count": 67,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6456235101244654,
+        "wilson95_high": 0.8232524062663082
+      },
+      "best_probe_layer": 8,
+      "best_probe_acc": 0.13333333333333333,
+      "earliest_readable_layer": null
+    },
+    "123": {
+      "split_meta": {
+        "mode": "disjoint_random_support_with_train_repeats",
+        "estimated_support_size": 1080,
+        "test_samples": 90,
+        "train_total_samples": 990,
+        "train_unique_samples": 990,
+        "overlap_unique_samples": 0,
+        "split_seed": 123,
+        "task_version": "v2.2",
+        "ood_variant": "base",
+        "prompt_variant": "output",
+        "template_variant": "t1_current",
+        "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+        "train_unique_pool_samples": 990,
+        "train_repeated_samples": 10,
+        "requested_train_pool_samples": 1000,
+        "predictor_train_samples": 800,
+        "val_samples": 100,
+        "unused_pool_samples": 100,
+        "requested_test_samples": 90,
+        "actual_train_pool_samples": 1000,
+        "actual_test_samples": 90
+      },
+      "baseline": {
+        "base_exact_match": 0.9777777777777777,
+        "cf_exact_match": 0.9666666666666667
+      },
+      "best_layer": 20,
+      "boundary_layer": 20,
+      "whole_residual_at_best_layer": {
+        "flip_to_cf_rate": 0.7222222222222222,
+        "cf_preferred_rate": 0.7333333333333333,
+        "mean_delta_logp": 4.797916665287792,
+        "std_delta_logp": 4.119704631570758,
+        "flip_count": 65,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6220477250293879,
+        "wilson95_high": 0.8042031080531336
+      },
+      "best_probe_layer": 24,
+      "best_probe_acc": 0.16111111111111112,
+      "earliest_readable_layer": null
+    },
+    "777": {
+      "split_meta": {
+        "mode": "disjoint_random_support_with_train_repeats",
+        "estimated_support_size": 1080,
+        "test_samples": 90,
+        "train_total_samples": 990,
+        "train_unique_samples": 990,
+        "overlap_unique_samples": 0,
+        "split_seed": 777,
+        "task_version": "v2.2",
+        "ood_variant": "base",
+        "prompt_variant": "output",
+        "template_variant": "t1_current",
+        "fallback_reason": "Requested 1090 disjoint samples for v2.2, but the estimated support is 1080",
+        "train_unique_pool_samples": 990,
+        "train_repeated_samples": 10,
+        "requested_train_pool_samples": 1000,
+        "predictor_train_samples": 800,
+        "val_samples": 100,
+        "unused_pool_samples": 100,
+        "requested_test_samples": 90,
+        "actual_train_pool_samples": 1000,
+        "actual_test_samples": 90
+      },
+      "baseline": {
+        "base_exact_match": 0.9777777777777777,
+        "cf_exact_match": 0.9777777777777777
+      },
+      "best_layer": 28,
+      "boundary_layer": 20,
+      "whole_residual_at_best_layer": {
+        "flip_to_cf_rate": 0.7666666666666667,
+        "cf_preferred_rate": 0.7777777777777778,
+        "mean_delta_logp": 7.968402809719231,
+        "std_delta_logp": 4.962245706808749,
+        "flip_count": 69,
+        "n_total": 90,
+        "n_valid": 90,
+        "wilson95_low": 0.6694829435426721,
+        "wilson95_high": 0.8420180561563537
+      },
+      "best_probe_layer": 8,
+      "best_probe_acc": 0.16666666666666666,
+      "earliest_readable_layer": null
+    }
+  }
+}

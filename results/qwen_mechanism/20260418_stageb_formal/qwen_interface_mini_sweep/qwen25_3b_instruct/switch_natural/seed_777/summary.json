@@ -1,0 +1,28 @@
+{
+  "seed": 777,
+  "variant": "switch_natural",
+  "model": "qwen25_3b_instruct",
+  "baseline": {
+    "base_exact_match": 0.9666666666666667,
+    "cf_exact_match": 0.9666666666666667
+  },
+  "detected_boundary": 32,
+  "best_layer": 32,
+  "wr_at_known_boundary": 0.7222222222222222,
+  "layer_flips": {
+    "0": 0.0,
+    "8": 0.0,
+    "16": 0.0,
+    "20": 0.0,
+    "24": 0.0,
+    "28": 0.03333333333333333,
+    "31": 0.4888888888888889,
+    "32": 0.7222222222222222,
+    "35": 0.7222222222222222
+  },
+  "rank_layer": 32,
+  "rank_k": 4,
+  "rank_flip": 0.0,
+  "probe_layer": 30,
+  "probe_acc": 0.40555555555555556
+}

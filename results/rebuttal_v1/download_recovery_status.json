@@ -1,0 +1,18 @@
+{
+  "pid": 132254,
+  "started_at": "2026-10-25T04:19:51.953532+00:00",
+  "state": "complete",
+  "current_model": null,
+  "completed_models": [
+    "gemma3_4b_it",
+    "gemma3_12b_it",
+    "qwen25_3b_instruct"
+  ],
+  "total_models": 3,
+  "updated_at": "2026-10-25T05:24:33.279356+00:00",
+  "attempt": 1,
+  "partial_blob_bytes": 0,
+  "completed_weight_bytes": 6171926992,
+  "expected_weight_bytes": 6171926992,
+  "completed_at": "2026-10-25T05:24:33.279350+00:00"
+}

@@ -1,0 +1,122 @@
+{
+  "full_h3": {
+    "pooled_flip_rate": 0.774074074074074,
+    "pooled_flip_count": 209,
+    "pooled_n": 270,
+    "pooled_wilson95_low": 0.7205498475960366,
+    "pooled_wilson95_high": 0.8199088566387644,
+    "seed_mean_flip_rate": 0.7740740740740741,
+    "seed_bootstrap95": {
+      "mean": 0.7740740740740741,
+      "low": 0.7666666666666667,
+      "high": 0.7777777777777778,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.7777777777777778,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 70
+      },
+      {
+        "seed": 123,
+        "flip_to_cf_rate": 0.7666666666666667,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 69
+      },
+      {
+        "seed": 777,
+        "flip_to_cf_rate": 0.7777777777777778,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 70
+      }
+    ],
+    "n_seeds": 3
+  },
+  "direct_h3": {
+    "pooled_flip_rate": 0.774074074074074,
+    "pooled_flip_count": 209,
+    "pooled_n": 270,
+    "pooled_wilson95_low": 0.7205498475960366,
+    "pooled_wilson95_high": 0.8199088566387644,
+    "seed_mean_flip_rate": 0.7740740740740741,
+    "seed_bootstrap95": {
+      "mean": 0.7740740740740741,
+      "low": 0.7666666666666667,
+      "high": 0.7777777777777778,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.7777777777777778,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 70
+      },
+      {
+        "seed": 123,
+        "flip_to_cf_rate": 0.7666666666666667,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 69
+      },
+      {
+        "seed": 777,
+        "flip_to_cf_rate": 0.7777777777777778,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 70
+      }
+    ],
+    "n_seeds": 3
+  },
+  "l24_window": {
+    "pooled_flip_rate": 0.774074074074074,
+    "pooled_flip_count": 209,
+    "pooled_n": 270,
+    "pooled_wilson95_low": 0.7205498475960366,
+    "pooled_wilson95_high": 0.8199088566387644,
+    "seed_mean_flip_rate": 0.7740740740740741,
+    "seed_bootstrap95": {
+      "mean": 0.7740740740740741,
+      "low": 0.7666666666666667,
+      "high": 0.7777777777777778,
+      "alpha": 0.05,
+      "n_boot": 5000,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "seed": 42,
+        "flip_to_cf_rate": 0.7777777777777778,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 70
+      },
+      {
+        "seed": 123,
+        "flip_to_cf_rate": 0.7666666666666667,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 69
+      },
+      {
+        "seed": 777,
+        "flip_to_cf_rate": 0.7777777777777778,
+        "n_total": 90,
+        "n_valid": 90,
+        "flip_count": 70
+      }
+    ],
+    "n_seeds": 3
+  }
+}

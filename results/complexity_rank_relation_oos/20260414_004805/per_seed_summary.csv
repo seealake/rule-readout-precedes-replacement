@@ -1,0 +1,4 @@
+task_version,task_label,arity,seed,split_mode,actual_test_samples,gate_status,gate_pass,rule1_acc,rule2_acc,cf_output_changed_ratio,boundary_layer,operational_onset_layer,target_layer,whole_residual_flip,effective_rank,fit_rank,effective_rank_flip,best_observed_rank,margin_candidate_rank,saturation_rank_tost,saturation_status,sub_ceiling,same_r2_flip_rate
+v2.2_10x10,10x10,10,42,disjoint_random_support,90,pass,True,1.0,0.9777777777777777,0.8555555555555555,23,23,23,0.8111111111111111,12,12,0.7,12,12,12,tost_confirmed,False,
+v2.2_10x10,10x10,10,123,disjoint_random_support,90,pass,True,1.0,0.9444444444444444,0.8777777777777778,23,23,23,0.8222222222222222,16,16,0.6666666666666666,32,12,12,tost_confirmed,False,
+v2.2_10x10,10x10,10,777,disjoint_random_support,90,pass,True,1.0,0.9666666666666667,0.8555555555555555,23,23,23,0.8888888888888888,32,32,0.7111111111111111,32,12,12,tost_confirmed,False,
