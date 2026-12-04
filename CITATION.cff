@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this codebase or evidence archive in your research, please cite our paper."
+title: "Rule Readout Precedes Sufficient State Replacement in Language Models"
+authors:
+  - family-names: Wu
+    given-names: Yulong
+    email: ylw.wu@mail.utoronto.ca
+    affiliation: University of Toronto
+license: MIT
+repository-code: "https://github.com/seealake/rule-readout-precedes-replacement"
+preferred-citation:
+  type: conference-paper
+  title: "Rule Readout Precedes Sufficient State Replacement in Language Models"
+  authors:
+    - family-names: Wu
+      given-names: Yulong
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27)"
+  year: 2027

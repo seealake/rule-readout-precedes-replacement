@@ -1,4 +1,0 @@
-seed,layer_23_top_head,layer_24_top_head,baseline_flip_to_cf_rate,ablated_flip_to_cf_rate,necessity_score,flip_count,n_total
-42,3,0,0.7555555555555555,0.0,0.7555555555555555,0,90
-123,3,0,0.7555555555555555,0.0,0.7555555555555555,0,90
-777,3,0,0.7444444444444445,0.0,0.7444444444444445,0,90

@@ -1,4 +1,0 @@
-model,layer,low_rank_linear_predictor,linear_ceiling_rate,linear_best_rank,linear_ridge_rate,mlp_ceiling_rate,mlp_method,whole_residual_rate,linear_explains,nonlinear_explains
-gemma3_4b_it,23,0.07777777777777778,0.5703703703703704,16,0.08888888888888889,0.07777777777777778,mlp_hidden_16,0.7666666666666667,0.7439613526570048,0.10144927536231883
-gemma3_12b_it,29,0.15555555555555556,0.37777777777777777,8,,,,0.8,0.4722222222222222,
-qwen25_3b_instruct,32,0.0,0.0,64,,,,0.8,0.0,

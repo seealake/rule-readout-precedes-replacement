@@ -1,48 +1,90 @@
 # Rule Readout Precedes Sufficient State Replacement in Language Models
 
-Code, task generators, configurations, and archived outputs for *Rule Readout Precedes Sufficient State Replacement in Language Models* (AAAI-27). This study aligns linear probing with causal activation patching, low-rank subspace steering, and local dense/sparse autoencoder (SAE) interventions on in-context rule switching across five Transformer LLMs. The `results/` directory is a read-only archive of the paper runs; all experiment scripts write new outputs to `runs/` and `cache/`.
+Official code, task suites, causal intervention harnesses, and curated verification evidence for **Rule Readout Precedes Sufficient State Replacement in Language Models** (AAAI-27).
 
-## Quick verification (CPU)
+## Repository Structure
 
-The four paper figures and selected headline claims can be checked directly against `results/` without GPUs or model downloads:
-
-```bash
-pip install -e ".[dev]"
-
-# Unit tests (generators, evaluators, statistics, runtime & archive integrity)
-pytest -q
-
-# Verify selected headline metrics against archived JSON/CSV files
-python scripts/verify_paper_evidence.py
-
-# Regenerate the four paper figure PDFs into outputs/figures/
-python scripts/reproduce_figures.py
+```text
+rule-readout-precedes-replacement/
+├── configs/
+│   ├── model/                     # Checkpoints & layer grids (Gemma 3 4B/12B, Qwen 2.5 3B, Mistral 7B, Phi-3)
+│   └── experiment/                # Pinned matched-scan & early-pathway mediation specs
+├── results/                       # Read-only curated summary JSON/CSV evidence backing paper tables & figures
+├── scripts/
+│   ├── verify_paper_evidence.py   # Offline numerical check of headline paper claims against results/
+│   ├── reproduce_figures.py       # Regenerates Figs. 1–4 PDFs from results/ into outputs/figures/
+│   ├── make_fig1..4_*.py          # Per-figure builders
+│   ├── export_timing_protocols.py # Cross-protocol timing alignment CSV exporter
+│   ├── run_*.py                   # GPU experiment runners (write fresh runs to runs/ and cache/)
+│   └── analyze_*.py               # Offline probe fitting and early-pathway readout analysis
+├── src/
+│   ├── datasets/                  # 12 task generators & deterministic evaluators (RuleSwitch + extensions)
+│   ├── interventions/             # Residual patching, low-rank SVD, autoencoder & per-head PyTorch hooks
+│   ├── models/                    # Hugging Face loader, architecture helpers, YAML config loader
+│   ├── reporting/                 # Cluster bootstrap, Wilson CI, McNemar, paired TOST, TwoNN intrinsic dim
+│   └── runtime.py                 # Snapshot resolution and offline HF cache helpers
+└── tests/                         # Unit tests (generators, evaluators, hooks, statistics, evidence & -O checks)
 ```
 
-## Evidence map
+## Paper Evidence & Verification Map
 
-| Paper item | Saved outputs | Primary scripts |
-|---|---|---|
-| Fig. 1 (task schematic) | — | `scripts/make_fig1_task_schematic.py` |
-| Fig. 2, Table 1 (BF16 scans & probes) | `results/rebuttal_v1/report/report.json` | `scripts/run_matched_layer_scan.py`, `scripts/analyze_matched_probes.py`, `scripts/analyze_unscaled_probe_baselines.py`, `scripts/make_fig2_timing_dissociation.py` |
-| Fig. 3 (4B L23 circuit & L17 bridge) | `results/circuit_path_4b/`, `results/per_head_interchange/`, `results/rebuttal_v1/gemma3_4b_it/bridge/` | `scripts/run_circuit_path_4b.py`, `scripts/run_per_head_ablation.py`, `scripts/run_per_head_interchange.py`, `scripts/run_early_pathway_mediation.py`, `scripts/analyze_early_pathway_readout.py`, `scripts/make_fig3_writer_circuit.py` |
-| Sec. 4 (4B geometry, coupling, manifold) | `results/rebuttal_v1/gemma3_4b_it/geometry_L23_rank2/`, `results/direction3_linear_ceiling/`, `results/multi_site_ceiling_test/`, `results/fv_failure_analysis/`, `results/on_manifold_check/` | `scripts/run_subspace_semantics.py`, `scripts/run_unembedding_row_baseline.py`, `scripts/run_linear_subspace_ceiling.py`, `scripts/run_multi_site_ceiling_test.py`, `scripts/run_mean_vector_failure_analysis.py`, `scripts/run_on_manifold_check.py` |
-| Fig. 4a, Table 1 (cross-model) | `results/qwen_mechanism/`, `results/phase2_diagnostics/`, `results/mistral_minimal_replication/`, `results/olmo2_replication/` | `scripts/run_mechanism_deep_dive.py`, `scripts/run_gemma12b_boundary_diagnostics.py`, `scripts/run_mistral_minimal_replication.py`, `scripts/run_gated_model_replication.py`, `scripts/make_fig4_geometry_taxonomy.py` |
-| Fig. 4b–c, Table 2 (surfaces, OOD, scaling) | `results/interface_invariance/`, `results/phase_e4/`, `results/complexity_rank_relation_formal/`, `results/complexity_rank_relation_oos/` | `scripts/run_interface_invariance.py`, `scripts/run_ood_subspace_alignment.py`, `scripts/run_complexity_rank_relation.py` |
-| Table 3, Sec. 7 (12 tasks, transfer, selectivity) | `results/control_state/`, `results/task_generality_suite/`, `results/structured_format_lifecycle/`, `results/phrase_switch_dissociation/`, `results/language_switch_dissociation/`, `results/cross_task_transfer_matrix/`, `results/probe_selectivity/`, `results/probe_steering_bridge/` | `scripts/run_control_state_extension.py`, `scripts/run_task_generality_suite.py`, `scripts/run_structured_format_lifecycle.py`, `scripts/run_phrase_switch_dissociation.py`, `scripts/run_language_switch_dissociation.py`, `scripts/run_cross_task_transfer_matrix.py`, `scripts/run_probe_selectivity.py`, `scripts/run_probe_steering_bridge.py` |
+| Paper Item | Saved Evidence (`results/`) | Verification / Reproduction Script |
+| --- | --- | --- |
+| Fig. 1 (Task schematic) | — | [`make_fig1_task_schematic.py`](scripts/make_fig1_task_schematic.py) |
+| Fig. 2, Table 1 (BF16 scans & probes) | `rebuttal_v1/report/report.json`, `probe_sweep_formal*/summary.json` | [`run_matched_layer_scan.py`](scripts/run_matched_layer_scan.py), [`analyze_matched_probes.py`](scripts/analyze_matched_probes.py), [`make_fig2_timing_dissociation.py`](scripts/make_fig2_timing_dissociation.py) |
+| Fig. 3 (Writer circuit & L17 bridge) | `circuit_path_4b/*/summary.json`, `per_head_interchange/*/`, `per_head_ablation/*/` | [`run_circuit_path_4b.py`](scripts/run_circuit_path_4b.py), [`run_early_pathway_mediation.py`](scripts/run_early_pathway_mediation.py), [`make_fig3_writer_circuit.py`](scripts/make_fig3_writer_circuit.py) |
+| Fig. 4a, Table 1 (Cross-model geometry) | `qwen_mechanism/*/summary.json`, `phase2_diagnostics/*/summary.json`, `mistral_minimal_replication/*/summary.json`, `olmo2_replication/*/` | [`run_mechanism_deep_dive.py`](scripts/run_mechanism_deep_dive.py), [`run_gemma12b_boundary_diagnostics.py`](scripts/run_gemma12b_boundary_diagnostics.py), [`run_mistral_minimal_replication.py`](scripts/run_mistral_minimal_replication.py), [`run_gated_model_replication.py`](scripts/run_gated_model_replication.py), [`make_fig4_geometry_taxonomy.py`](scripts/make_fig4_geometry_taxonomy.py) |
+| Fig. 4b–c, Table 2 (Surfaces, OOD, scaling) | `interface_invariance/*/compact_summary.csv`, `phase_e4/phase_e4_results.json`, `complexity_rank_relation_formal/*/summary.json`, `complexity_rank_relation_oos/*/summary.json` | [`run_interface_invariance.py`](scripts/run_interface_invariance.py), [`run_ood_subspace_alignment.py`](scripts/run_ood_subspace_alignment.py), [`run_complexity_rank_relation.py`](scripts/run_complexity_rank_relation.py) |
+| Sec. 4 (Boundary geometry & writer pathway) | `direction3_linear_ceiling/*/summary.json`, `multi_site_ceiling_test/*/summary.json`, `fv_failure_analysis/*/summary.json`, `on_manifold_check/*/summary.json` | [`run_linear_subspace_ceiling.py`](scripts/run_linear_subspace_ceiling.py), [`run_multi_site_ceiling_test.py`](scripts/run_multi_site_ceiling_test.py), [`run_mean_vector_failure_analysis.py`](scripts/run_mean_vector_failure_analysis.py), [`run_on_manifold_check.py`](scripts/run_on_manifold_check.py) |
+| Sec. 3, Sec. 7 (Dose sweep, `4x4`, selectivity, steering) | `alpha_sweep/*/summary.json`, `test_set_expansion/*/summary.json`, `probe_selectivity/*/summary.json`, `probe_steering_bridge/*/summary.json`, `steering_fragility_bridge_formal/*/` | [`run_alpha_sweep.py`](scripts/run_alpha_sweep.py), [`run_test_set_expansion.py`](scripts/run_test_set_expansion.py), [`run_probe_selectivity.py`](scripts/run_probe_selectivity.py), [`run_probe_steering_bridge.py`](scripts/run_probe_steering_bridge.py), [`run_steering_fragility_bridge.py`](scripts/run_steering_fragility_bridge.py) |
+| Table 3 (12-task taxonomy & transfer) | `control_state/*/summary.json`, `task_generality_suite/*/*/summary.json`, `structured_format_lifecycle/*/`, `phrase_switch_dissociation/*/`, `language_switch_dissociation/*/`, `cross_task_transfer_matrix/*/` | [`run_control_state_extension.py`](scripts/run_control_state_extension.py), [`run_task_generality_suite.py`](scripts/run_task_generality_suite.py), [`run_structured_format_lifecycle.py`](scripts/run_structured_format_lifecycle.py), [`run_phrase_switch_dissociation.py`](scripts/run_phrase_switch_dissociation.py), [`run_language_switch_dissociation.py`](scripts/run_language_switch_dissociation.py), [`run_cross_task_transfer_matrix.py`](scripts/run_cross_task_transfer_matrix.py) |
 
-See `results/README.md` for the full archive index.
+See [`results/README.md`](results/README.md) for the exact per-file index of preserved artifacts.
 
-## Running experiments (GPU)
-
-Requirements:
-- CUDA GPU: `>= 12 GB` VRAM for Gemma 3 4B-IT / Qwen2.5-3B / Phi-3 mini (BF16); `~15–16 GB` for Mistral 7B (BF16) or 8-bit Gemma 3 12B-IT (`pip install -e ".[dev,quant]"` for `bitsandbytes`); `>= 28 GB` for unquantized Gemma 3 12B-IT (BF16) primary scans.
-- `HF_TOKEN` (or `hf auth login`) for gated models (`google/gemma-3-4b-it`, `google/gemma-3-12b-it`, `mistralai/Mistral-7B-Instruct-v0.3`).
-- Optional cache override via `HF_HOME` or `SAE_HF_HOME`. Model revisions in `configs/experiment/matched_layer_scan.yaml` are strictly pinned and will not silently fall back to another cached revision.
-
-Primary BF16 scans and per-model probe grids (`11`/`14`/`13` layers; final-token control in 4B only):
+## Installation
 
 ```bash
+git clone https://github.com/seealake/rule-readout-precedes-replacement.git
+cd rule-readout-precedes-replacement
+pip install -e .
+```
+
+Install optional development or 8-bit quantization extras as needed:
+
+```bash
+pip install -e ".[dev]"        # pytest, ruff, pre-commit
+pip install -e ".[quant]"      # bitsandbytes for 8-bit Gemma 3 12B runs
+pip install -e ".[dev,quant]"  # both
+```
+
+## Quick Verification (CPU)
+
+All tests, headline numerical checks, and figure PDFs run offline against `results/` without GPUs or model downloads:
+
+```bash
+# Unit, evaluator, hook, runtime, and invariant tests
+pytest -q
+
+# Verify paper claims directly against curated results/ summaries (safe under -O as well)
+python scripts/verify_paper_evidence.py
+
+# Regenerate Figs. 1–4 PDFs into outputs/figures/
+python scripts/reproduce_figures.py
+
+# Export cross-protocol timing alignment CSV into runs/timing_protocols/
+python scripts/export_timing_protocols.py
+```
+
+## Reproducing GPU Runs
+
+Hardware and environment requirements:
+- **CUDA GPU**: `>= 12 GB` VRAM for Gemma 3 4B-IT / Qwen2.5-3B / Phi-3 mini (BF16); `~15–16 GB` for Mistral 7B (BF16) or 8-bit Gemma 3 12B-IT (`pip install -e ".[quant]"`); `>= 28 GB` for unquantized Gemma 3 12B-IT (BF16).
+- **Hugging Face access**: set `HF_TOKEN` (or run `hf auth login`) for gated checkpoints (`google/gemma-3-4b-it`, `google/gemma-3-12b-it`, `mistralai/Mistral-7B-Instruct-v0.3`). Revisions in [`configs/experiment/matched_layer_scan.yaml`](configs/experiment/matched_layer_scan.yaml) are strictly pinned. Optional cache override via `HF_HOME` or `SAE_HF_HOME`.
+
+Core scan, probe, geometry, and early-pathway reproduction pipeline (outputs default to `runs/` and `cache/`):
+
+```bash
+# 1. Primary BF16 matched scans (run for gemma3_4b_it, gemma3_12b_it, qwen25_3b_instruct)
 python scripts/run_matched_layer_scan.py --model gemma3_4b_it
 python scripts/analyze_matched_probes.py \
   --cache-dir cache/matched_layer_scan/gemma3_4b_it \
@@ -50,29 +92,11 @@ python scripts/analyze_matched_probes.py \
   --layers 0,5,9,14,17,20,22,23,26,29,33 \
   --positions marker,final_prompt \
   --conditional-layers 23
-
-python scripts/run_matched_layer_scan.py --model gemma3_12b_it
-python scripts/analyze_matched_probes.py \
-  --cache-dir cache/matched_layer_scan/gemma3_12b_it \
-  --output-dir runs/matched_layer_scan/gemma3_12b_it/probe_analysis \
-  --layers 0,5,9,14,17,20,24,27,28,29,32,36,40,47 \
-  --positions marker
-
-python scripts/run_matched_layer_scan.py --model qwen25_3b_instruct
-python scripts/analyze_matched_probes.py \
-  --cache-dir cache/matched_layer_scan/qwen25_3b_instruct \
-  --output-dir runs/matched_layer_scan/qwen25_3b_instruct/probe_analysis \
-  --layers 0,4,8,12,16,20,24,28,30,31,32,33,35 \
-  --positions marker
-
 python scripts/analyze_unscaled_probe_baselines.py \
   --cache-dir cache/matched_layer_scan/gemma3_4b_it \
   --output-dir runs/matched_layer_scan/unscaled_probe_baselines
-```
 
-Geometry, early-pathway mediation, summary, and subspace-ceiling follow-up chain:
-
-```bash
+# 2. Subspace semantics, early pathway mediation & report aggregation
 python scripts/run_subspace_semantics.py --model gemma3_4b_it --layer 23 --rank 2
 python scripts/run_unembedding_row_baseline.py --model gemma3_4b_it --layer 23 --rank 2
 python scripts/run_early_pathway_mediation.py
@@ -86,65 +110,32 @@ python scripts/summarize_layer_scans.py \
   --output-dir runs/matched_layer_scan/report \
   --include-score-followups
 
+# 3. Late geometry ceiling, coupling, and L23 writer circuit
 python scripts/run_linear_subspace_ceiling.py --output-dir runs/linear_subspace_ceiling/latest
 python scripts/run_multi_site_ceiling_test.py --direction3-bundle runs/linear_subspace_ceiling/latest
 python scripts/run_mean_vector_failure_analysis.py --direction3-bundle runs/linear_subspace_ceiling/latest
 python scripts/run_circuit_path_4b.py --direction3-subdir runs/linear_subspace_ceiling/latest/c3_1_rank_sweep
-python scripts/run_per_head_ablation.py --direction3-subdir runs/linear_subspace_ceiling/latest/c3_1_rank_sweep
-python scripts/run_per_head_interchange.py --direction3-subdir runs/linear_subspace_ceiling/latest/c3_1_rank_sweep
-python scripts/run_attention_pattern_analysis.py --direction3-subdir runs/linear_subspace_ceiling/latest/c3_1_rank_sweep
-python scripts/run_on_manifold_check.py --direction3-subdir runs/linear_subspace_ceiling/latest/c3_1_rank_sweep
 ```
 
-Cross-model, prompt surfaces, alphabet scaling (`2x2`–`10x10`), and 12-task / selectivity suites:
+All auxiliary GPU runners in `scripts/` accept `--help` and `--smoke` for reduced debugging runs:
 
-```bash
-python scripts/run_mechanism_deep_dive.py
-python scripts/run_gemma12b_boundary_diagnostics.py
-python scripts/run_mistral_minimal_replication.py --direction3-bundle runs/linear_subspace_ceiling/latest
-python scripts/run_gated_model_replication.py --model-chain phi3_mini_4k_instruct
+| Suite | Entrypoints |
+| --- | --- |
+| Cross-model & scaling | `run_mechanism_deep_dive.py`, `run_gemma12b_boundary_diagnostics.py`, `run_mistral_minimal_replication.py`, `run_gated_model_replication.py`, `run_complexity_rank_relation.py` |
+| Surfaces & OOD | `run_interface_invariance.py`, `run_ood_subspace_alignment.py`, `run_alpha_sweep.py`, `run_test_set_expansion.py` |
+| Head & path checks | `run_per_head_ablation.py`, `run_per_head_interchange.py`, `run_attention_pattern_analysis.py`, `run_writein_path_tracing.py`, `run_on_manifold_check.py`, `run_late_geometry_followups.py` |
+| 12-task taxonomy | `run_task_generality_suite.py`, `run_control_state_extension.py`, `run_structured_format_lifecycle.py`, `run_phrase_switch_dissociation.py`, `run_language_switch_dissociation.py`, `run_high_power_task_sweeps.py`, `run_cross_task_transfer_matrix.py`, `run_arith_decode_diagnostic.py`, `run_n500_expansion` (`run_high_power_task_sweeps.py`) |
+| Selectivity & steering | `run_probe_selectivity.py`, `run_probe_steering_bridge.py`, `run_probe_sweep_formal.py`, `run_steering_fragility_bridge.py` |
 
-python scripts/run_interface_invariance.py
-python scripts/run_ood_subspace_alignment.py --output-dir runs/ood_subspace_alignment
-python scripts/run_complexity_rank_relation.py --include-8x8 --output-root runs/complexity_rank_relation_formal
-python scripts/run_complexity_rank_relation.py --task-versions v2.2_9x9 --high-rank-grid 24,32,48 --output-root runs/complexity_rank_relation_oos
-python scripts/run_complexity_rank_relation.py --task-versions v2.2_10x10 --high-rank-grid 24,32,48 --output-root runs/complexity_rank_relation_oos
-python scripts/run_alpha_sweep.py
-python scripts/run_test_set_expansion.py
-
-python scripts/run_task_generality_suite.py
-python scripts/run_steering_fragility_bridge.py
-python scripts/run_control_state_extension.py
-python scripts/run_structured_format_lifecycle.py
-python scripts/run_phrase_switch_dissociation.py
-python scripts/run_language_switch_dissociation.py
-python scripts/run_high_power_task_sweeps.py
-python scripts/run_arith_decode_diagnostic.py
-python scripts/run_cross_task_transfer_matrix.py
-python scripts/run_probe_selectivity.py
-python scripts/run_probe_steering_bridge.py
-```
-
-## Layout
-
-```text
-configs/   Model YAMLs and experiment configs
-src/       Task generators, evaluators, intervention hooks, statistics, runtime
-scripts/   Experiment runners, CPU evidence check, figure scripts
-tests/     Unit and archive-verification tests
-results/   Read-only frozen outputs backing the paper
-runs/      Default destination for fresh GPU reruns (gitignored)
-```
-
-## Citation and license
+## Citation
 
 ```bibtex
 @inproceedings{wu2027rulereadout,
   title={Rule Readout Precedes Sufficient State Replacement in Language Models},
   author={Wu, Yulong},
-  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
   year={2027}
 }
 ```
 
-MIT License (see [LICENSE](LICENSE)).
+MIT License (see [`LICENSE`](LICENSE)).

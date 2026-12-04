@@ -1,7 +1,0 @@
-task,type,late_boundary,wr_flip,pre_boundary_readable,late_family_type,rank2_effect,mean_vector_effect,dissociation,provenance
-v2.3,semantic_category_switch,24,0.6777777777777778,0.7222222222222222,weak-distributed,0.34444444444444444,0.0,1.0,existing_formal_bundle
-v2.4,naturalistic_label_switch,16,0.8222222222222223,1.0,mean-vector,0.9074074074074074,0.9074074074074074,1.0,fresh_suite_run
-v2.5,modified_arithmetic_switch,16,0.6592592592592593,1.0,mean-vector,0.6444444444444444,0.6518518518518519,1.0,fresh_suite_run
-ioi,indirect_object_identification,24,0.7518518518518519,,unresolved,0.011111111111111112,0.0,,existing_formal_bundle
-agree_disagree,instruction_steering,17,0.9888888888888889,1.0,mean-vector,0.0,0.9888888888888889,1.0,existing_formal_bundle
-structswitch,structured_format_switch,21,1.0,,unresolved,,,,existing_formal_bundle

@@ -1,2 +1,0 @@
-task_version,task_label,arity,gate_pass_count,gate_pass_all,included_in_fit,fit_exclusion_reason,rule1_acc_mean,rule2_acc_mean,cf_output_changed_ratio_mean,boundary_layer_mean,effective_rank_mean,fit_rank_mean,effective_rank_flip_mean,whole_residual_flip_mean,same_r2_flip_rate_mean,sub_ceiling_any
-v2.2_9x9,9x9,9,3,True,True,,1.0,0.9666666666666667,0.8666666666666667,23.0,8.0,8.0,0.6592592592592593,0.8111111111111112,,True
