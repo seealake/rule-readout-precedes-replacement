@@ -1,6 +1,6 @@
 # Results Archive Index (Paper Evidence)
 
-Read-only formal outputs referenced in *Rule Readout Precedes Sufficient State Replacement* (AAAI-27). Smoke runs, exploratory logs, and unrelated SAE runs are excluded. Run `python scripts/verify_paper_evidence.py` from the repository root to check selected headline metrics against these files.
+Read-only formal outputs referenced in *Rule Readout Precedes Sufficient State Replacement in Language Models* (AAAI-27). Smoke runs, exploratory logs, and unrelated SAE runs are excluded. Run `python scripts/verify_paper_evidence.py` from the repository root to check selected headline metrics against these files.
 
 | Directory | Contents | Generating script |
 |---|---|---|

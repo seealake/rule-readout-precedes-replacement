@@ -1,6 +1,6 @@
-# Rule Readout Precedes Sufficient State Replacement
+# Rule Readout Precedes Sufficient State Replacement in Language Models
 
-Code, task generators, configurations, and archived outputs for *Rule Readout Precedes Sufficient State Replacement* (AAAI-27). The `results/` directory is a read-only archive of the paper runs; all experiment scripts write new outputs to `runs/` and `cache/`.
+Code, task generators, configurations, and archived outputs for *Rule Readout Precedes Sufficient State Replacement in Language Models* (AAAI-27). This study aligns linear probing with causal activation patching, low-rank subspace steering, and local dense/sparse autoencoder (SAE) interventions on in-context rule switching across five Transformer LLMs. The `results/` directory is a read-only archive of the paper runs; all experiment scripts write new outputs to `runs/` and `cache/`.
 
 ## Quick verification (CPU)
 
@@ -139,7 +139,7 @@ runs/      Default destination for fresh GPU reruns (gitignored)
 
 ```bibtex
 @inproceedings{wu2027rulereadout,
-  title={Rule Readout Precedes Sufficient State Replacement},
+  title={Rule Readout Precedes Sufficient State Replacement in Language Models},
   author={Wu, Yulong},
   booktitle={Proceedings of the AAAI Conference on Artificial Intelligence},
   year={2027}

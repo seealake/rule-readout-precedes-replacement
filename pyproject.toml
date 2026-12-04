@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "rule-readout-precedes-replacement"
 version = "0.1.0"
-description = "Code and experimental evidence for 'Rule Readout Precedes Sufficient State Replacement' (AAAI-27)"
+description = "Code and experimental evidence for 'Rule Readout Precedes Sufficient State Replacement in Language Models' (AAAI-27)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
