@@ -1,5 +1,10 @@
 # Rule Readout Precedes Sufficient State Replacement in Language Models
 
+[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b)](https://drive.google.com/file/d/1M1QJjFnAR-3tb0o52h_4GwH3vMZqsbqD/view)
+![AAAI 2027](https://img.shields.io/badge/AAAI-2027-0066cc)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f)](LICENSE)
+
 Official code, task suites, causal intervention harnesses, and curated verification evidence for **Rule Readout Precedes Sufficient State Replacement in Language Models** (AAAI-27).
 
 ## Repository Structure
